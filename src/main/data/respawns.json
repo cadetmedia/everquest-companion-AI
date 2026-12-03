@@ -1,6 +1,6 @@
 {
  "source": "eqlwiki.com — |respawn_time on every page in the committed mob catalog",
- "scrapedAt": "2026-11-01",
+ "scrapedAt": "2026-12-03",
  "rows": [
   {
    "key": "a alchemist`s acolyte",
@@ -319,6 +319,11 @@
    "seconds": 360
   },
   {
+   "key": "a mortuary fungus",
+   "page": "A mortuary fungus",
+   "text": "?"
+  },
+  {
    "key": "a plasmatic priest",
    "page": "A Plasmatic Priest",
    "text": "Triggered"
@@ -540,6 +545,11 @@
    "page": "A Tier'Dal Spellbinder",
    "text": "2m 26s",
    "seconds": 146
+  },
+  {
+   "key": "a tormented dead",
+   "page": "A tormented dead",
+   "text": "?"
   },
   {
    "key": "a tortured revenant",
@@ -1016,6 +1026,12 @@
    "key": "corrupted barracuda",
    "page": "Corrupted barracuda",
    "text": "Triggered"
+  },
+  {
+   "key": "corrupted kedgespawn",
+   "page": "Corrupted Kedgespawn",
+   "text": "12 minutes",
+   "seconds": 720
   },
   {
    "key": "councilor juliash lockhear",

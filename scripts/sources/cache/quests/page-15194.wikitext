@@ -81,7 +81,7 @@ __NOTOC__
 ==== Element of Wind ====
 * Kill mobs on the 7th island on the [[Plane of Sky]]. Loot the [[Crown of Elemental Mastery]].
 * Kill mobs in [[the Hole]]. Loot the [[Elemental Binder]].
-* Kill [[Quillmane]] in [[South Karana]]. Loot the [[Pegasus Feather Cloak]].
+* Collect a [[Pegasus Feather Cloak]] from either [[Quillmane]] in [[South Karana]] or [[Keeper of Souls]] in [[Plane of Sky]].
 * Give these items to [[Kihun Solstin]] in the [[Plane of Sky]] and receive the [[Element of Wind]].
 
 ==== Spell Summon Orb ====
