@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-01T17:29:52.546Z",
+ "updatedAt": "2026-12-03T22:08:50.780Z",
  "redirects": [
   {
    "from": "1 Hand Blunt",
@@ -4150,6 +4150,10 @@
    "to": "The ghoul arch magus"
   },
   {
+   "from": "Archeologist Pack",
+   "to": "Archaeologist Pack"
+  },
+  {
    "from": "Archery",
    "to": "Skill Archery"
   },
@@ -5994,8 +5998,8 @@
    "to": "Cyclops Eye"
   },
   {
-   "from": "DaBashers",
-   "to": "Da Bashers"
+   "from": "Da Bashers",
+   "to": "DaBashers"
   },
   {
    "from": "Dagarn",
@@ -10424,6 +10428,10 @@
   {
    "from": "Lizard meat",
    "to": "Lizard Meat"
+  },
+  {
+   "from": "Loaf of bread",
+   "to": "Loaf of Bread"
   },
   {
    "from": "Loam Encrusted Armor",
@@ -17551,7 +17559,7 @@
   },
   {
    "from": "Wu's Fighting Armor",
-   "to": "Wu's Fighting Armor Set"
+   "to": ":Wu's Fighting Armor Set"
   },
   {
    "from": "Wu's Fighting Set",

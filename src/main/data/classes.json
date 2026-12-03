@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-10-18T09:08:59.560Z",
+  "scrapedAt": "2026-12-03T22:08:59.758Z",
   "names": {
     "BER": "Berserker",
     "BRD": "Bard",
@@ -736,6 +736,7 @@
       "BER",
       "MNK",
       "RNG",
+      "ROG",
       "WAR"
     ],
     "Wind Instruments": [
@@ -1038,10 +1039,7 @@
     },
     "Banestrike": {
       "group": "special",
-      "activated": false,
-      "levels": [
-        1
-      ]
+      "activated": false
     },
     "Bestow Divine Aura": {
       "group": "class",
@@ -1111,6 +1109,70 @@
       "levels": [
         1
       ]
+    },
+    "Class Reincarnation: Bard": {
+      "group": "special",
+      "activated": false
+    },
+    "Class Reincarnation: Beastlord": {
+      "group": "special",
+      "activated": false
+    },
+    "Class Reincarnation: Berserker": {
+      "group": "special",
+      "activated": false
+    },
+    "Class Reincarnation: Cleric": {
+      "group": "special",
+      "activated": false
+    },
+    "Class Reincarnation: Druid": {
+      "group": "special",
+      "activated": false
+    },
+    "Class Reincarnation: Enchanter": {
+      "group": "special",
+      "activated": false
+    },
+    "Class Reincarnation: Magician": {
+      "group": "special",
+      "activated": false
+    },
+    "Class Reincarnation: Monk": {
+      "group": "special",
+      "activated": false
+    },
+    "Class Reincarnation: Necromancer": {
+      "group": "special",
+      "activated": false
+    },
+    "Class Reincarnation: Paladin": {
+      "group": "special",
+      "activated": false
+    },
+    "Class Reincarnation: Ranger": {
+      "group": "special",
+      "activated": false
+    },
+    "Class Reincarnation: Rogue": {
+      "group": "special",
+      "activated": false
+    },
+    "Class Reincarnation: Shadow Knight": {
+      "group": "special",
+      "activated": false
+    },
+    "Class Reincarnation: Shaman": {
+      "group": "special",
+      "activated": false
+    },
+    "Class Reincarnation: Warrior": {
+      "group": "special",
+      "activated": false
+    },
+    "Class Reincarnation: Wizard": {
+      "group": "special",
+      "activated": false
     },
     "Combat Agility": {
       "group": "general",
@@ -1806,6 +1868,70 @@
         1
       ]
     },
+    "Race Reincarnation: Barbarian": {
+      "group": "special",
+      "activated": false
+    },
+    "Race Reincarnation: Dark Elf": {
+      "group": "special",
+      "activated": false
+    },
+    "Race Reincarnation: Dwarf": {
+      "group": "special",
+      "activated": false
+    },
+    "Race Reincarnation: Erudite": {
+      "group": "special",
+      "activated": false
+    },
+    "Race Reincarnation: Froglok": {
+      "group": "special",
+      "activated": false
+    },
+    "Race Reincarnation: Gnome": {
+      "group": "special",
+      "activated": false
+    },
+    "Race Reincarnation: Half Dark Elf": {
+      "group": "special",
+      "activated": false
+    },
+    "Race Reincarnation: Half Elf": {
+      "group": "special",
+      "activated": false
+    },
+    "Race Reincarnation: Halfling": {
+      "group": "special",
+      "activated": false
+    },
+    "Race Reincarnation: High Elf": {
+      "group": "special",
+      "activated": false
+    },
+    "Race Reincarnation: Human": {
+      "group": "special",
+      "activated": false
+    },
+    "Race Reincarnation: Iksar": {
+      "group": "special",
+      "activated": false
+    },
+    "Race Reincarnation: Kerran": {
+      "group": "special",
+      "activated": false
+    },
+    "Race Reincarnation: Ogre": {
+      "group": "special",
+      "activated": false
+    },
+    "Race Reincarnation: Troll": {
+      "group": "special",
+      "activated": false
+    },
+    "Race Reincarnation: Wood Elf": {
+      "group": "special",
+      "activated": false
+    },
     "Rampage": {
       "group": "archetype",
       "activated": true,
@@ -1832,6 +1958,10 @@
       "levels": [
         1
       ]
+    },
+    "Reincarnation: Completionist": {
+      "group": "special",
+      "activated": false
     },
     "Scribble Notes": {
       "group": "class",
@@ -3054,6 +3184,11 @@
         "kind": "skill"
       },
       {
+        "name": "CLASS REINCARNATION I",
+        "level": 1,
+        "kind": "skill"
+      },
+      {
         "name": "Conjuration",
         "level": 1,
         "kind": "skill"
@@ -3111,6 +3246,16 @@
       {
         "name": "Throwing",
         "level": 1,
+        "kind": "skill"
+      },
+      {
+        "name": "CLASS REINCARNATION II",
+        "level": 2,
+        "kind": "skill"
+      },
+      {
+        "name": "CLASS REINCARNATION III",
+        "level": 3,
         "kind": "skill"
       },
       {
@@ -3941,6 +4086,11 @@
       {
         "name": "Riposte",
         "level": 25,
+        "kind": "skill"
+      },
+      {
+        "name": "Triple Attack",
+        "level": 46,
         "kind": "skill"
       }
     ],
