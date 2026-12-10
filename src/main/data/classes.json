@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-10-18T09:08:59.560Z",
+  "scrapedAt": "2026-12-10T11:19:04.423Z",
   "names": {
     "BER": "Berserker",
     "BRD": "Bard",
@@ -18,155 +18,8 @@
     "WAR": "Warrior",
     "WIZ": "Wizard"
   },
-  "stances": {
-    "balanced": [
-      "BER",
-      "BRD",
-      "BST",
-      "MNK",
-      "PAL",
-      "RNG",
-      "ROG",
-      "SHD",
-      "WAR"
-    ],
-    "berserker": [
-      "BER"
-    ],
-    "channeler": [
-      "CLR",
-      "DRU",
-      "ENC",
-      "MAG",
-      "NEC",
-      "SHM",
-      "WIZ"
-    ],
-    "defensive": [
-      "PAL",
-      "SHD",
-      "WAR"
-    ],
-    "evasive": [
-      "BRD",
-      "BST",
-      "MNK",
-      "RNG",
-      "ROG"
-    ],
-    "mage hunter": [
-      "BER",
-      "PAL",
-      "SHD"
-    ],
-    "offensive": [
-      "BER",
-      "BRD",
-      "BST",
-      "MNK",
-      "PAL",
-      "RNG",
-      "ROG",
-      "SHD",
-      "WAR"
-    ],
-    "ranged": [
-      "BER",
-      "MNK",
-      "RNG",
-      "ROG"
-    ],
-    "striker": [
-      "BER",
-      "MNK",
-      "ROG",
-      "WAR"
-    ]
-  },
-  "invocations": {
-    "arcane mastery": [
-      "ENC",
-      "MAG",
-      "NEC",
-      "SHD",
-      "WIZ"
-    ],
-    "divine": [
-      "BST",
-      "CLR",
-      "DRU",
-      "PAL",
-      "RNG",
-      "SHM"
-    ],
-    "empowering": [
-      "CLR",
-      "DRU",
-      "ENC",
-      "MAG",
-      "NEC",
-      "SHM",
-      "WIZ"
-    ],
-    "inversion": [
-      "BRD",
-      "BST",
-      "CLR",
-      "DRU",
-      "ENC",
-      "MAG",
-      "NEC",
-      "PAL",
-      "RNG",
-      "SHD",
-      "SHM",
-      "WIZ"
-    ],
-    "inviolable": [
-      "BRD",
-      "WIZ"
-    ],
-    "overchannel": [
-      "BRD",
-      "BST",
-      "CLR",
-      "DRU",
-      "ENC",
-      "MAG",
-      "NEC",
-      "PAL",
-      "RNG",
-      "SHD",
-      "SHM",
-      "WIZ"
-    ],
-    "recovery": [
-      "BRD",
-      "BST",
-      "CLR",
-      "DRU",
-      "ENC",
-      "MAG",
-      "NEC",
-      "PAL",
-      "RNG",
-      "SHD",
-      "SHM",
-      "WIZ"
-    ],
-    "spellblade": [
-      "BST",
-      "PAL",
-      "RNG",
-      "SHD"
-    ],
-    "unyielding": [
-      "BER",
-      "MNK",
-      "ROG",
-      "WAR"
-    ]
-  },
+  "stances": {},
+  "invocations": {},
   "skills": {
     "1H Blunt": [
       "BRD",
@@ -736,6 +589,7 @@
       "BER",
       "MNK",
       "RNG",
+      "ROG",
       "WAR"
     ],
     "Wind Instruments": [
@@ -1038,10 +892,7 @@
     },
     "Banestrike": {
       "group": "special",
-      "activated": false,
-      "levels": [
-        1
-      ]
+      "activated": false
     },
     "Bestow Divine Aura": {
       "group": "class",
@@ -1111,6 +962,70 @@
       "levels": [
         1
       ]
+    },
+    "Class Reincarnation: Bard": {
+      "group": "special",
+      "activated": false
+    },
+    "Class Reincarnation: Beastlord": {
+      "group": "special",
+      "activated": false
+    },
+    "Class Reincarnation: Berserker": {
+      "group": "special",
+      "activated": false
+    },
+    "Class Reincarnation: Cleric": {
+      "group": "special",
+      "activated": false
+    },
+    "Class Reincarnation: Druid": {
+      "group": "special",
+      "activated": false
+    },
+    "Class Reincarnation: Enchanter": {
+      "group": "special",
+      "activated": false
+    },
+    "Class Reincarnation: Magician": {
+      "group": "special",
+      "activated": false
+    },
+    "Class Reincarnation: Monk": {
+      "group": "special",
+      "activated": false
+    },
+    "Class Reincarnation: Necromancer": {
+      "group": "special",
+      "activated": false
+    },
+    "Class Reincarnation: Paladin": {
+      "group": "special",
+      "activated": false
+    },
+    "Class Reincarnation: Ranger": {
+      "group": "special",
+      "activated": false
+    },
+    "Class Reincarnation: Rogue": {
+      "group": "special",
+      "activated": false
+    },
+    "Class Reincarnation: Shadow Knight": {
+      "group": "special",
+      "activated": false
+    },
+    "Class Reincarnation: Shaman": {
+      "group": "special",
+      "activated": false
+    },
+    "Class Reincarnation: Warrior": {
+      "group": "special",
+      "activated": false
+    },
+    "Class Reincarnation: Wizard": {
+      "group": "special",
+      "activated": false
     },
     "Combat Agility": {
       "group": "general",
@@ -1806,6 +1721,70 @@
         1
       ]
     },
+    "Race Reincarnation: Barbarian": {
+      "group": "special",
+      "activated": false
+    },
+    "Race Reincarnation: Dark Elf": {
+      "group": "special",
+      "activated": false
+    },
+    "Race Reincarnation: Dwarf": {
+      "group": "special",
+      "activated": false
+    },
+    "Race Reincarnation: Erudite": {
+      "group": "special",
+      "activated": false
+    },
+    "Race Reincarnation: Froglok": {
+      "group": "special",
+      "activated": false
+    },
+    "Race Reincarnation: Gnome": {
+      "group": "special",
+      "activated": false
+    },
+    "Race Reincarnation: Half Dark Elf": {
+      "group": "special",
+      "activated": false
+    },
+    "Race Reincarnation: Half Elf": {
+      "group": "special",
+      "activated": false
+    },
+    "Race Reincarnation: Halfling": {
+      "group": "special",
+      "activated": false
+    },
+    "Race Reincarnation: High Elf": {
+      "group": "special",
+      "activated": false
+    },
+    "Race Reincarnation: Human": {
+      "group": "special",
+      "activated": false
+    },
+    "Race Reincarnation: Iksar": {
+      "group": "special",
+      "activated": false
+    },
+    "Race Reincarnation: Kerran": {
+      "group": "special",
+      "activated": false
+    },
+    "Race Reincarnation: Ogre": {
+      "group": "special",
+      "activated": false
+    },
+    "Race Reincarnation: Troll": {
+      "group": "special",
+      "activated": false
+    },
+    "Race Reincarnation: Wood Elf": {
+      "group": "special",
+      "activated": false
+    },
     "Rampage": {
       "group": "archetype",
       "activated": true,
@@ -1832,6 +1811,10 @@
       "levels": [
         1
       ]
+    },
+    "Reincarnation: Completionist": {
+      "group": "special",
+      "activated": false
     },
     "Scribble Notes": {
       "group": "class",
@@ -3054,6 +3037,11 @@
         "kind": "skill"
       },
       {
+        "name": "CLASS REINCARNATION I",
+        "level": 1,
+        "kind": "skill"
+      },
+      {
         "name": "Conjuration",
         "level": 1,
         "kind": "skill"
@@ -3111,6 +3099,16 @@
       {
         "name": "Throwing",
         "level": 1,
+        "kind": "skill"
+      },
+      {
+        "name": "CLASS REINCARNATION II",
+        "level": 2,
+        "kind": "skill"
+      },
+      {
+        "name": "CLASS REINCARNATION III",
+        "level": 3,
         "kind": "skill"
       },
       {
@@ -3942,6 +3940,11 @@
         "name": "Riposte",
         "level": 25,
         "kind": "skill"
+      },
+      {
+        "name": "Triple Attack",
+        "level": 46,
+        "kind": "skill"
       }
     ],
     "SHD": [
@@ -4702,12 +4705,30 @@
     "discUnlocks 'BER': the class page states 2 discipline(s) with levels, but the Disciplines page strikes its whole BER table through and states \"only Rogue poison disciplines are on Legends.\" — kept, labeled disputed",
     "discUnlocks 'MNK': the class page states 10 discipline(s) with levels, but the Disciplines page strikes its whole MNK table through and states \"only Rogue poison disciplines are on Legends.\" — kept, labeled disputed",
     "discUnlocks 'RNG': the class page states 1 discipline(s) with levels, but the Disciplines page strikes its whole RNG table through and states \"only Rogue poison disciplines are on Legends.\" — kept, labeled disputed",
+    "invocation 'arcane mastery': only the by-class matrix has it — ignored (prose wins)",
+    "invocation 'divine': only the by-class matrix has it — ignored (prose wins)",
+    "invocation 'empowering': only the by-class matrix has it — ignored (prose wins)",
     "invocation 'empowering': the prose row is headed \"Empower\"; keyed on the client string",
+    "invocation 'inversion': only the by-class matrix has it — ignored (prose wins)",
+    "invocation 'inviolable': only the by-class matrix has it — ignored (prose wins)",
+    "invocation 'overchannel': only the by-class matrix has it — ignored (prose wins)",
     "invocation 'overchannel': the wiki writes \"Over Channel\" (\"Overchannel\" in the Magician table); keyed on the client string",
+    "invocation 'recovery': only the by-class matrix has it — ignored (prose wins)",
+    "invocation 'spellblade': only the by-class matrix has it — ignored (prose wins)",
+    "invocation 'unyielding': only the by-class matrix has it — ignored (prose wins)",
     "skill 'Feign Death': also a Template:Spellpage spell name with a DIFFERENT class set — resolve skill-ups against skills[] and casts against spells.json; never union them",
     "skill 'Frenzy': also a Template:Spellpage spell name with a DIFFERENT class set — resolve skill-ups against skills[] and casts against spells.json; never union them",
     "skill 'Smite': also a Template:Spellpage spell name with a DIFFERENT class set — resolve skill-ups against skills[] and casts against spells.json; never union them",
     "skill 'Specialize <school>': the class pages list one row, \"Specialization\", and transclude the five per-school skills the client actually prints — so 1,251 Specialize skill-ups in the real log resolve to no class",
+    "stance 'balanced': only the by-class matrix has it — ignored (prose wins)",
+    "stance 'berserker': only the by-class matrix has it — ignored (prose wins)",
+    "stance 'channeler': only the by-class matrix has it — ignored (prose wins)",
+    "stance 'defensive': only the by-class matrix has it — ignored (prose wins)",
+    "stance 'evasive': only the by-class matrix has it — ignored (prose wins)",
+    "stance 'mage hunter': only the by-class matrix has it — ignored (prose wins)",
+    "stance 'offensive': only the by-class matrix has it — ignored (prose wins)",
+    "stance 'ranged': only the by-class matrix has it — ignored (prose wins)",
+    "stance 'striker': only the by-class matrix has it — ignored (prose wins)",
     "unlocks ROG: Invocations: a 3-row table names no level+name columns — skipped",
     "unlocks ROG: Stances: a 6-row table names no level+name columns — skipped",
     "unlocks WIZ: Other Quests: a 4-row table names no level+name columns — skipped",

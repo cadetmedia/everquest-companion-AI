@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-11-01T17:29:52.542Z",
+  "scrapedAt": "2026-12-10T11:18:55.042Z",
   "source": "eqlwiki.com — Category:Quests + quest subcategories + recentchanges delta (scripts/scrape-delta.mts)",
   "quests": [
     {
@@ -375,7 +375,8 @@
       "page": "Alchemical Solution",
       "eraTag": "Classic",
       "startZone": "Lake Nerius",
-      "giver": "Dorian G`Wym",
+      "giver": "Dorian G`Wyn",
+      "minLevel": 10,
       "classes": [
         "ALL"
       ],
@@ -383,7 +384,7 @@
         "Lavastorm Mountains"
       ],
       "relatedNpcs": [
-        "NPC_NAME"
+        "Ty`Klerr"
       ],
       "requiredItems": [
         "Defiled Fish Scales",
@@ -1202,7 +1203,6 @@
     {
       "name": "Bard Epic Quest",
       "page": "Bard Epic Quest",
-      "eraTag": "Epics",
       "startZone": "Dreadlands",
       "giver": "Baldric Slezaf",
       "classes": [
@@ -3086,29 +3086,7 @@
       "requiredItems": [
         "Bone Chips"
       ],
-      "expReward": true,
-      "factions": [
-        {
-          "name": "Legion of Cabilis",
-          "up": true
-        },
-        {
-          "name": "Cabilis Residents",
-          "up": true
-        },
-        {
-          "name": "Scaled Mystics",
-          "up": true
-        },
-        {
-          "name": "Crusaders Of Greenmist",
-          "up": true
-        },
-        {
-          "name": "Swift Tails",
-          "up": true
-        }
-      ]
+      "expReward": true
     },
     {
       "name": "Bone Chips Grobb",
@@ -7604,6 +7582,11 @@
       ],
       "factions": [
         {
+          "name": "Coalition of Tradefolk Underground",
+          "up": true,
+          "amount": 5
+        },
+        {
           "name": "Freeport Militia",
           "up": true,
           "amount": 10
@@ -8507,7 +8490,6 @@
     {
       "name": "Druid Epic Quest",
       "page": "Druid Epic Quest",
-      "eraTag": "Epics",
       "startZone": "Burning Woods",
       "giver": "Telin Darkforest",
       "classes": [
@@ -9177,7 +9159,7 @@
     {
       "name": "Enchanter Epic Quest",
       "page": "Enchanter Epic Quest",
-      "eraTag": "Epics",
+      "eraTag": "Kunark",
       "startZone": "Erudin",
       "giver": "Stofo Olan",
       "classes": [
@@ -16028,7 +16010,7 @@
       "eraTag": "Classic",
       "startZone": "Lake Nerius",
       "giver": "Retainer Ozval",
-      "minLevel": 55,
+      "minLevel": 46,
       "classes": [
         "ALL"
       ],
@@ -16039,6 +16021,7 @@
       ],
       "relatedNpcs": [
         "Retainer Ozval",
+        "Corrupted Kedgespawn",
         "Rylin Coil",
         "Merchant Tyslin (North Felwithe)"
       ],
@@ -17933,7 +17916,7 @@
         {
           "name": "Primordial Malice",
           "up": false,
-          "amount": -800
+          "amount": -100
         }
       ]
     },
@@ -18945,20 +18928,22 @@
         },
         {
           "name": "Guards of Qeynos",
-          "up": true
-        },
-        {
-          "name": "Knights of Truth",
-          "up": true
-        },
-        {
-          "name": "The Freeport Militia",
-          "up": false
+          "up": true,
+          "amount": 5
         },
         {
           "name": "Corrupt Qeynos Guards",
           "up": false,
           "amount": -3
+        },
+        {
+          "name": "The Freeport Militia",
+          "up": false,
+          "amount": -3
+        },
+        {
+          "name": "Knights of Truth",
+          "up": true
         }
       ]
     },
@@ -19012,8 +18997,7 @@
       "giver": "Tiam Khonsir",
       "minLevel": 6,
       "classes": [
-        "Paladin",
-        "others?"
+        "All"
       ],
       "relatedZones": [
         "The Warrens"
@@ -20364,7 +20348,7 @@
     {
       "name": "Magician Epic Quest",
       "page": "Magician Epic Quest",
-      "eraTag": "Epics",
+      "eraTag": "Kunark",
       "startZone": "Lake Rathetear",
       "giver": "Rykas",
       "classes": [
@@ -20414,7 +20398,9 @@
         "Crown of Elemental Mastery",
         "Elemental Binder",
         "Pegasus Feather Cloak",
-        "Element of Wind"
+        "Element of Wind",
+        "A Broom",
+        "A Shovel"
       ]
     },
     {
@@ -21253,7 +21239,33 @@
         "Mojax Hikspin",
         "Sir Lucan D`Lere"
       ],
-      "expReward": true
+      "expReward": true,
+      "factions": [
+        {
+          "name": "The Freeport Militia",
+          "up": true
+        },
+        {
+          "name": "Coalition of Tradefolk Underground",
+          "up": true
+        },
+        {
+          "name": "Knights of Truth",
+          "up": false
+        },
+        {
+          "name": "Priests of Marr",
+          "up": false
+        },
+        {
+          "name": "Dismal Rage",
+          "up": true
+        },
+        {
+          "name": "Opal Dark Briar",
+          "up": true
+        }
+      ]
     },
     {
       "name": "Messages For Neriak",
@@ -22307,15 +22319,18 @@
       "factions": [
         {
           "name": "Dark Ones",
-          "up": true
+          "up": true,
+          "amount": 5
         },
         {
           "name": "Shadowknights of Night Keep",
-          "up": true
+          "up": true,
+          "amount": 5
         },
         {
           "name": "Frogloks of Guk",
-          "up": false
+          "up": false,
+          "amount": -1
         }
       ]
     },
@@ -22447,6 +22462,7 @@
     {
       "name": "Muffin Quests",
       "page": "Muffin Quests",
+      "eraTag": "Classic",
       "requiredItems": [
         "Muffin Tin",
         "Clump of Dough",
@@ -22672,6 +22688,7 @@
     {
       "name": "Necromancer Skullcap Quests",
       "page": "Necromancer Skullcap Quests",
+      "eraTag": "Kunark",
       "startZone": "West Cabilis",
       "giver": "Master Xydoz and others",
       "minLevel": 4,
@@ -26392,7 +26409,6 @@
         "Silver Chained Locket",
         "Ancient Longsword",
         "Softly glowing stone",
-        "Summoned: Firefly Globe",
         "Warmly Glowing Stone",
         "Refined Ancient Sword",
         "Refined Mithril Blade",
@@ -27898,11 +27914,13 @@
         },
         {
           "name": "Order of Three",
-          "up": true
+          "up": true,
+          "amount": 400
         },
         {
           "name": "Bloodsabers",
-          "up": false
+          "up": false,
+          "amount": -100
         },
         {
           "name": "Guards of Qeynos",
@@ -27910,7 +27928,8 @@
         },
         {
           "name": "Opal Dark Briar",
-          "up": false
+          "up": false,
+          "amount": -60
         },
         {
           "name": "Circle Of Unseen Hands",
@@ -29255,37 +29274,19 @@
       "eraTag": "Kunark",
       "startZone": "Trakanon's Teeth",
       "giver": "Emperor Ganak",
-      "minLevel": 1,
+      "minLevel": 25,
       "classes": [
         "All"
       ],
       "relatedZones": [
-        "Burning Woods",
-        "Chardok",
-        "Dreadlands",
-        "Firiona Vie",
-        "Kaesora",
         "Karnor's Castle",
-        "Lake of Ill Omen",
+        "Tomar's Terrorfields",
         "Old Sebilis",
-        "Swamp of No Hope",
-        "Timorous Deep",
-        "Warsliks Woods"
+        "Trakanon's Teeth"
       ],
       "relatedNpcs": [
-        "A Bloodgill Marauder",
-        "An Ancient Jarsath",
-        "Niblek",
-        "Pained Soul",
-        "Professor Akabao",
-        "Rotting skeleton",
-        "Slixin Klex",
-        "Ssolet Dnaas",
         "Trakanon",
-        "Verix Kyloxs Remains",
-        "Xiblin Fizzlebik",
-        "froglok forager",
-        "froglok hunter"
+        "Drusilla Sathir"
       ],
       "rewards": [
         {
@@ -29298,11 +29299,7 @@
       "requiredItems": [
         "Trakanon's Tooth",
         "Medallion of the Kunzar",
-        "Medallion of the Nathsar",
-        "Medallion of the Jarsath",
-        "Medallion of the Obulus",
-        "Medallion of the Kylong",
-        "Piece of a medallion"
+        "Medallion of the Nathsar"
       ]
     },
     {
@@ -35350,7 +35347,9 @@
         "Svinal Wyspin"
       ],
       "requiredItems": [
-        "Capt. Orlin's Spiced Ale"
+        "Capt. Orlin's Spiced Ale",
+        "Metal Disk",
+        "Copper Band"
       ],
       "expReward": true,
       "factions": [
@@ -38399,12 +38398,9 @@
       "name": "Unfortunate News",
       "page": "Unfortunate News",
       "eraTag": "Classic",
-      "startZone": "Finishing the quest Call for Aid",
+      "startZone": "Lake Nerius",
       "classes": [
         "ALL"
-      ],
-      "relatedZones": [
-        "Lake Nerius"
       ],
       "relatedNpcs": [
         "Dorian G`Wyn"
@@ -39058,7 +39054,6 @@
     {
       "name": "Warrior Epic Quest",
       "page": "Warrior Epic Quest",
-      "eraTag": "Epics",
       "startZone": "East Freeport",
       "giver": "Kargek Redblade, Wenden Blackhammer",
       "classes": [
@@ -39707,6 +39702,38 @@
       ]
     },
     {
+      "name": "What Happened Here?",
+      "page": "What Happened Here?",
+      "startZone": "New Sebilis Expedition",
+      "giver": "Commander Riteb (Warrior Guildmaster)",
+      "minLevel": 1,
+      "classes": [
+        "Beastlord",
+        "Monk",
+        "Necromancer",
+        "Shadow Knight",
+        "Shaman",
+        "Warrior"
+      ],
+      "relatedNpcs": [
+        "Defector Jabitzu",
+        "Orator Zikorisy",
+        "Flaming Wraith"
+      ],
+      "rewards": [
+        {
+          "name": "New Sebilisian Bindings"
+        }
+      ],
+      "factions": [
+        {
+          "name": "New Sebilisian Expedition",
+          "up": true,
+          "amount": 250
+        }
+      ]
+    },
+    {
       "name": "What's going on here",
       "page": "What's going on here",
       "startZone": "Lake Nerius",
@@ -39962,7 +39989,7 @@
     {
       "name": "Wizard Epic Quest",
       "page": "Wizard Epic Quest",
-      "eraTag": "Epics",
+      "eraTag": "Kunark",
       "startZone": "Temple of Solusek Ro",
       "giver": "Solomen",
       "classes": [

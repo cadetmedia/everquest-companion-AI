@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-11-01T17:29:52.542Z",
+  "scrapedAt": "2026-12-10T11:18:55.042Z",
   "source": "eqlwiki.com — Category:NPCs/Named Mobs/Merchants/Raid Encounters ∪ embeddedin Template:Namedmobpage/MerchantPage, filtered to pages opening a mob template + recentchanges delta (scripts/scrape-delta.mts)",
   "mobs": [
     {
@@ -501,8 +501,7 @@
         "Barbed Bone Chips",
         "Bone Barbs"
       ],
-      "image": "npc_a_barbed_bone_skeleton.png",
-      "noImage": true
+      "image": "npc_a_barbed_bone_skeleton.png"
     },
     {
       "page": "A barbed succulent",
@@ -635,6 +634,27 @@
         "Bat Fur"
       ],
       "image": "npc_a_bat.png"
+    },
+    {
+      "page": "A batling spiritchanneler",
+      "eraTag": "Classic",
+      "name": "a batling spiritchanneler",
+      "level": "18",
+      "zones": [
+        "The Warrens"
+      ],
+      "drops": [
+        "Bathide Wristband",
+        "Tiny Brass Shuriken",
+        "Tiny Brass Tonto"
+      ],
+      "loc": [
+        {
+          "ns": 408,
+          "ew": 153
+        }
+      ],
+      "image": "npc_a_batling_spiritchanneler.png"
     },
     {
       "page": "A Bear Cub",
@@ -969,8 +989,7 @@
       "notices": [
         "delete",
         "DNE"
-      ],
-      "noImage": true
+      ]
     },
     {
       "page": "A black reaver",
@@ -2045,8 +2064,7 @@
       "image": "npc_a_brittle_skeleton.png",
       "commonDrops": [
         "Bone Chips"
-      ],
-      "noImage": true
+      ]
     },
     {
       "page": "A broken golem",
@@ -2895,8 +2913,7 @@
       "otherNames": [
         "A caimen"
       ],
-      "image": "npc_a_caiman.png",
-      "noImage": true
+      "image": "npc_a_caiman.png"
     },
     {
       "page": "A Carrion Bat",
@@ -2959,8 +2976,7 @@
         }
       ],
       "outOfEra": true,
-      "image": "npc_a_carrion_beetle_hatchling.png",
-      "noImage": true
+      "image": "npc_a_carrion_beetle_hatchling.png"
     },
     {
       "page": "A carrion ghoul",
@@ -5631,8 +5647,7 @@
         "-30",
         "-30"
       ],
-      "image": "npc_a_clockwork_bowyer.png",
-      "noImage": true
+      "image": "npc_a_clockwork_bowyer.png"
     },
     {
       "page": "A Clockwork Brewmaster",
@@ -5719,8 +5734,7 @@
         "-30",
         "-30"
       ],
-      "image": "npc_a_clockwork_fletcher.png",
-      "noImage": true
+      "image": "npc_a_clockwork_fletcher.png"
     },
     {
       "page": "A Clockwork Grocer",
@@ -7320,8 +7334,7 @@
         "Northern Desert of Ro",
         "Southern Desert of Ro"
       ],
-      "image": "npc_a_coyote.png",
-      "noImage": true
+      "image": "npc_a_coyote.png"
     },
     {
       "page": "A Cracked Skeleton",
@@ -7621,8 +7634,7 @@
         "Chunk of Meat",
         "Gator Meat"
       ],
-      "image": "npc_a_crocodile.png",
-      "noImage": true
+      "image": "npc_a_crocodile.png"
     },
     {
       "page": "A crocodile (Lake Rathe)",
@@ -9728,8 +9740,7 @@
         "Small Cloth Sleeves",
         "Small Cloth Veil",
         "Small Cloth Wristband"
-      ],
-      "noImage": true
+      ]
     },
     {
       "page": "A Decaying Skeleton",
@@ -9976,8 +9987,7 @@
         "Rusty Weapons",
         "Short Beer",
         "Silver Amulet"
-      ],
-      "noImage": true
+      ]
     },
     {
       "page": "A Dervish Thug",
@@ -13054,6 +13064,22 @@
       "noImage": true
     },
     {
+      "page": "A fading spectre",
+      "eraTag": "Classic",
+      "name": "a fading spectre",
+      "level": "9",
+      "zones": [
+        "Toxxulia Forest"
+      ],
+      "loc": [
+        {
+          "ns": -1239,
+          "ew": 415
+        }
+      ],
+      "image": "npc_a_fading_spectre.png"
+    },
+    {
       "page": "A Fae Drake",
       "name": "a fae drake",
       "level": "5",
@@ -13377,8 +13403,7 @@
         "-30",
         "-30"
       ],
-      "image": "npc_a_faerie_guard.png",
-      "noImage": true
+      "image": "npc_a_faerie_guard.png"
     },
     {
       "page": "A Faerie Guard (Lesser Faydark)",
@@ -13392,7 +13417,6 @@
         "Twice-Woven Cloak",
         "Twice-Woven Silk",
         "Fairy Dust",
-        "Morning Dew",
         "Power of Earth"
       ],
       "loc": [
@@ -13421,8 +13445,7 @@
         "-30",
         "-30"
       ],
-      "image": "npc_a_faerie_guard.png",
-      "noImage": true
+      "image": "npc_a_faerie_guard.png"
     },
     {
       "page": "A Faerie Maiden",
@@ -13955,8 +13978,7 @@
         "Piece of Rat Fur",
         "Rat Whiskers"
       ],
-      "image": "npc_a_female_rat.png",
-      "noImage": true
+      "image": "npc_a_female_rat.png"
     },
     {
       "page": "A Feral Amalgam",
@@ -14214,8 +14236,7 @@
         "-3",
         "1"
       ],
-      "image": "npc_a_ferocious_kobold.png",
-      "noImage": true
+      "image": "npc_a_ferocious_kobold.png"
     },
     {
       "page": "A Festering Hag",
@@ -14514,6 +14535,24 @@
         "10"
       ],
       "image": "a_fiery_watcher.png",
+      "noImage": true
+    },
+    {
+      "page": "A filthy rat",
+      "eraTag": "Velious",
+      "name": "a filthy rat",
+      "level": "9",
+      "zones": [
+        "The Warrens"
+      ],
+      "drops": [
+        "Rat Ears",
+        "Rat Eye",
+        "Rat Meat",
+        "Rat Whiskers"
+      ],
+      "outOfEra": true,
+      "image": "npc_a_filthy_rat.png",
       "noImage": true
     },
     {
@@ -14827,8 +14866,7 @@
       "zones": [
         "Various Zones"
       ],
-      "image": "npc_a_fish.png",
-      "noImage": true
+      "image": "npc_a_fish.png"
     },
     {
       "page": "A flighty fiend",
@@ -15040,19 +15078,18 @@
     {
       "page": "A forbidden scribe",
       "name": "a forbidden scribe",
-      "level": "30",
+      "level": "50",
       "zones": [
-        "West Cabilis"
+        "Cabilis"
       ],
       "loc": [
         {
-          "ns": -393,
-          "ew": -31
+          "ns": -101,
+          "ew": 638
         }
       ],
       "merchant": true,
-      "image": "npc_a_forbidden_scribe.png",
-      "noImage": true
+      "image": "npc_a_forbidden_scribe.png"
     },
     {
       "page": "A Forest Giant",
@@ -21192,8 +21229,7 @@
         "10",
         "10"
       ],
-      "image": "npc_a_giant_diseased_rat.png",
-      "noImage": true
+      "image": "npc_a_giant_diseased_rat.png"
     },
     {
       "page": "A giant frenzied leech",
@@ -21425,8 +21461,7 @@
       "zones": [
         "South Ro"
       ],
-      "image": "npc_a_giant_rattlesnake.png",
-      "noImage": true
+      "image": "npc_a_giant_rattlesnake.png"
     },
     {
       "page": "A Giant Scarab",
@@ -21534,8 +21569,7 @@
           "pct": 100
         }
       ],
-      "image": "npc_a_giant_skeleton.png",
-      "noImage": true
+      "image": "npc_a_giant_skeleton.png"
     },
     {
       "page": "A Giant Snake (Blackburrow)",
@@ -21630,25 +21664,24 @@
         "A Spider Venom Sac",
         "Spider Legs"
       ],
-      "image": "npc_a_giant_spider.png",
-      "noImage": true
+      "image": "npc_a_giant_spider.png"
     },
     {
       "page": "A giant swamp leech",
       "eraTag": "Kunark",
       "name": "a giant swamp leech",
-      "level": "3",
+      "level": "3-5",
       "zones": [
         "Swamp of No Hope",
-        "East Cabilis"
+        "Cabilis (sewers)"
       ],
       "drops": [
         "Giant Blood Sac",
-        "Leech Husk"
+        "Leech Husk",
+        "Red Globule"
       ],
       "outOfEra": true,
-      "image": "npc_a_giant_swamp_leech.png",
-      "noImage": true
+      "image": "npc_a_giant_swamp_leech.png"
     },
     {
       "page": "A giant thicket rat",
@@ -21732,8 +21765,7 @@
           "pct": 100
         }
       ],
-      "image": "npc_a_giant_thistle_snake.jpg",
-      "noImage": true
+      "image": "npc_a_giant_thistle_snake.png"
     },
     {
       "page": "A giant wasp",
@@ -21944,8 +21976,7 @@
         "High Quality Bear Skin",
         "Polar Bear Skin",
         "Ruined Bear Pelt"
-      ],
-      "noImage": true
+      ]
     },
     {
       "page": "A glacier mastodon",
@@ -23654,8 +23685,7 @@
         "Rusty Warhammer",
         "Rusty Rapier"
       ],
-      "image": "npc_a_gnome_skeleton.png",
-      "noImage": true
+      "image": "npc_a_gnome_skeleton.png"
     },
     {
       "page": "A Gnome Slave",
@@ -24987,7 +25017,7 @@
       "name": "A goblin hunter",
       "level": "8-10",
       "zones": [
-        "Lake of Ill Omen"
+        "Lake of Ill Omen - near Cabilis"
       ],
       "drops": [
         "Goblin Hunter Javelin"
@@ -24998,8 +25028,7 @@
       "factionAmounts": [
         "-30"
       ],
-      "image": "npc_a_goblin_hunter.png",
-      "noImage": true
+      "image": "npc_a_goblin_hunter.png"
     },
     {
       "page": "A goblin interrogator",
@@ -25609,8 +25638,7 @@
         "5",
         "5"
       ],
-      "image": "npc_a_goblin_peon.png",
-      "noImage": true
+      "image": "npc_a_goblin_peon.png"
     },
     {
       "page": "A goblin pit fighter",
@@ -26818,16 +26846,15 @@
         "Goblins of Cleaving Tooth",
         "Goblins of Mountain Death",
         "Legion of Cabilis",
-        "Inhabitants of Firiona Vie"
+        "Foreign Quarter Inhabitants"
       ],
       "factionAmounts": [
-        "-30",
-        "-30",
-        "10",
-        "10"
+        "-1",
+        "-1",
+        "5",
+        "5"
       ],
-      "image": "npc_a_goblin_watcher.png",
-      "noImage": true
+      "image": "npc_a_goblin_watcher.png"
     },
     {
       "page": "A Goblin Whelp",
@@ -27958,6 +27985,24 @@
       "image": "npc_a_greater_sphinx.png"
     },
     {
+      "page": "A greater spirit",
+      "eraTag": "Kunark",
+      "name": "a greater spirit",
+      "level": "1",
+      "zones": [
+        "Erud's Crossing",
+        "North Freeport"
+      ],
+      "loc": [
+        {
+          "ns": -1583,
+          "ew": 4174
+        }
+      ],
+      "outOfEra": true,
+      "image": "npc_a_greater_spirit.png"
+    },
+    {
       "page": "A greater zombie",
       "name": "a greater zombie",
       "level": "18-19",
@@ -28213,8 +28258,7 @@
         "Medium Quality Bear Skin",
         "High Quality Bear Skin"
       ],
-      "image": "npc_a_grizzly_bear.png",
-      "noImage": true
+      "image": "npc_a_grizzly_bear.png"
     },
     {
       "page": "A Guard",
@@ -28987,8 +29031,7 @@
         "-30",
         "10"
       ],
-      "image": "npc_a_hatchling.png",
-      "noImage": true
+      "image": "npc_a_hatchling.png"
     },
     {
       "page": "A Hatebone Drake",
@@ -32095,6 +32138,26 @@
       "noImage": true
     },
     {
+      "page": "A king snake",
+      "eraTag": "Classic",
+      "name": "a king snake",
+      "level": "1",
+      "zones": [
+        "Qeynos Hills"
+      ],
+      "drops": [
+        "Snake Fang",
+        "Snake Scales"
+      ],
+      "loc": [
+        {
+          "ns": 3210,
+          "ew": -53
+        }
+      ],
+      "image": "npc_a_king_snake.png"
+    },
+    {
       "page": "A Kiraikuei",
       "eraTag": "Classic",
       "name": "a kiraikuei",
@@ -32468,8 +32531,7 @@
       "image": "npc_a_knight_of_innoruuk.png",
       "commonDrops": [
         "Classic Raid Tier Treasures"
-      ],
-      "noImage": true
+      ]
     },
     {
       "page": "A Koalindl",
@@ -32630,6 +32692,19 @@
         }
       ],
       "image": "npc_a_kobold_caster.png",
+      "noImage": true
+    },
+    {
+      "page": "A kobold champion",
+      "eraTag": "Classic",
+      "name": "NPC Name",
+      "zones": [
+        "Zone_name"
+      ],
+      "drops": [
+        "None"
+      ],
+      "image": "npc_name.png",
       "noImage": true
     },
     {
@@ -32822,6 +32897,38 @@
       "image": "npc_solusek_kobold_king.png"
     },
     {
+      "page": "A kobold master blacksmith",
+      "eraTag": "Velious",
+      "name": "a kobold master blacksmith",
+      "level": "12",
+      "zones": [
+        "The Warrens"
+      ],
+      "drops": [
+        "Tarnished Warhammer"
+      ],
+      "loc": [
+        {
+          "ns": 574,
+          "ew": -625
+        }
+      ],
+      "outOfEra": true,
+      "factions": [
+        "Clan Kolbok",
+        "Heretics",
+        "High Guard of Erudin",
+        "Kerra Isle"
+      ],
+      "factionAmounts": [
+        "-4",
+        "5",
+        "+",
+        "+"
+      ],
+      "image": "npc_a_kobold_master_blacksmith.png"
+    },
+    {
       "page": "A Kobold Missionary",
       "name": "a kobold missionary",
       "level": "26",
@@ -32850,6 +32957,19 @@
         "+"
       ],
       "image": "npc_a_kobold_missionary.png"
+    },
+    {
+      "page": "A kobold noble",
+      "eraTag": "Classic",
+      "name": "NPC Name",
+      "zones": [
+        "Zone_name"
+      ],
+      "drops": [
+        "None"
+      ],
+      "image": "npc_name.png",
+      "noImage": true
     },
     {
       "page": "A Kobold Outcast",
@@ -32948,6 +33068,18 @@
       "noImage": true
     },
     {
+      "page": "A kobold priest",
+      "eraTag": "Classic",
+      "name": "NPC Name",
+      "zones": [
+        "Nagafen's Lair"
+      ],
+      "drops": [
+        "None"
+      ],
+      "image": "npc_kobold_priest.png"
+    },
+    {
       "page": "A kobold prisoner",
       "eraTag": "Classic",
       "name": "A kobold prisoner",
@@ -33021,8 +33153,7 @@
         "1",
         "1"
       ],
-      "image": "npc_a_kobold_runt.png",
-      "noImage": true
+      "image": "npc_a_kobold_runt.png"
     },
     {
       "page": "A kobold runt (Steamfont)",
@@ -33048,8 +33179,7 @@
         "-30",
         "10"
       ],
-      "image": "npc_a_kobold_runt.png",
-      "noImage": true
+      "image": "npc_a_kobold_runt.png"
     },
     {
       "page": "A Kobold Scout",
@@ -33104,8 +33234,7 @@
         "-30",
         "10"
       ],
-      "image": "npc_a_kobold_scout.png",
-      "noImage": true
+      "image": "npc_a_kobold_scout.png"
     },
     {
       "page": "A kobold scout (Toxxulia)",
@@ -33140,8 +33269,7 @@
         "Pristine Kobold Pelt",
         "Useless Cloth Cap"
       ],
-      "image": "npc_a_kobold_scout.png",
-      "noImage": true
+      "image": "npc_a_kobold_scout.png"
     },
     {
       "page": "A Kobold Sentinel",
@@ -33200,8 +33328,7 @@
         "10",
         "10"
       ],
-      "image": "npc_a_kobold_sentry.png",
-      "noImage": true
+      "image": "npc_a_kobold_sentry.png"
     },
     {
       "page": "A Kobold Shaman",
@@ -33314,8 +33441,7 @@
         "+",
         "+"
       ],
-      "image": "npc_a_kobold_wanderer.png",
-      "noImage": true
+      "image": "npc_a_kobold_wanderer.png"
     },
     {
       "page": "A Kobold Watcher",
@@ -33505,8 +33631,7 @@
         "-30",
         "10"
       ],
-      "image": "npc_a_krag_elder.png",
-      "noImage": true
+      "image": "npc_a_krag_elder.png"
     },
     {
       "page": "A krom zek spy",
@@ -33946,6 +34071,34 @@
       "noImage": true
     },
     {
+      "page": "A large field rat",
+      "eraTag": "Classic",
+      "name": "NPC Name",
+      "zones": [
+        "Zone_name"
+      ],
+      "drops": [
+        "None"
+      ],
+      "image": "npc_name.png",
+      "noImage": true
+    },
+    {
+      "page": "A large fire beetle",
+      "eraTag": "Classic",
+      "name": "a large fire beetle",
+      "level": "6-7",
+      "zones": [
+        "East Commonlands",
+        "Toxxulia Forest"
+      ],
+      "drops": [
+        "Fire Beetle Eye",
+        "Fire Beetle Leg"
+      ],
+      "image": "npc_a_large_fire_beetle.png"
+    },
+    {
       "page": "A large fruit bat",
       "name": "a large fruit bat",
       "level": "6",
@@ -34208,8 +34361,7 @@
           "pct": 100
         }
       ],
-      "image": "npc_a_large_rattlesnake.png",
-      "noImage": true
+      "image": "npc_a_large_rattlesnake.png"
     },
     {
       "page": "A large scorpion",
@@ -34440,8 +34592,7 @@
         "Spiderling Eye",
         "Spider Silk"
       ],
-      "image": "npc_a_large_widow.png",
-      "noImage": true
+      "image": "npc_a_large_widow.png"
     },
     {
       "page": "A large wisp",
@@ -34975,8 +35126,7 @@
           "ew": -1458
         }
       ],
-      "image": "npc_a_lesser_ebon_drake.png",
-      "noImage": true
+      "image": "npc_a_lesser_ebon_drake.png"
     },
     {
       "page": "A Lesser Guardian",
@@ -35674,8 +35824,7 @@
       "factionAmounts": [
         "-30"
       ],
-      "image": "npc_a_lizardman_mystic.png",
-      "noImage": true
+      "image": "npc_a_lizardman_mystic.png"
     },
     {
       "page": "A lizard man warrior",
@@ -36078,8 +36227,7 @@
       "notices": [
         "delete",
         "DNE"
-      ],
-      "noImage": true
+      ]
     },
     {
       "page": "A lizardman scout",
@@ -36284,8 +36432,7 @@
         "-30",
         "10"
       ],
-      "image": "npc_a_lizardman_watcher.png",
-      "noImage": true
+      "image": "npc_a_lizardman_watcher.png"
     },
     {
       "page": "A Loathling Lich",
@@ -36686,8 +36833,7 @@
           "pct": 7
         }
       ],
-      "image": "npc_a_madman.png",
-      "noImage": true
+      "image": "npc_a_madman.png"
     },
     {
       "page": "A Magician",
@@ -36933,13 +37079,12 @@
       "page": "A Marsh Leech",
       "eraTag": "Kunark",
       "name": "a marsh leech",
-      "level": "6",
+      "level": "5-6",
       "zones": [
         "Swamp of No Hope"
       ],
       "outOfEra": true,
-      "image": "npc_a_marsh_leech.png",
-      "noImage": true
+      "image": "npc_a_marsh_leech.png"
     },
     {
       "page": "A massive walrus",
@@ -37462,8 +37607,7 @@
       "factionAmounts": [
         "-30"
       ],
-      "image": "npc_a_mimic.png",
-      "noImage": true
+      "image": "npc_a_mimic.png"
     },
     {
       "page": "A mimic (Clan RunnyEye)",
@@ -37545,8 +37689,7 @@
         "Fire Beetle Eye",
         "Fire Beetle Leg"
       ],
-      "image": "npc_a_minor_scarab.png",
-      "noImage": true
+      "image": "npc_a_minor_scarab.png"
     },
     {
       "page": "A Minotaur",
@@ -37778,6 +37921,27 @@
       ],
       "image": "npc_a_mischievious_batling.png",
       "noImage": true
+    },
+    {
+      "page": "A mischievous batling",
+      "eraTag": "Classic",
+      "name": "a mischievous batling",
+      "level": "15-17",
+      "zones": [
+        "The Warrens"
+      ],
+      "drops": [
+        "Silver Ring",
+        "Tiny Brass Shuriken",
+        "Tiny Brass Tonto"
+      ],
+      "loc": [
+        {
+          "ns": 311,
+          "ew": 25
+        }
+      ],
+      "image": "npc_a_mischievous_batling.png"
     },
     {
       "page": "A miserable slave",
@@ -38042,6 +38206,33 @@
       "noImage": true
     },
     {
+      "page": "A mortuary fungus",
+      "eraTag": "Classic",
+      "name": "A mortuary fungus",
+      "level": "?",
+      "zones": [
+        "The Estate of Unrest"
+      ],
+      "drops": [
+        "Fungus Eye"
+      ],
+      "loc": [
+        {
+          "ns": 658.76,
+          "ew": 96.41,
+          "z": -18.19
+        }
+      ],
+      "image": "?",
+      "commonDrops": [
+        "Amanita Phalloide",
+        "Bloodstone",
+        "Carnelian",
+        "Fine Steel Scimitar"
+      ],
+      "noImage": true
+    },
+    {
       "page": "A Mosquito",
       "eraTag": "Kunark",
       "name": "a mosquito",
@@ -38124,8 +38315,7 @@
       "factionAmounts": [
         "-30"
       ],
-      "image": "npc_a_mountain_brownie.png",
-      "noImage": true
+      "image": "npc_a_mountain_brownie.png"
     },
     {
       "page": "A mountain giant brae",
@@ -39310,6 +39500,19 @@
       "noImage": true
     },
     {
+      "page": "A noxious spider",
+      "eraTag": "Classic",
+      "name": "NPC Name",
+      "zones": [
+        "Zone_name"
+      ],
+      "drops": [
+        "None"
+      ],
+      "image": "npc_name.png",
+      "noImage": true
+    },
+    {
       "page": "A one-eyed gnoll",
       "eraTag": "Classic",
       "name": "a one-eyed gnoll",
@@ -39720,8 +39923,7 @@
         "Rusty Long Sword",
         "Zombie Skin"
       ],
-      "image": "npc_a_parched_zombie.png",
-      "noImage": true
+      "image": "npc_a_parched_zombie.png"
     },
     {
       "page": "A passage of flame",
@@ -41130,8 +41332,7 @@
         "-30",
         "-30"
       ],
-      "image": "npc_a_pixie.png",
-      "noImage": true
+      "image": "npc_a_pixie.png"
     },
     {
       "page": "A pixie jongleur",
@@ -42033,8 +42234,7 @@
         "Puma Skin",
         "Ruined Cat Pelt"
       ],
-      "image": "npc_a_puma.png",
-      "noImage": true
+      "image": "npc_a_puma.png"
     },
     {
       "page": "A Putrid Skeleton",
@@ -42874,8 +43074,7 @@
           "pct": 100
         }
       ],
-      "image": "npc_a_rattlesnake.png",
-      "noImage": true
+      "image": "npc_a_rattlesnake.png"
     },
     {
       "page": "A ravenous brute",
@@ -43605,6 +43804,7 @@
     },
     {
       "page": "A rogue shaman",
+      "eraTag": "Kunark",
       "name": "a rogue shaman",
       "level": "8-9",
       "zones": [
@@ -43612,7 +43812,7 @@
         "Warslik's Woods"
       ],
       "drops": [
-        "A Mandible",
+        "Mandible",
         "Jawless Skull"
       ],
       "loc": [
@@ -43625,6 +43825,7 @@
           "ew": -3420
         }
       ],
+      "outOfEra": true,
       "factions": [
         "The Forsaken",
         "Brood of Kotiz"
@@ -43633,8 +43834,7 @@
         "-",
         "+"
       ],
-      "image": "id4448.png",
-      "noImage": true
+      "image": "npc_a_rogue_shaman.png"
     },
     {
       "page": "A Rolling Plains Steed",
@@ -43874,6 +44074,20 @@
       "image": "npc_a_rotting_citizen.png"
     },
     {
+      "page": "A rotting flesh hunter",
+      "eraTag": "Kunark",
+      "name": "a rotting flesh hunter",
+      "level": "16",
+      "zones": [
+        "Field of Bone"
+      ],
+      "drops": [
+        "Zombie Flesh"
+      ],
+      "outOfEra": true,
+      "image": "npc_a_rotting_flesh_hunter.png"
+    },
+    {
       "page": "A Rotting Initiate",
       "name": "a rotting initiate",
       "level": "7",
@@ -44034,8 +44248,7 @@
       "factionAmounts": [
         "-30"
       ],
-      "image": "npc_a_runaway_clockwork.png",
-      "noImage": true
+      "image": "npc_a_runaway_clockwork.png"
     },
     {
       "page": "A Runnyeye Conscript",
@@ -45414,8 +45627,7 @@
         "-30",
         "10"
       ],
-      "image": "a_sarnak_broodling.png",
-      "noImage": true
+      "image": "a_sarnak_broodling.png"
     },
     {
       "page": "A sarnak caedosaur",
@@ -45832,6 +46044,22 @@
       ],
       "image": "npc_a_sarnak_gem_oracle.png",
       "noImage": true
+    },
+    {
+      "page": "A sarnak ghost",
+      "eraTag": "Classic",
+      "name": "a sarnak ghost",
+      "level": "13",
+      "zones": [
+        "New Sebilis Expedition"
+      ],
+      "loc": [
+        {
+          "ns": -746,
+          "ew": -295
+        }
+      ],
+      "image": "npc_a_sarnak_ghost.png"
     },
     {
       "page": "A Sarnak Hatchling",
@@ -46921,25 +47149,14 @@
       ],
       "drops": [
         "Scaled Prowler Cloak",
-        "Scaled Prowler Belt"
-      ],
-      "loc": [
-        {
-          "ns": 1287,
-          "ew": 3407,
-          "pct": 5
-        },
-        {
-          "ns": 1272,
-          "ew": 3304
-        }
+        "Scaled Prowler Belt",
+        "Loose Scale"
       ],
       "outOfEra": true,
+      "image": "ScaledProwlerXebekil_Side.png",
       "otherNames": [
         "Scaled Prowler"
-      ],
-      "image": "ScaledProwlerXebekil_Side.png",
-      "noImage": true
+      ]
     },
     {
       "page": "A scaled wolf",
@@ -47528,8 +47745,7 @@
         "+",
         "+"
       ],
-      "image": "npc_a_scouting_kobold.png",
-      "noImage": true
+      "image": "npc_a_scouting_kobold.png"
     },
     {
       "page": "A Scrawny Gnoll",
@@ -51301,6 +51517,7 @@
       ],
       "drops": [
         "Shield of Kurn",
+        "Bone-Covered Plate Arms",
         "Fine Steel Long Sword"
       ],
       "loc": [
@@ -51389,8 +51606,7 @@
           "ew": -1704
         }
       ],
-      "image": "npc_a_skeletal_monk.png",
-      "noImage": true
+      "image": "npc_a_skeletal_monk.png"
     },
     {
       "page": "A skeletal soldier",
@@ -52183,8 +52399,7 @@
       "notices": [
         "delete",
         "DNE"
-      ],
-      "noImage": true
+      ]
     },
     {
       "page": "A small mountain lion",
@@ -52203,8 +52418,7 @@
       "notices": [
         "delete",
         "DNE"
-      ],
-      "noImage": true
+      ]
     },
     {
       "page": "A smelly slave",
@@ -53016,6 +53230,28 @@
         "Peridot"
       ],
       "image": "npc_a_spectral_beguiler.png",
+      "noImage": true
+    },
+    {
+      "page": "A spectral courier",
+      "eraTag": "Kunark",
+      "name": "A spectral courier",
+      "level": "34",
+      "zones": [
+        "City of Mist"
+      ],
+      "drops": [
+        "Student's Log"
+      ],
+      "loc": [
+        {
+          "ns": -157,
+          "ew": -519.7,
+          "z": 5.37
+        }
+      ],
+      "outOfEra": true,
+      "image": "?",
       "noImage": true
     },
     {
@@ -54363,6 +54599,19 @@
       "image": "npc_a_stone_skeleton.png"
     },
     {
+      "page": "A stone spider",
+      "eraTag": "Classic",
+      "name": "NPC Name",
+      "zones": [
+        "Zone_name"
+      ],
+      "drops": [
+        "None"
+      ],
+      "image": "npc_name.png",
+      "noImage": true
+    },
+    {
       "page": "A stonegazer cockatrice",
       "eraTag": "Kunark",
       "name": "a stonegazer cockatrice",
@@ -55048,14 +55297,14 @@
       "name": "a swamp leech",
       "level": "1",
       "zones": [
-        "Swamp of No Hope"
+        "Swamp of No Hope",
+        "Cabilis"
       ],
       "drops": [
         "Leech Husk"
       ],
       "outOfEra": true,
-      "image": "npc_a_swamp_leech.png",
-      "noImage": true
+      "image": "npc_a_swamp_leech.png"
     },
     {
       "page": "A swampwater crocodile",
@@ -55579,7 +55828,12 @@
       ],
       "commonDrops": [
         "Fine Steel Warhammer",
-        "Steel Knuckles"
+        "Steel Knuckles",
+        "Fine Steel Long Sword",
+        "Fine Steel Morning Star",
+        "Amber",
+        "Ringmail Coat",
+        "Ringmail Coif"
       ],
       "noImage": true
     },
@@ -55661,7 +55915,20 @@
         "Iron Visor",
         "Jade",
         "Ringmail Coat",
-        "Ringmail Coif"
+        "Ringmail Coif",
+        "Amber",
+        "Ringmail Gloves",
+        "Fine Steel Long Sword",
+        "Ringmail Mantle",
+        "Fine Steel Morning Star",
+        "Ringmail Bracelet",
+        "Fine Steel Spear",
+        "Weighted Gloves",
+        "Ringmail Cape",
+        "Ringmail Pants",
+        "Ringmail Boots",
+        "Steel Knuckles",
+        "Ringmail Sleeves"
       ]
     },
     {
@@ -56306,8 +56573,7 @@
           "pct": 100
         }
       ],
-      "image": "npc_a_thistle_snake.jpg",
-      "noImage": true
+      "image": "npc_a_thistle_snake.png"
     },
     {
       "page": "A thorn drakeling",
@@ -57400,6 +57666,33 @@
         "-10"
       ],
       "image": "npc_a_tizmak_warrior.png",
+      "noImage": true
+    },
+    {
+      "page": "A tormented dead",
+      "eraTag": "Classic",
+      "name": "A tormented dead",
+      "level": "?",
+      "zones": [
+        "The Estate of Unrest"
+      ],
+      "loc": [
+        {
+          "ns": 49.69,
+          "ew": 1.69,
+          "z": 5.69
+        }
+      ],
+      "image": "?",
+      "commonDrops": [
+        "Zombie Skin",
+        "Grave Mold",
+        "Amanita Phalloide",
+        "Bronze Knuckles",
+        "Bronze Mace",
+        "Bronze Battle Axe",
+        "Bronze Long Sword"
+      ],
       "noImage": true
     },
     {
@@ -59950,6 +60243,26 @@
       "image": "npc_a_windrider_drake.png"
     },
     {
+      "page": "A withering skeleton",
+      "eraTag": "Classic",
+      "name": "a withering skeleton",
+      "level": "5",
+      "zones": [
+        "New Sebilis Expedition"
+      ],
+      "drops": [
+        "Bone Chips",
+        "Rusty Sheer Blade",
+        "Tarnished Shan`Tok"
+      ],
+      "image": "npc_a_withering_skeleton.png",
+      "commonDrops": [
+        "Tarnished Sheer Blade",
+        "Rusty Shan`Tok",
+        "Tarnished Fer`Esh"
+      ]
+    },
+    {
       "page": "A Wizened Herb Collector",
       "eraTag": "Chardok Revamp",
       "name": "a Wizened Herb Collector",
@@ -60292,8 +60605,7 @@
         "Tears of Prexus"
       ],
       "outOfEra": true,
-      "image": "npc_a_wraith.png",
-      "noImage": true
+      "image": "npc_a_wraith.png"
     },
     {
       "page": "A wulfware lonewolf",
@@ -60558,8 +60870,7 @@
           "pct": 100
         }
       ],
-      "image": "npc_a_young_ebon_drake.png",
-      "noImage": true
+      "image": "npc_a_young_ebon_drake.png"
     },
     {
       "page": "A young gorilla",
@@ -61327,6 +61638,24 @@
       ],
       "outOfEra": true,
       "image": "npc_abbis.png",
+      "noImage": true
+    },
+    {
+      "page": "Abe the Abandoned",
+      "eraTag": "Kunark",
+      "name": "Abe the Abandoned",
+      "level": "20",
+      "zones": [
+        "Erud's Crossing"
+      ],
+      "loc": [
+        {
+          "ns": -1583,
+          "ew": 4170
+        }
+      ],
+      "outOfEra": true,
+      "image": "npc_abe_the_abandoned.png",
       "noImage": true
     },
     {
@@ -63812,8 +64141,7 @@
         "10",
         "10"
       ],
-      "image": "npc_aglthin_dasmore.png",
-      "noImage": true
+      "image": "npc_aglthin_dasmore.png"
     },
     {
       "page": "Agryn Moonfield",
@@ -64580,8 +64908,7 @@
         }
       ],
       "outOfEra": true,
-      "image": "npc_alrik_farsight.png",
-      "noImage": true
+      "image": "npc_alrik_farsight.png"
     },
     {
       "page": "Altha Shadowjumper",
@@ -64820,8 +65147,7 @@
         "+",
         "+"
       ],
-      "image": "npc_alzekar_kerda.png",
-      "noImage": true
+      "image": "npc_alzekar_kerda.png"
     },
     {
       "page": "Amata D`Lavi",
@@ -66750,8 +67076,7 @@
           "pct": 34
         }
       ],
-      "image": "npc_an_armadillo.png",
-      "noImage": true
+      "image": "npc_an_armadillo.png"
     },
     {
       "page": "An Armored Shadow",
@@ -67284,8 +67609,7 @@
       "notices": [
         "delete",
         "DNE"
-      ],
-      "noImage": true
+      ]
     },
     {
       "page": "An ebon wing hatchling",
@@ -71472,21 +71796,20 @@
         "Iksar Bandit Mask"
       ],
       "outOfEra": true,
-      "otherNames": [
-        "Iksar bandit"
-      ],
       "factions": [
         "The Forsaken",
         "Brood of Kotiz",
         "Legion of Cabilis"
       ],
       "factionAmounts": [
-        "-30",
-        "1",
-        "1"
+        "-1",
+        "5",
+        "5"
       ],
       "image": "npc_an_iksar_bandit.png",
-      "noImage": true
+      "otherNames": [
+        "Iksar bandit"
+      ]
     },
     {
       "page": "An iksar betrayer",
@@ -71529,22 +71852,6 @@
         "Warslik's Woods",
         "Swamp of No Hope"
       ],
-      "drops": [
-        "Iksar Targ Shield",
-        "Tarnished Fer`Esh",
-        "Tarnished Sheer Blade",
-        "Golden Earring",
-        "Silver Earring",
-        "Carnelian",
-        "Star Rose Quartz",
-        "Onyx",
-        "Silver Ring",
-        "Bloodstone Ring",
-        "Rusty Shan`Tok",
-        "Tarnished Shan`Tok",
-        "Rusty Fer`Esh",
-        "Rusty Sheer Blade"
-      ],
       "outOfEra": true,
       "factions": [
         "The Forsaken",
@@ -71553,11 +71860,10 @@
       ],
       "factionAmounts": [
         "-1",
-        "1",
-        "1"
+        "5",
+        "5"
       ],
-      "image": "An iksar brigand.png",
-      "noImage": true
+      "image": "npc_an_iksar_brigand.png"
     },
     {
       "page": "An iksar collaborator",
@@ -71751,11 +72057,10 @@
       ],
       "factionAmounts": [
         "-1",
-        "1",
-        "1"
+        "5",
+        "5"
       ],
-      "image": "npc_an_iksar_marauder.png",
-      "noImage": true
+      "image": "npc_an_iksar_marauder.png"
     },
     {
       "page": "An Iksar Master",
@@ -72085,15 +72390,14 @@
         "Goblins of Mountain Death"
       ],
       "factionAmounts": [
-        "-30",
-        "-30",
-        "10"
+        "-5",
+        "-5",
+        "5"
       ],
       "image": "npc_an_iksar_trustee.png",
       "commonDrops": [
         "Tribal War Mask"
-      ],
-      "noImage": true
+      ]
     },
     {
       "page": "An imp familiar",
@@ -72416,8 +72720,7 @@
           "pct": 100
         }
       ],
-      "image": "npc_an_infected_rat.png",
-      "noImage": true
+      "image": "npc_an_infected_rat.png"
     },
     {
       "page": "An Initiate Familiar",
@@ -77847,6 +78150,16 @@
       "image": "npc_assistant_kiolna.jpg"
     },
     {
+      "page": "Assistant T`os",
+      "eraTag": "Classic",
+      "name": "Assistant T`os",
+      "level": "50",
+      "zones": [
+        "Toxxulia Forest"
+      ],
+      "image": "npc_assistant_t`os.png"
+    },
+    {
       "page": "Astaed Wemor",
       "eraTag": "Classic",
       "name": "Astaed Wemor",
@@ -77923,14 +78236,13 @@
       ],
       "loc": [
         {
-          "ns": -1913,
-          "ew": -952,
+          "ns": -806,
+          "ew": -542,
           "pct": 100
         }
       ],
       "outOfEra": true,
-      "image": "npc_astral_projection_loio.png",
-      "noImage": true
+      "image": "npc_astral_projection_loio.png"
     },
     {
       "page": "Astral Projection (Overthere)",
@@ -78012,8 +78324,7 @@
         "-30",
         "-30"
       ],
-      "image": "npc_atheki_norkhitter.png",
-      "noImage": true
+      "image": "npc_atheki_norkhitter.png"
     },
     {
       "page": "Atheling Plague",
@@ -78031,8 +78342,7 @@
         }
       ],
       "outOfEra": true,
-      "image": "npc_atheling_plague.png",
-      "noImage": true
+      "image": "npc_atheling_plague.png"
     },
     {
       "page": "Atpaev",
@@ -79108,8 +79418,7 @@
       "factionAmounts": [
         "-30"
       ],
-      "image": "npc_banaf_norkhitter.jpg",
-      "noImage": true
+      "image": "npc_banaf_norkhitter.jpg"
     },
     {
       "page": "Bandl McMarrin",
@@ -80045,8 +80354,7 @@
         "-30",
         "10"
       ],
-      "image": "npc_barrith_the_brave.png",
-      "noImage": true
+      "image": "npc_barrith_the_brave.png"
     },
     {
       "page": "Barsk - Ogre",
@@ -82246,8 +82554,7 @@
           "ew": 404
         }
       ],
-      "image": "npc_beno_targnarle.png",
-      "noImage": true
+      "image": "npc_beno_targnarle.png"
     },
     {
       "page": "Berane Constarg",
@@ -83427,7 +83734,6 @@
         "Iron Oxide",
         "Ice of Velious",
         "Power of Fire",
-        "Words of Dominion",
         "Jade Shard"
       ],
       "loc": [
@@ -83447,8 +83753,7 @@
           "pct": 25
         }
       ],
-      "image": "npc_blazing_elemental.png",
-      "noImage": true
+      "image": "npc_blazing_elemental.png"
     },
     {
       "page": "Bled",
@@ -87349,8 +87654,7 @@
           "pct": 100
         }
       ],
-      "image": "npc_brona_frugrin.png",
-      "noImage": true
+      "image": "npc_brona_frugrin.png"
     },
     {
       "page": "Bronin Higginsbot",
@@ -90755,16 +91059,16 @@
       "name": "Captain Rottgrime",
       "level": "55",
       "zones": [
-        "The Overthere"
+        "Karnor's Castle"
       ],
       "drops": [
         "Tears of Erollisi"
       ],
       "loc": [
         {
-          "ns": 2452,
-          "ew": 2162,
-          "pct": 100
+          "ns": 164,
+          "ew": -43,
+          "z": 34
         }
       ],
       "outOfEra": true,
@@ -91742,6 +92046,22 @@
       "image": "npc_celest_palestream.png"
     },
     {
+      "page": "Celine",
+      "eraTag": "Classic",
+      "name": "Celine",
+      "level": "30",
+      "zones": [
+        "Ak'Anon"
+      ],
+      "loc": [
+        {
+          "ns": 1098,
+          "ew": -934
+        }
+      ],
+      "image": "npc_celine.png"
+    },
+    {
       "page": "Celsar Vestagon",
       "name": "Celsar Vestagon",
       "level": "61",
@@ -92522,8 +92842,7 @@
       "factionAmounts": [
         "-30"
       ],
-      "image": "npc_charlotte.png",
-      "noImage": true
+      "image": "npc_charlotte.png"
     },
     {
       "page": "Charlotte Diggs",
@@ -92920,8 +93239,7 @@
         "-30",
         "10"
       ],
-      "image": "npc_chief_rokgus.png",
-      "noImage": true
+      "image": "npc_chief_rokgus.png"
     },
     {
       "page": "Chief Ry`Gorr",
@@ -93786,8 +94104,7 @@
           "pct": 33
         }
       ],
-      "image": "npc_cleaner_vii.png",
-      "noImage": true
+      "image": "npc_cleaner_vii.png"
     },
     {
       "page": "Cleaner X",
@@ -98332,8 +98649,7 @@
         "-15",
         "25"
       ],
-      "image": "npc_corun_finisc.jpg",
-      "noImage": true
+      "image": "npc_corun_finisc.png"
     },
     {
       "page": "Corundium",
@@ -99171,8 +99487,7 @@
       "factionAmounts": [
         "-30"
       ],
-      "image": "npc_crisyn.png",
-      "noImage": true
+      "image": "npc_crisyn.png"
     },
     {
       "page": "Cronte Deloru",
@@ -101069,8 +101384,7 @@
         }
       ],
       "merchant": true,
-      "image": "npc_cyria_lorewhisper.png",
-      "noImage": true
+      "image": "npc_cyria_lorewhisper.png"
     },
     {
       "page": "Cyrla Shadowstepper",
@@ -105365,8 +105679,7 @@
           "ew": 304
         }
       ],
-      "image": "npc_diggins.png",
-      "noImage": true
+      "image": "npc_diggins.png"
     },
     {
       "page": "Diggory",
@@ -105459,6 +105772,24 @@
         "10"
       ],
       "image": "npc_dill_fireshine.png",
+      "noImage": true
+    },
+    {
+      "page": "Dillon the Drowned",
+      "eraTag": "Kunark",
+      "name": "Dillon the Drowned",
+      "level": "20",
+      "zones": [
+        "Erud's Crossing"
+      ],
+      "loc": [
+        {
+          "ns": -1562,
+          "ew": 4179
+        }
+      ],
+      "outOfEra": true,
+      "image": "npc_dillon_the_drowned.png",
       "noImage": true
     },
     {
@@ -106855,8 +107186,7 @@
       "factionAmounts": [
         "-30"
       ],
-      "image": "npc_doran_glosglen.png",
-      "noImage": true
+      "image": "npc_doran_glosglen.png"
     },
     {
       "page": "Doran Vargnus",
@@ -108531,8 +108861,7 @@
         "5",
         "5"
       ],
-      "image": "npc_driver_bryggin.png",
-      "noImage": true
+      "image": "npc_driver_bryggin.png"
     },
     {
       "page": "Drixiv Arcut",
@@ -108918,8 +109247,7 @@
           "pct": 5
         }
       ],
-      "image": "npc_dry_bones_skeleton.png",
-      "noImage": true
+      "image": "npc_dry_bones_skeleton.png"
     },
     {
       "page": "Duga",
@@ -108974,8 +109302,8 @@
       ],
       "loc": [
         {
-          "ns": 411,
-          "ew": -4023
+          "ns": -265,
+          "ew": -1777
         }
       ],
       "outOfEra": true,
@@ -108985,8 +109313,7 @@
       "factionAmounts": [
         "-30"
       ],
-      "image": "npc_dugroz.png",
-      "noImage": true
+      "image": "npc_dugroz.png"
     },
     {
       "page": "Dulcyna Blackhand",
@@ -110933,6 +111260,17 @@
       "noImage": true
     },
     {
+      "page": "Elder Patriarch Ixthal",
+      "eraTag": "Kunark",
+      "name": "Elder Patriarch Ixthal",
+      "level": "70",
+      "zones": [
+        "Cabilis"
+      ],
+      "outOfEra": true,
+      "image": "npc_elder_patriarch_Ixthal.png"
+    },
+    {
       "page": "Elder Reevis",
       "eraTag": "Velious",
       "name": "Elder Reevis",
@@ -111532,8 +111870,7 @@
         "-30",
         "10"
       ],
-      "image": "npc_elmion_hendrys.png",
-      "noImage": true
+      "image": "npc_elmion_hendrys.png"
     },
     {
       "page": "Elna Kelpweaver",
@@ -112077,8 +112414,7 @@
         }
       ],
       "outOfEra": true,
-      "image": "npc_emperor_ganak.png",
-      "noImage": true
+      "image": "npc_emperor_ganak.png"
     },
     {
       "page": "Emylie Steelclaws",
@@ -112301,7 +112637,7 @@
     },
     {
       "page": "Enraged ravener",
-      "eraTag": "Epics",
+      "eraTag": "Kunark",
       "name": "enraged ravener",
       "level": "36",
       "zones": [
@@ -114121,8 +114457,7 @@
       "factionAmounts": [
         "-30"
       ],
-      "image": "npc_faldor_hendrys.png",
-      "noImage": true
+      "image": "npc_faldor_hendrys.png"
     },
     {
       "page": "Falia Frikniller",
@@ -114725,8 +115060,7 @@
       "factionAmounts": [
         "-30"
       ],
-      "image": "npc_feddi_dooger.png",
-      "noImage": true
+      "image": "npc_feddi_dooger.png"
     },
     {
       "page": "Feld",
@@ -115424,8 +115758,7 @@
         "-30",
         "-30"
       ],
-      "image": "npc_finkel_rardobaen.png",
-      "noImage": true
+      "image": "npc_finkel_rardobaen.png"
     },
     {
       "page": "Finlay Kitoran",
@@ -116782,22 +117115,22 @@
         }
       ],
       "outOfEra": true,
-      "otherNames": [
-        "Foreman Mirt'akk"
-      ],
       "factions": [
         "Brood of Di`Zok",
         "Sarnak Collective",
         "Goblins of Mountain Death"
       ],
       "factionAmounts": [
-        "-30",
-        "-30",
-        "10"
+        "-5",
+        "-5",
+        "5"
       ],
       "image": "npc_foreman_mirt`akk.jpg",
       "commonDrops": [
         "Sarnak Bracer of Honor"
+      ],
+      "otherNames": [
+        "Foreman Mirt'akk"
       ],
       "noImage": true
     },
@@ -116928,8 +117261,7 @@
         "-30",
         "10"
       ],
-      "image": "npc_forpar_fizfla.png",
-      "noImage": true
+      "image": "npc_forpar_fizfla.png"
     },
     {
       "page": "Founy Jestands",
@@ -117146,8 +117478,7 @@
           "ew": -442
         }
       ],
-      "image": "npc_frebin_tinderhue.png",
-      "noImage": true
+      "image": "npc_frebin_tinderhue.png"
     },
     {
       "page": "Freed Fimplefur",
@@ -117175,8 +117506,7 @@
         "-30",
         "-30"
       ],
-      "image": "npc_freed_fimplefur.png",
-      "noImage": true
+      "image": "npc_freed_fimplefur.png"
     },
     {
       "page": "Frekka Alebringer",
@@ -119730,6 +120060,23 @@
       "noImage": true
     },
     {
+      "page": "Froham the Forgotten",
+      "eraTag": "Kunark",
+      "name": "Froham the Forgotten",
+      "level": "20",
+      "zones": [
+        "Erud's Crossing"
+      ],
+      "loc": [
+        {
+          "ns": -1564,
+          "ew": 4171
+        }
+      ],
+      "outOfEra": true,
+      "image": "npc_froham_the_forgotten.png"
+    },
+    {
       "page": "Froon",
       "eraTag": "Classic",
       "name": "Froon",
@@ -120211,8 +120558,7 @@
         "-30",
         "10"
       ],
-      "image": "npc_furtog_ogrebane.png",
-      "noImage": true
+      "image": "npc_furtog_ogrebane.png"
     },
     {
       "page": "Fyrefly",
@@ -120605,8 +120951,7 @@
         "-30",
         "10"
       ],
-      "image": "npc_gallin_woodwind.png",
-      "noImage": true
+      "image": "npc_gallin_woodwind.png"
     },
     {
       "page": "Galoxia Rumbad",
@@ -120921,8 +121266,7 @@
       "factionAmounts": [
         "-30"
       ],
-      "image": "npc_gann_dunbull.png",
-      "noImage": true
+      "image": "npc_gann_dunbull.png"
     },
     {
       "page": "Gans Paust",
@@ -121879,8 +122223,7 @@
         "-30",
         "-30"
       ],
-      "image": "npc_genda_minyte.png",
-      "noImage": true
+      "image": "npc_genda_minyte.png"
     },
     {
       "page": "Gende Reldari",
@@ -122568,8 +122911,7 @@
         "10",
         "10"
       ],
-      "image": "npc_ghilanbiddle_nylwadil.png",
-      "noImage": true
+      "image": "npc_ghilanbiddle_nylwadil.png"
     },
     {
       "page": "Ghonic Erharn",
@@ -123564,8 +123906,7 @@
         "-30",
         "-30"
       ],
-      "image": "npc_glen_garginburr.png",
-      "noImage": true
+      "image": "npc_glen_garginburr.png"
     },
     {
       "page": "Glendl Vargnus",
@@ -125438,8 +125779,7 @@
         "10",
         "10"
       ],
-      "image": "npc_gorenaire.png",
-      "noImage": true
+      "image": "npc_gorenaire.png"
     },
     {
       "page": "Gorgalosk",
@@ -127542,6 +127882,19 @@
       "image": "npc_gren_frikniller.png"
     },
     {
+      "page": "Grendig",
+      "eraTag": "Classic",
+      "name": "NPC Name",
+      "zones": [
+        "Zone_name"
+      ],
+      "drops": [
+        "None"
+      ],
+      "image": "npc_name.png",
+      "noImage": true
+    },
+    {
       "page": "Grendin Maze",
       "name": "Grendin Maze",
       "level": "9",
@@ -127800,8 +128153,7 @@
       "factionAmounts": [
         "-30"
       ],
-      "image": "npc_gretta_mottle.png",
-      "noImage": true
+      "image": "npc_gretta_mottle.png"
     },
     {
       "page": "Grevak",
@@ -128275,8 +128627,7 @@
           "pct": 50
         }
       ],
-      "image": "npc_grodl_ripclaw.png",
-      "noImage": true
+      "image": "npc_grodl_ripclaw.png"
     },
     {
       "page": "Groethar",
@@ -129105,8 +129456,7 @@
         "-30",
         "10"
       ],
-      "image": "npc_guard_armandin.png",
-      "noImage": true
+      "image": "npc_guard_armandin.png"
     },
     {
       "page": "Guard Ashmod",
@@ -129926,8 +130276,7 @@
         "+",
         "+"
       ],
-      "image": "npc_guard_brendyl.png",
-      "noImage": true
+      "image": "npc_guard_brendyl.png"
     },
     {
       "page": "Guard Briarstorm",
@@ -130094,8 +130443,7 @@
         "-30",
         "10"
       ],
-      "image": "npc_guard_burr.png",
-      "noImage": true
+      "image": "npc_guard_burr.png"
     },
     {
       "page": "Guard Butal",
@@ -130492,8 +130840,7 @@
         "-30",
         "10"
       ],
-      "image": "npc_guard_clendin.png",
-      "noImage": true
+      "image": "npc_guard_clendin.png"
     },
     {
       "page": "Guard Cloten",
@@ -131856,8 +132203,7 @@
         "-30",
         "10"
       ],
-      "image": "npc_guard_dunil.png",
-      "noImage": true
+      "image": "npc_guard_dunil.png"
     },
     {
       "page": "Guard Dunix",
@@ -132023,8 +132369,7 @@
         "-30",
         "10"
       ],
-      "image": "npc_guard_dykalin.png",
-      "noImage": true
+      "image": "npc_guard_dykalin.png"
     },
     {
       "page": "Guard E`Brona",
@@ -132879,8 +133224,7 @@
         "+",
         "+"
       ],
-      "image": "npc_guard_fintran.png",
-      "noImage": true
+      "image": "npc_guard_fintran.png"
     },
     {
       "page": "Guard Fireblight",
@@ -133795,8 +134139,7 @@
         "-30",
         "10"
       ],
-      "image": "npc_guard_grae.png",
-      "noImage": true
+      "image": "npc_guard_grae.png"
     },
     {
       "page": "Guard Greedin",
@@ -134059,8 +134402,7 @@
         "-30",
         "10"
       ],
-      "image": "npc_guard_haendar.png",
-      "noImage": true
+      "image": "npc_guard_haendar.png"
     },
     {
       "page": "Guard Haldin",
@@ -134230,8 +134572,7 @@
         "-30",
         "10"
       ],
-      "image": "npc_guard_hartt.png",
-      "noImage": true
+      "image": "npc_guard_hartt.png"
     },
     {
       "page": "Guard Helminth",
@@ -140064,8 +140405,7 @@
         "-30",
         "10"
       ],
-      "image": "npc_guard_rylin.png",
-      "noImage": true
+      "image": "npc_guard_rylin.png"
     },
     {
       "page": "Guard Rysis",
@@ -141129,8 +141469,7 @@
         "+",
         "+"
       ],
-      "image": "npc_guard_stoutman.png",
-      "noImage": true
+      "image": "npc_guard_stoutman.png"
     },
     {
       "page": "Guard Streamtree",
@@ -146154,8 +146493,7 @@
           "pct": 50
         }
       ],
-      "image": "npc_happ_findlefinn.png",
-      "noImage": true
+      "image": "npc_happ_findlefinn.png"
     },
     {
       "page": "Harban Ranflash",
@@ -148974,8 +149312,7 @@
         "10",
         "10"
       ],
-      "image": "huntmaster_furrgl.png",
-      "noImage": true
+      "image": "huntmaster_furrgl.png"
     },
     {
       "page": "Hurglak the Destroyer",
@@ -149028,8 +149365,7 @@
           "pct": 50
         }
       ],
-      "image": "npc_hurgo_felcind.png",
-      "noImage": true
+      "image": "npc_hurgo_felcind.png"
     },
     {
       "page": "Hurrieta Ironforge",
@@ -149217,8 +149553,7 @@
       "drops": [
         "Iced Bone Chips"
       ],
-      "image": "npc_ice_bone_skeleton.png",
-      "noImage": true
+      "image": "npc_ice_bone_skeleton.png"
     },
     {
       "page": "Ice Boned Skeleton (Befallen)",
@@ -152171,8 +152506,7 @@
         "-30",
         "-30"
       ],
-      "image": "npc_innkeep_valon.png",
-      "noImage": true
+      "image": "npc_innkeep_valon.png"
     },
     {
       "page": "Innkeep Wuleran",
@@ -153673,9 +154007,9 @@
       "noImage": true
     },
     {
-      "page": "Jahsohn Aksot",
+      "page": "Jahsohn Ak`sot",
       "eraTag": "Kunark",
-      "name": "Jahsohn Aksot",
+      "name": "Jahsohn Ak`sot",
       "level": "29",
       "zones": [
         "West Commonlands"
@@ -153689,7 +154023,9 @@
       ],
       "outOfEra": true,
       "image": "npc_jahsohn_aksot.png",
-      "noImage": true
+      "otherNames": [
+        "Jahsohn Aksot"
+      ]
     },
     {
       "page": "Jahuta Botara",
@@ -153748,8 +154084,7 @@
         "-5",
         "-5"
       ],
-      "image": "npc_jail_clerk_maryl.png",
-      "noImage": true
+      "image": "npc_jail_clerk_maryl.png"
     },
     {
       "page": "Jailer Mkrarrg",
@@ -153868,8 +154203,7 @@
         "-30",
         "10"
       ],
-      "image": "npc_jak_sindin.png",
-      "noImage": true
+      "image": "npc_jak_sindin.png"
     },
     {
       "page": "Jakom Herolon",
@@ -154022,8 +154356,7 @@
           "pct": 100
         }
       ],
-      "image": "npc_jalen_goldsinger.png",
-      "noImage": true
+      "image": "npc_jalen_goldsinger.png"
     },
     {
       "page": "Jali Kaliio",
@@ -155201,7 +155534,6 @@
     },
     {
       "page": "Jinalis Andir",
-      "eraTag": "Epics",
       "name": "Jinalis Andir",
       "level": "61",
       "zones": [
@@ -155214,7 +155546,6 @@
           "pct": 50
         }
       ],
-      "outOfEra": true,
       "factions": [
         "Craftkeepers",
         "High Council of Erudin",
@@ -157117,8 +157448,7 @@
       "factionAmounts": [
         "-30"
       ],
-      "image": "npc_kalameky_darkfoam.png",
-      "noImage": true
+      "image": "npc_kalameky_darkfoam.png"
     },
     {
       "page": "Kalamin Norkhitter",
@@ -157150,8 +157480,7 @@
         "-30",
         "-30"
       ],
-      "image": "npc_kalamin_norkhitter.png",
-      "noImage": true
+      "image": "npc_kalamin_norkhitter.png"
     },
     {
       "page": "Kalatrina Plossen",
@@ -159863,15 +160192,14 @@
     },
     {
       "page": "Kihun Solstin",
-      "eraTag": "Epics",
+      "eraTag": "Kunark",
       "name": "Kihun Solstin",
       "level": "61",
       "zones": [
         "Plane of Sky"
       ],
       "outOfEra": true,
-      "image": "npc_kihun_solstin.png",
-      "noImage": true
+      "image": "npc_kihun_solstin.png"
     },
     {
       "page": "Kilam Oresinger",
@@ -160062,8 +160390,7 @@
           "pct": 100
         }
       ],
-      "image": "npc_kindra_farseer.png",
-      "noImage": true
+      "image": "npc_kindra_farseer.png"
     },
     {
       "page": "King Ak`Anon",
@@ -166257,7 +166584,11 @@
         {
           "ns": 243,
           "ew": 313,
-          "pct": 100
+          "pct": 50
+        },
+        {
+          "ns": -152,
+          "ew": -357
         }
       ],
       "factions": [
@@ -166401,8 +166732,7 @@
           "ew": -968
         }
       ],
-      "image": "npc_lava_elemental.png",
-      "noImage": true
+      "image": "npc_lava_elemental.png"
     },
     {
       "page": "Lava guardian",
@@ -168072,8 +168402,7 @@
         "-30",
         "-30"
       ],
-      "image": "npc_lenka_stoutheart.png",
-      "noImage": true
+      "image": "npc_lenka_stoutheart.png"
     },
     {
       "page": "Lenka Stoutheart (Firiona Vie)",
@@ -168499,7 +168828,7 @@
       "page": "Lhranc",
       "eraTag": "EpicQuests",
       "name": "Lhranc",
-      "level": "60",
+      "level": "70 *triggered form/60",
       "zones": [
         "City of Mist"
       ],
@@ -173091,8 +173420,7 @@
         "10",
         "10"
       ],
-      "image": "npc_lozani.png",
-      "noImage": true
+      "image": "npc_lozani.png"
     },
     {
       "page": "Lucetta",
@@ -173259,8 +173587,7 @@
         }
       ],
       "merchant": true,
-      "image": "npc_lunce_nasin.png",
-      "noImage": true
+      "image": "npc_lunce_nasin.png"
     },
     {
       "page": "Luren Renthalis",
@@ -174614,8 +174941,7 @@
           "ew": -10891
         }
       ],
-      "image": "npc_maligar.jpg",
-      "noImage": true
+      "image": "npc_maligar.jpg"
     },
     {
       "page": "Maligar's Enraged Doppleganger",
@@ -174675,7 +175001,7 @@
     },
     {
       "page": "Malka Rale",
-      "eraTag": "Epics",
+      "eraTag": "Classic",
       "name": "Malka Rale",
       "level": "48",
       "zones": [
@@ -174690,7 +175016,6 @@
           "ew": -510
         }
       ],
-      "outOfEra": true,
       "image": "npc_malka_rale.png",
       "noImage": true
     },
@@ -175124,8 +175449,7 @@
       "factionAmounts": [
         "-"
       ],
-      "image": "npc_mantrek_needlebender.png",
-      "noImage": true
+      "image": "npc_mantrek_needlebender.png"
     },
     {
       "page": "Mar Sedder",
@@ -175973,8 +176297,7 @@
         }
       ],
       "merchant": true,
-      "image": "npc_martyn_firechaser.png",
-      "noImage": true
+      "image": "npc_martyn_firechaser.png"
     },
     {
       "page": "Marus Kemson",
@@ -176161,15 +176484,14 @@
     },
     {
       "page": "Master of Elements",
-      "eraTag": "Epics",
+      "eraTag": "Kunark",
       "name": "Master of Elements",
       "level": "60",
       "zones": [
         "Plane of Sky"
       ],
       "outOfEra": true,
-      "image": "npc_master_of_elements.png",
-      "noImage": true
+      "image": "npc_master_of_elements.png"
     },
     {
       "page": "Master of Spite",
@@ -176355,7 +176677,7 @@
       "page": "Master Xydoz",
       "eraTag": "Kunark",
       "name": "Master Xydoz",
-      "level": "61",
+      "level": "70",
       "zones": [
         "West Cabilis"
       ],
@@ -176366,8 +176688,7 @@
         }
       ],
       "outOfEra": true,
-      "image": "npc_master_xydoz.png",
-      "noImage": true
+      "image": "npc_master_xydoz.png"
     },
     {
       "page": "Master Yael",
@@ -176496,8 +176817,7 @@
         "-",
         "+"
       ],
-      "image": "npc_maula_fishcatcher.png",
-      "noImage": true
+      "image": "npc_maula_fishcatcher.png"
     },
     {
       "page": "Mauren Frostbeard",
@@ -177245,8 +177565,7 @@
         }
       ],
       "merchant": true,
-      "image": "npc_melixis.png",
-      "noImage": true
+      "image": "npc_melixis.png"
     },
     {
       "page": "Meljemor",
@@ -179521,8 +179840,7 @@
         "7",
         "10"
       ],
-      "image": "npc_minotaur_guard.png",
-      "noImage": true
+      "image": "npc_minotaur_guard.png"
     },
     {
       "page": "Minotaur Hero",
@@ -181936,18 +182254,18 @@
         }
       ],
       "outOfEra": true,
-      "otherNames": [
-        "Fungus king"
-      ],
       "factions": [
         "Trakanon",
         "Legion of Cabilis"
       ],
       "factionAmounts": [
-        "-30",
-        "10"
+        "-7",
+        "5"
       ],
       "image": "npc_myconid_spore_king.png",
+      "otherNames": [
+        "Fungus king"
+      ],
       "noImage": true
     },
     {
@@ -183427,8 +183745,7 @@
         "+",
         "+"
       ],
-      "image": "npc_nenika_lightfoot.png",
-      "noImage": true
+      "image": "npc_nenika_lightfoot.png"
     },
     {
       "page": "Neophyte Edel",
@@ -183903,7 +184220,6 @@
     },
     {
       "page": "Nezekezena",
-      "eraTag": "Epics",
       "name": "Nezekezena",
       "level": "51",
       "zones": [
@@ -183920,7 +184236,6 @@
           "ew": -3772
         }
       ],
-      "outOfEra": true,
       "factions": [
         "Minions of Scale",
         "Ring of Scale"
@@ -184216,8 +184531,7 @@
           "pct": 100
         }
       ],
-      "image": "npc_nilit_druzlit.png",
-      "noImage": true
+      "image": "npc_nilit_druzlit.png"
     },
     {
       "page": "Nilit's contraption",
@@ -185729,8 +186043,7 @@
         "-30",
         "-30"
       ],
-      "image": "npc_nyrien_lyrdarniel.png",
-      "noImage": true
+      "image": "npc_nyrien_lyrdarniel.png"
     },
     {
       "page": "Nyuae the Cruel",
@@ -188627,8 +188940,7 @@
         "-30",
         "-30"
       ],
-      "image": "npc_oren_furdenbline.png",
-      "noImage": true
+      "image": "npc_oren_furdenbline.png"
     },
     {
       "page": "Orex Nolus",
@@ -189465,8 +189777,7 @@
         "-",
         "+"
       ],
-      "image": "npc_palana_willin.png",
-      "noImage": true
+      "image": "npc_palana_willin.png"
     },
     {
       "page": "Palatos Kynarn",
@@ -190816,8 +191127,7 @@
         "-30",
         "-30"
       ],
-      "image": "npc_philicia_drinn.png",
-      "noImage": true
+      "image": "npc_philicia_drinn.png"
     },
     {
       "page": "Philip Tallman",
@@ -190956,8 +191266,7 @@
         "-30",
         "-30"
       ],
-      "image": "npc_phiz_frugrin.png",
-      "noImage": true
+      "image": "npc_phiz_frugrin.png"
     },
     {
       "page": "Phloatin Highbrow",
@@ -191044,7 +191353,6 @@
     },
     {
       "page": "Phurzikon",
-      "eraTag": "EpicQuests",
       "name": "Phurzikon",
       "level": "47",
       "zones": [
@@ -191062,7 +191370,6 @@
           "ew": -3781
         }
       ],
-      "outOfEra": true,
       "factions": [
         "Minions of Scale",
         "Ring of Scale"
@@ -191593,6 +191900,29 @@
       ],
       "outOfEra": true,
       "image": "npc_plaguebone_skeleton.png",
+      "noImage": true
+    },
+    {
+      "page": "Plaguebone Warlord",
+      "eraTag": "Kunark",
+      "name": "Plaguebone Warlord",
+      "level": "48",
+      "zones": [
+        "City of Mist"
+      ],
+      "drops": [
+        "Ornate Rune Blade",
+        "Ornate Rune Shield"
+      ],
+      "loc": [
+        {
+          "ns": -237.87,
+          "ew": -595.85,
+          "z": 5.37
+        }
+      ],
+      "outOfEra": true,
+      "image": "?",
       "noImage": true
     },
     {
@@ -192981,6 +193311,17 @@
       ],
       "image": "npc_prime_hierophant_vek.png",
       "noImage": true
+    },
+    {
+      "page": "Prime Patriarch Vuzx",
+      "eraTag": "Kunark",
+      "name": "Prime Patriarch Vuzx",
+      "level": "70",
+      "zones": [
+        "Cabilis"
+      ],
+      "outOfEra": true,
+      "image": "npc_prime_patriarch_vuzx.png"
     },
     {
       "page": "Prince Bragnar",
@@ -195988,8 +196329,7 @@
           "pct": 50
         }
       ],
-      "image": "npc_ranzall_netcaster.png",
-      "noImage": true
+      "image": "npc_ranzall_netcaster.png"
     },
     {
       "page": "Raotin Teawel",
@@ -196777,8 +197117,7 @@
           "ew": -760
         }
       ],
-      "image": "npc_reckless_efreeti.png",
-      "noImage": true
+      "image": "npc_reckless_efreeti.png"
     },
     {
       "page": "Reclusive ghoul magus",
@@ -197365,8 +197704,7 @@
         "-30",
         "-30"
       ],
-      "image": "npc_rell_ostodl.png",
-      "noImage": true
+      "image": "npc_rell_ostodl.png"
     },
     {
       "page": "Rem Knarjon",
@@ -197405,8 +197743,7 @@
         }
       ],
       "merchant": true,
-      "image": "npc_remon_zarga.png",
-      "noImage": true
+      "image": "npc_remon_zarga.png"
     },
     {
       "page": "Ren Pinemyer",
@@ -197936,8 +198273,8 @@
       ],
       "loc": [
         {
-          "ns": -1146,
-          "ew": 1046
+          "ns": -1700,
+          "ew": -15
         }
       ],
       "outOfEra": true,
@@ -198851,8 +199188,7 @@
       "factionAmounts": [
         "-"
       ],
-      "image": "npc_rogue_cleaner.png",
-      "noImage": true
+      "image": "npc_rogue_cleaner.png"
     },
     {
       "page": "Rogue Clockwork",
@@ -200399,8 +200735,7 @@
       "factionAmounts": [
         "-30"
       ],
-      "image": "npc_runaway_clockwork.png",
-      "noImage": true
+      "image": "npc_runaway_clockwork.png"
     },
     {
       "page": "Runethar Hamest",
@@ -202343,6 +202678,30 @@
       "noImage": true
     },
     {
+      "page": "Scribe Traxiss",
+      "eraTag": "Kunark",
+      "name": "Scribe Traxiss",
+      "level": "50",
+      "zones": [
+        "Cabilis"
+      ],
+      "loc": [
+        {
+          "ns": -105,
+          "ew": 490
+        }
+      ],
+      "outOfEra": true,
+      "merchant": true,
+      "factions": [
+        "Brood of Kotiz"
+      ],
+      "factionAmounts": [
+        "-"
+      ],
+      "image": "npc_scribe_traxiss.png"
+    },
+    {
       "page": "Scrounge",
       "eraTag": "Classic",
       "name": "Scrounge",
@@ -202398,7 +202757,8 @@
       "drops": [
         "Piece of Rat Fur",
         "Rat Whiskers",
-        "Rat Foot"
+        "Rat Foot",
+        "Rat Eye"
       ],
       "loc": [
         {
@@ -210145,8 +210505,7 @@
         "10",
         "10"
       ],
-      "image": "npc_severilous.png",
-      "noImage": true
+      "image": "npc_severilous.png"
     },
     {
       "page": "Shadow Treebright",
@@ -210916,8 +211275,7 @@
       "factionAmounts": [
         "-30"
       ],
-      "image": "npc_shellara_ebbhunter.png",
-      "noImage": true
+      "image": "npc_shellara_ebbhunter.png"
     },
     {
       "page": "Shelton Wintershade",
@@ -211251,8 +211609,7 @@
         "5",
         "3"
       ],
-      "image": "npc_shintar_vinlail.png",
-      "noImage": true
+      "image": "npc_shintar_vinlail.png"
     },
     {
       "page": "Shintl Lowbrew",
@@ -211416,8 +211773,7 @@
         "-30",
         "10"
       ],
-      "image": "npc_sigan_ilbirkun.png",
-      "noImage": true
+      "image": "npc_sigan_ilbirkun.png"
     },
     {
       "page": "Signus Boran",
@@ -212236,8 +212592,7 @@
         "10",
         "10"
       ],
-      "image": "npc_sir_edwin_motte.png",
-      "noImage": true
+      "image": "npc_sir_edwin_motte.png"
     },
     {
       "page": "Sir Folon",
@@ -212685,8 +213040,7 @@
         "200",
         "200"
       ],
-      "image": "npc_sir_lucan_d`lere.png",
-      "noImage": true
+      "image": "npc_sir_lucan_d`lere.png"
     },
     {
       "page": "Sir Mollin",
@@ -213299,8 +213653,7 @@
         "-1",
         "5"
       ],
-      "image": "npc_sister_of_erollisi.png",
-      "noImage": true
+      "image": "npc_sister_of_erollisi.png"
     },
     {
       "page": "Sister of the Spire",
@@ -214174,7 +214527,8 @@
         "Opal",
         "Pearl",
         "Peridot",
-        "Topaz"
+        "Topaz",
+        "Skeletal Leg"
       ],
       "image": "npc_skeleton_infantry.png",
       "noImage": true
@@ -214577,8 +214931,7 @@
       "factionAmounts": [
         "-30"
       ],
-      "image": "npc_slaythe.png",
-      "noImage": true
+      "image": "npc_slaythe.png"
     },
     {
       "page": "Slaythe the Slayer",
@@ -216645,7 +216998,8 @@
       "drops": [
         "Granite Face Grinder",
         "Jarsath Battle Sword",
-        "Rune of Rathe"
+        "Rune of Rathe",
+        "Blood Ember Bracer"
       ],
       "factions": [
         "Trakanon",
@@ -217706,6 +218060,23 @@
         "-30"
       ],
       "image": "npc_squire_wimbley.png",
+      "noImage": true
+    },
+    {
+      "page": "Srafen the Soaked",
+      "eraTag": "Kunark",
+      "name": "Srafen the Soaked",
+      "zones": [
+        "Erud's Crossing"
+      ],
+      "loc": [
+        {
+          "ns": -1577,
+          "ew": 4165
+        }
+      ],
+      "outOfEra": true,
+      "image": "npc_srafen_the_soaked.png",
       "noImage": true
     },
     {
@@ -220646,8 +221017,7 @@
         "10",
         "10"
       ],
-      "image": "npc_talendor.png",
-      "noImage": true
+      "image": "npc_talendor.png"
     },
     {
       "page": "Taler Bilge",
@@ -221450,7 +221820,6 @@
         "Eastern Plains of Karana"
       ],
       "drops": [
-        "Fine Steel Scimitar",
         "Rain of Karana"
       ],
       "loc": [
@@ -221639,8 +222008,7 @@
           "pct": 50
         }
       ],
-      "image": "npc_tarn_bearcrusher.png",
-      "noImage": true
+      "image": "npc_tarn_bearcrusher.png"
     },
     {
       "page": "Tarn Visilin",
@@ -222091,8 +222459,7 @@
         "-1",
         "5"
       ],
-      "image": "npc_tegea_prendyn.png",
-      "noImage": true
+      "image": "npc_tegea_prendyn.png"
     },
     {
       "page": "Teir`Dal Elite",
@@ -222629,9 +222996,9 @@
       ],
       "loc": [
         {
-          "ns": -1765,
-          "ew": -6000,
-          "z": 388,
+          "ns": -3249,
+          "ew": -7480,
+          "z": 3,
           "pct": 100
         }
       ],
@@ -222672,8 +223039,7 @@
         "-30",
         "-30"
       ],
-      "image": "npc_tenni_kohern.png",
-      "noImage": true
+      "image": "npc_tenni_kohern.png"
     },
     {
       "page": "Tenralus Brackmar",
@@ -223119,6 +223485,29 @@
         "-30"
       ],
       "image": "npc_terror.png"
+    },
+    {
+      "page": "Terror Wraith",
+      "eraTag": "Kunark",
+      "name": "Terror Wraith",
+      "level": "49",
+      "zones": [
+        "City of Mist"
+      ],
+      "drops": [
+        "Ornate Rune Shield",
+        "Ornate Rune Falchion"
+      ],
+      "loc": [
+        {
+          "ns": -235.28,
+          "ew": -494,
+          "z": 5.35
+        }
+      ],
+      "outOfEra": true,
+      "image": "?",
+      "noImage": true
     },
     {
       "page": "Terrorantula",
@@ -225958,8 +226347,7 @@
         "10",
         "10"
       ],
-      "image": "npc_thurgen_thunderhead.png",
-      "noImage": true
+      "image": "npc_thurgen_thunderhead.png"
     },
     {
       "page": "Thurion Desius",
@@ -226050,13 +226438,13 @@
       "name": "Tiblner Milnik",
       "level": "61",
       "zones": [
-        "Firiona Vie"
+        "The Overthere"
       ],
       "loc": [
         {
-          "ns": -1675,
-          "ew": 2252,
-          "pct": 100
+          "ns": 885,
+          "ew": -135,
+          "z": -206
         }
       ],
       "outOfEra": true,
@@ -228059,8 +228447,7 @@
         "-30",
         "-30"
       ],
-      "image": "npc_torodrane_frompwaddle.png",
-      "noImage": true
+      "image": "npc_torodrane_frompwaddle.png"
     },
     {
       "page": "Torth Largefoot",
@@ -228812,8 +229199,7 @@
         }
       ],
       "merchant": true,
-      "image": "npc_tran_lilspin.png",
-      "noImage": true
+      "image": "npc_tran_lilspin.png"
     },
     {
       "page": "Tranala",
@@ -232068,12 +232454,6 @@
       "drops": [
         "Bronze Short Sword"
       ],
-      "loc": [
-        {
-          "ns": -2559,
-          "ew": 3565
-        }
-      ],
       "outOfEra": true,
       "factions": [
         "Crusaders of Greenmist",
@@ -232083,8 +232463,7 @@
         "-30",
         "-30"
       ],
-      "image": "npc_trooper_mozo.png",
-      "noImage": true
+      "image": "npc_trooper_mozo.png"
     },
     {
       "page": "Trooper Mykeor",
@@ -237247,8 +237626,7 @@
           "ew": 963
         }
       ],
-      "image": "npc_veisha_fathomwalker.png",
-      "noImage": true
+      "image": "npc_veisha_fathomwalker.png"
     },
     {
       "page": "Vekis",
@@ -238342,6 +238720,29 @@
       ],
       "image": "npc_verix_kyloxs_remains.png",
       "noImage": true
+    },
+    {
+      "page": "Verogone Wayfinder",
+      "eraTag": "Classic",
+      "name": "Verogone Wayfinder",
+      "level": "12",
+      "zones": [
+        "Toxxulia Forest"
+      ],
+      "drops": [
+        "Tarnished Mace"
+      ],
+      "loc": [
+        {
+          "ns": 1187,
+          "ew": -1058
+        },
+        {
+          "ns": 1184,
+          "ew": -1058
+        }
+      ],
+      "image": "npc_verogone_wayfinder.png"
     },
     {
       "page": "Verolk Kishneal",
@@ -239670,8 +240071,7 @@
         }
       ],
       "merchant": true,
-      "image": "npc_viira_bali.png",
-      "noImage": true
+      "image": "npc_viira_bali.png"
     },
     {
       "page": "Vilefang",
@@ -241211,15 +241611,11 @@
     },
     {
       "page": "Walnan",
+      "eraTag": "Kunark",
       "name": "Walnan",
       "level": "47",
       "zones": [
         "Butcherblock Mountains"
-      ],
-      "drops": [
-        "Purple Sr Apprentice Robe*",
-        "High Elf Parts",
-        "Elven Blood"
       ],
       "loc": [
         {
@@ -241227,8 +241623,8 @@
           "ew": -252
         }
       ],
-      "image": "npc_walnan.png",
-      "noImage": true
+      "outOfEra": true,
+      "image": "npc_walnan.png"
     },
     {
       "page": "Walnut",
@@ -241548,8 +241944,7 @@
       ],
       "drops": [
         "Cold Iron Boots",
-        "Bronze Naginata",
-        "Bronze Tachi",
+        "Cold Iron Vambraces",
         "Blood Crusted Two-Handed Sword"
       ],
       "loc": [
@@ -241565,12 +241960,11 @@
         "High Guard of Erudin"
       ],
       "factionAmounts": [
-        "-30",
+        "-5",
         "10",
         "10"
       ],
-      "image": "npc_warlord_drrig.png",
-      "noImage": true
+      "image": "npc_warlord_drrig.png"
     },
     {
       "page": "Warlord Geot",
@@ -243943,8 +244337,7 @@
         "5",
         "5"
       ],
-      "image": "npc_watchman_mylz.png",
-      "noImage": true
+      "image": "npc_watchman_mylz.png"
     },
     {
       "page": "Watchman Myriin",
@@ -245601,8 +245994,7 @@
         "10",
         "10"
       ],
-      "image": "npc_winex_kloktik.png",
-      "noImage": true
+      "image": "npc_winex_kloktik.png"
     },
     {
       "page": "Winlar Tanner",
@@ -246291,6 +246683,25 @@
       "noImage": true
     },
     {
+      "page": "Wurm",
+      "eraTag": "Kunark",
+      "name": "Wurm",
+      "level": "40",
+      "zones": [
+        "The Burning Woods"
+      ],
+      "loc": [
+        {
+          "ns": 1920.69,
+          "ew": -2682.19,
+          "z": -356.64
+        }
+      ],
+      "outOfEra": true,
+      "image": "?",
+      "noImage": true
+    },
+    {
       "page": "Wyle Bimlin",
       "eraTag": "Classic",
       "name": "Wyle Bimlin",
@@ -246580,7 +246991,8 @@
       "loc": [
         {
           "ns": -168,
-          "ew": -235
+          "ew": -235,
+          "z": -108
         }
       ],
       "factions": [

@@ -1,6 +1,6 @@
 {
  "source": "eqlwiki.com — |respawn_time on every page in the committed mob catalog",
- "scrapedAt": "2026-11-01",
+ "scrapedAt": "2026-12-10",
  "rows": [
   {
    "key": "a alchemist`s acolyte",
@@ -319,6 +319,11 @@
    "seconds": 360
   },
   {
+   "key": "a mortuary fungus",
+   "page": "A mortuary fungus",
+   "text": "?"
+  },
+  {
    "key": "a plasmatic priest",
    "page": "A Plasmatic Priest",
    "text": "Triggered"
@@ -433,6 +438,11 @@
    "text": "Triggered"
   },
   {
+   "key": "a spectral courier",
+   "page": "A spectral courier",
+   "text": "?"
+  },
+  {
    "key": "a spectral shimmer",
    "page": "A spectral shimmer",
    "text": "Triggered"
@@ -540,6 +550,11 @@
    "page": "A Tier'Dal Spellbinder",
    "text": "2m 26s",
    "seconds": 146
+  },
+  {
+   "key": "a tormented dead",
+   "page": "A tormented dead",
+   "text": "?"
   },
   {
    "key": "a tortured revenant",
@@ -787,6 +802,11 @@
    "seconds": 267
   },
   {
+   "key": "assistant t`os",
+   "page": "Assistant T`os",
+   "text": "(2155, 1589, -37)"
+  },
+  {
    "key": "atdehim sqonci",
    "page": "Atdehim Sqonci",
    "text": "4 minutes 24 seconds",
@@ -1016,6 +1036,12 @@
    "key": "corrupted barracuda",
    "page": "Corrupted barracuda",
    "text": "Triggered"
+  },
+  {
+   "key": "corrupted kedgespawn",
+   "page": "Corrupted Kedgespawn",
+   "text": "12 minutes",
+   "seconds": 720
   },
   {
    "key": "councilor juliash lockhear",
@@ -2350,6 +2376,12 @@
    "seconds": 3600
   },
   {
+   "key": "myconid spore king",
+   "page": "Myconid Spore King",
+   "text": "22 minutes",
+   "seconds": 1320
+  },
+  {
    "key": "nanzata the warder",
    "page": "Nanzata the Warder",
    "text": "?"
@@ -2451,6 +2483,11 @@
    "text": "?"
   },
   {
+   "key": "plaguebone warlord",
+   "page": "Plaguebone Warlord",
+   "text": "?"
+  },
+  {
    "key": "poxbreath yellowfang",
    "page": "Poxbreath Yellowfang",
    "text": "Triggered"
@@ -2489,12 +2526,6 @@
    "page": "Recfek Shralok (Highpass Hold)",
    "text": "6.5 minutes - 11.9 minutes",
    "seconds": 390
-  },
-  {
-   "key": "reckless efreeti",
-   "page": "Reckless efreeti",
-   "text": "70 min",
-   "seconds": 4200
   },
   {
    "key": "refugee splitpaw",
@@ -2821,6 +2852,11 @@
    "seconds": 259200
   },
   {
+   "key": "terror wraith",
+   "page": "Terror Wraith",
+   "text": "?"
+  },
+  {
    "key": "thar kelgand",
    "page": "Thar Kelgand",
    "text": "6 min 30 sec",
@@ -3122,6 +3158,11 @@
    "page": "Wuoshi",
    "text": "7 days -/+ 8 hours",
    "seconds": 604800
+  },
+  {
+   "key": "wurm",
+   "page": "Wurm",
+   "text": "?"
   },
   {
    "key": "xalgoz",
