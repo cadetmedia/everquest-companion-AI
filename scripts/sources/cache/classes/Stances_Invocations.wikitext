@@ -1,12 +1,17 @@
-EverQuest Legends introduces melee Stances and magic Invocations that consume Endurance and/or Mana. Some Stances consume Endurance only when their effect prevents damage or adds bonus damage. Characters have one active Stance and one active Invocation at all times. Both default back to a base Stance/Invocation which provides quicker Endurance or Mana regeneration.
+EverQuest Legends introduces melee Stances and magic Invocations that consume Endurance and/or Mana. Some Stances consume Endurance only when their effect prevents damage or adds bonus damage. Characters may have one active Stance and one active Invocation at all times.
 
-Characters gain all applicable Stances and Invocations at level 1.
+* Characters gain all Classic Era Stances and Invocations available to their classes at level 1.
+** It has been hinted that future Stances, Invocations and Artes introduced in expansions may have unlock requirements. 
+* Stances and Invocations have a 6 second reuse timer.
+** Stance reuse timers are separate from Invocation reuse timers.
+* Stances and Invocations have largely replaced the [[Disciplines]] used in Everquest.
+** However, some melee classes have new abilities that are considered Disciplines - such as [[Rogue]] poisons.
 
-Stances and Invocations have a 6 second reuse timer.
+'''NOTE:''' All Stances, Invocations, and Artes marked as being part of the Kunark expansion are based on information published or discovered prior to the expansion's release and will need updated to match in game details after launch.
 
-Stance reuse timers are separate from Invocation reuse timers.
+=== Kunark Stances and Invocations ===
 
-Stances and Invocations have largely replaced [[Disciplines]], but [[Rogue]] poisons are still covered on that page.
+The books required to learn the Anchored Invocation, Bifurcation Invocation, and Weapon Affinity Stance can be bought from [[a forbidden scribe]] in [[Cabilis]].
 
 == Stances ==
 
@@ -17,30 +22,37 @@ Except for Balanced Stance, all stances require endurance when their effect acti
 ! Stance
 ! Description
 ! Classes
+! Era
 |-
 | Balanced
 | <section begin="Balanced" />All incoming damage is reduced by 10% and your chance to hit is increased by 10%. Endurance regen excluding out of combat bonus regen is doubled. There is no endurance cost to upkeep this stance.<section end="Balanced" />
 | BER&nbsp;BRD&nbsp;BST<br>MNK&nbsp;PAL&nbsp;RNG<br>ROG&nbsp;SHD&nbsp;WAR
+| {{Classic Short}}
 |-
 | Berserker
-| <section begin="Berserker" />While this stance is active, attack speed and combat skill recharge rate is doubled and your chance to hit and combat skill damage is increased by 25%. Every point of damage dealt consumes half that amount in endurance, with a reduction based on your [[Strategy]] skill. You also take 8.3% of outgoing damage to yourself. Bonus damage from critical hits and similar effects do not cost endurance.<section end="Berserker" />
+| <section begin="Berserker" />Your attack speed and combat skill recharge rate are more than doubled, and both your chance to hit and your combat skill damage are increased by 25%. Every point of damage dealt consumes half that amount in endurance with a reduction based on your [[Strategy]] skill.<section end="Berserker" />
 | BER
+| {{Classic Short}}
 |-
 | Channeler
 | <section begin="Channeler" />All incoming damage is reduced by 40% and your chance to successfully channel is increased. Half of the mitigated damage is charged to both mana and endurance, with a reduction based on your [[Strategy]] skill.<section end="Channeler" />
 | CLR&nbsp;DRU&nbsp;ENC<br>MAG&nbsp;NEC&nbsp;SHM<br>WIZ
+| {{Classic Short}}
 |-
 | Defensive
 | <section begin="Defensive" />All incoming melee damage is reduced by 50% and incoming magical damage is reduced by 20%. Every point of damage reduced consumes an equal amount of endurance, with a reduction based on your [[Strategy]] skill.<section end="Defensive" />
 | PAL&nbsp;SHD&nbsp;WAR
+| {{Classic Short}}
 |-
 | Evasive
 | <section begin="Evasive" />You have a 95% chance to evade all incoming attacks. Every point of damage evaded consumes 2 endurance, with a reduction based on your [[Strategy]] skill. Evasion will fail if you have insufficient endurance, or while playing dead.<section end="Evasive" />
 | BRD&nbsp;MNK&nbsp;RNG<br>BST&nbsp;ROG
+| {{Classic Short}}
 |-
 | Mage Hunter
 | <section begin="MageHunter" />All incoming spell damage is reduced by 50% and incoming physical damage is reduced by 20%. Every point of damage reduced consumes an equal amount of endurance, with a reduction based on your [[Strategy]] skill.<section end="MageHunter" />
 | BER&nbsp;PAL&nbsp;SHD
+| {{Classic Short}}
 |-
 | Offensive
 | <section begin="Offensive" />Outgoing melee damage is increased by 100% and your chance to hit is increased by 25%. Every point of bonus damage dealt consumes an equal amount of endurance, with a reduction based on your [[Strategy]] skill.
@@ -49,16 +61,28 @@ When below 25% endurance, the chance to hit bonus is reduced based on the remain
 
 Bonus damage from critical hits and similar effects do not cost endurance.<section end="Offensive" />
 | BER&nbsp;BRD&nbsp;BST<br>MNK&nbsp;PAL&nbsp;RNG<br>ROG&nbsp;SHD&nbsp;WAR
+| {{Classic Short}}
 |-
 | Ranged
-| <section begin="Ranged" />Your range attack has no minimum distance, gains a 25% accuracy bonus, and can double and triple attack. Every point of damage consumes endurance, with a reduction based on your [[Strategy]] skill.<section end="Ranged" />
+| <section begin="Ranged" />Your range damage is increased by 100% and your chance to hit is increased by 25%. Every point of bonus damage dealt consumes an equal amount of endurance, with a reduction based on your [[Strategy]] skill.
+
+When below 25% endurance, the chance to hit bonus is reduced based on the remaining percent of endurance.
+
+Bonus damage from critical hits and similar effects do not cost endurance.<section end="Ranged" />
 | BER&nbsp;MNK&nbsp;RNG<br>ROG
+| {{Classic Short}}
 |-
 | Striker
 | <section begin="Striker" />Outgoing weapon skill abilities deal 3x damage and non-weapon skill abilities deal 5x damage, and your chance to hit is increased by 25%. Every point of damage dealt consumes an equal amount of endurance, with a reduction based on your [[Strategy]] skill.
 
 When below 25% endurance, the chance to hit bonus is reduced based on the remaining percent of endurance. Bonus damage from critical hits and similar effects do not cost endurance.<section end="Striker" />
 | BER&nbsp;MNK&nbsp;ROG<br>WAR
+| {{Classic Short}}
+|-
+| Weapon Affinity
+| <section begin="WeaponAffinity" />Your weapon proc rate is doubled.<section end="WeaponAffinity" />
+| BER&nbsp;BRD&nbsp;BST<br>MNK&nbsp;PAL&nbsp;RNG<br>ROG&nbsp;SHD&nbsp;WAR
+| {{Kunark Short}}
 |}
 
 === Stances by Class ===
@@ -97,7 +121,7 @@ When below 25% endurance, the chance to hit bonus is reduced based on the remain
 
 Invocations can be added to macros: ''/doability Divine Invocation''
 
-Some Invocations give bonuses based on the type of caster classes you are using.
+Some Invocations are stronger based on the type of caster classes you are using.
 
 Intelligence Classes: ENC, MAG, NEC, WIZ
 
@@ -110,34 +134,51 @@ Hybrid Classes: BST, BRD, RNG, PAL, SHD
 ! Invocation
 ! Description
 ! Classes
+! Era
+|-
+| Anchored
+| <section begin="Anchored" />While casting your position can not change and casting can not be interrupted.<section end="Anchored" />
+| CLR&nbsp;DRU&nbsp;ENC<br>MAG&nbsp;NEC&nbsp;SHM<br>WIZ
+| {{Kunark Short}}
 |-
 | Arcane Mastery
 | <section begin="ArcaneMastery" />Spell cast and recovery times are reduced by 20% plus 10% per additional intelligence class. The mana cost of detrimental spells is reduced by 10% plus 5% per additional intelligence class.<section end="ArcaneMastery" />
 | ENC&nbsp;MAG&nbsp;NEC<br>SHD&nbsp;WIZ
+| {{Classic Short}}
+|-
+| Bifurcation
+| <section begin="Bifurcation" />Summon and control two pets. Also trades reduced maximum mana for free faster casting summons.<section end="Bifurcation" />
+| ENC&nbsp;MAG&nbsp;NEC<br>BST
+| {{Kunark Short}}
 |-
 | Divine
 | <section begin="Divine" />Spending mana will heal the group member with the lowest hp percentage by that amount.
 
 For every additional wisdom class, this will repeat with a heal for 33% of the mana spent.<section end="Divine" />
 | BST&nbsp;CLR&nbsp;DRU<br>PAL&nbsp;RNG&nbsp;SHM
+| {{Classic Short}}
 |-
 | Empower
 | <section begin="Empower" />Adds 20% plus 10% per additional non-hybrid casting class to Damage effects at the cost of 20% more mana.
 
 Adds 10% plus 5% per additional non-hybrid casting class to Healing effects at the cost of 10% more mana.<section end="Empower" />
 | CLR&nbsp;DRU&nbsp;ENC<br>MAG&nbsp;NEC&nbsp;SHM<br>WIZ
+| {{Classic Short}}
 |-
 | Inversion
 | <section begin="Inversion" />Shifts two-thirds of spell cast time into the global recovery time and 20% of the mana cost into half as much in endurance cost.<section end="Inversion" />
 | BRD&nbsp;BST&nbsp;PAL<br>CLR&nbsp;DRU&nbsp;ENC<br>MAG&nbsp;NEC&nbsp;RNG<br>SHD&nbsp;SHM&nbsp;WIZ
+| {{Classic Short}}
 |-
 | Inviolable
 | <section begin="Inviolable" />Cast spells are uninterruptible at the cost of 100% more mana and the same amount as endurance.<section end="Inviolable" />
 | BRD&nbsp;WIZ
+| {{Classic Short}}
 |-
 | Over Channel
 | <section begin="OverChannel" />Cast spells have a -150 resist adjust plus another -15 for every non-hybrid caster class at a cost of 10% of the mana cost in endurance.<section end="OverChannel" />
 | BRD&nbsp;BST&nbsp;PAL<br>CLR&nbsp;DRU&nbsp;ENC<br>MAG&nbsp;NEC&nbsp;RNG<br>SHD&nbsp;SHM&nbsp;WIZ
+| {{Classic Short}}
 |-
 | Recovery
 | <section begin="Recovery" />You regenerate mana twice as fast and spells have a 5% reduced mana cost.
@@ -146,6 +187,7 @@ Out of combat regen bonus is not affected.
 
 While out of combat, the regeneration modifier of this invocation is active even if this invocation is not.<section end="Recovery" />
 | BRD&nbsp;BST&nbsp;PAL<br>CLR&nbsp;DRU&nbsp;ENC<br>MAG&nbsp;NEC&nbsp;RNG<br>SHD&nbsp;SHM&nbsp;WIZ
+| {{Classic Short}}
 |-
 | Spellblade
 | <section begin="Spellblade" />Treats the first spell-gem slot as a proc that consumes both mana and endurance on activation.
@@ -154,10 +196,12 @@ While out of combat, the regeneration modifier of this invocation is active even
 
 The spell must have a reuse time less than or equal to its cast time.<section end="Spellblade" />
 | BST&nbsp;PAL&nbsp;RNG<br>SHD
+| {{Classic Short}}
 |-
 | Unyielding
 | <section begin="Unyielding" />Health regen excluding out of combat bonus regen is doubled, with a 25% resistance increase to loss of control from fear, mez, and charm. There is no mana cost to upkeep this stance.<section end="Unyielding" />
 | BER&nbsp;MNK&nbsp;ROG<br>WAR
+| {{Classic Short}}
 |}
 
 === Invocations by Class ===
@@ -639,6 +683,55 @@ Bards '''MUST''' turn off songs in order to start Disciplines, failure to do so 
 |-
 | Recovery Invocation
 | {{#lst:Stances & Invocations|Recovery}}
+|}
+
+== Artes ==
+
+Artes are a new type of ability being added in the ''Rulers of Kunark'' expansion. Not much is known about them yet, except that they need to be unlocked and while using an Arte both your Stance and Invocation are suppressed. This section is currently based on pre-release details and will need cleaned up once the expansion launches and more in-game details can be verified.
+
+The books that start the quests for these Artes can be found at [[a forbidden scribe]] in [[Cabilis]].
+
+{| class="eoTable2 sortable"
+|+
+! Arte
+! Description
+! Classes
+! Era
+|-
+| Summoner
+| <section begin="Summoner" />Allows multiple pets based on the number of pet classes in your loadout.<section end="Summoner" />
+| BST&nbsp;ENC&nbsp;MAG<br>NEC
+| {{Kunark Short}}
+|-
+| Triumvirate
+| <section begin="Triumvirate" />Increases accuracy by 15%, reduces damage by 15%, reduces detrimental spell resists by -35%, adds 25% chance to resist loss of control effects. Doubles HP regeneration when out of combat.<section end="Triumvirate" />
+| All Classes
+| {{Kunark Short}}
+|-
+| Unyielding
+| <section begin="Unyielding" />Reduces damage by 55% and immune to loss of control effects but movement speed reduced by 33%. Endurance costs are 5% less than defensive stance.<section end="Unyielding" />
+| BER&nbsp;MNK&nbsp;PAL<br>ROG&nbsp;SHD&nbsp;WAR
+| {{Kunark Short}}
+|}
+
+=== Artes by Class ===
+
+{| class="eoTable2" style="width:100%; max-width:100%; margin:1rem 0; table-layout:fixed;"
+|
+<div style="font-size:0.95rem; margin:0 0 0.75rem 0;">
+
+{| class="eoTable2 sortable" style="text-align:center"
+|-
+! '''Arte''' !! BER !! BRD !! BST !! CLR !! DRU !! ENC !! MAG !! MNK !! NEC !! PAL !! RNG !! ROG !! SHD !! SHM !! WAR !! WIZ
+|-
+| style="text-align:left;" | '''Summoner''' || || || O || || || O || O || || O || || || || || || ||
+|-
+| style="text-align:left;" | '''Triumvirate''' || O || O || O || O || O || O || O || O || O || O || O || O || O || O || O || O
+|-
+| style="text-align:left;" | '''Unyielding''' || O || || || || || || || O || || O || || O || O || || O ||
+|}
+
+</div>
 |}
 
 [[Category:Character]]

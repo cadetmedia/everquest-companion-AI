@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-01T17:29:52.546Z",
+ "updatedAt": "2026-12-10T11:18:55.045Z",
  "redirects": [
   {
    "from": "1 Hand Blunt",
@@ -823,7 +823,7 @@
   },
   {
    "from": "A faerie guard",
-   "to": "A Faerie Guard"
+   "to": ":A Faerie Guard (Lesser Faydark)"
   },
   {
    "from": "A faerie maiden",
@@ -1826,6 +1826,10 @@
    "to": "A Kly Invoker"
   },
   {
+   "from": "A Koada'Dal Blood Doll",
+   "to": "Koada'Dal Blood Doll"
+  },
+  {
    "from": "A koalindl",
    "to": "A Koalindl"
   },
@@ -2072,6 +2076,10 @@
   {
    "from": "A man-eating plant",
    "to": "Man Eating Plant"
+  },
+  {
+   "from": "A Mandible",
+   "to": "Mandible"
   },
   {
    "from": "A mangy rat",
@@ -4150,6 +4158,10 @@
    "to": "The ghoul arch magus"
   },
   {
+   "from": "Archeologist Pack",
+   "to": "Archaeologist Pack"
+  },
+  {
    "from": "Archery",
    "to": "Skill Archery"
   },
@@ -4200,6 +4212,10 @@
   {
    "from": "Arreken",
    "to": "Arreken Skyward"
+  },
+  {
+   "from": "Artes",
+   "to": "Stances & Invocations"
   },
   {
    "from": "Articles For Deletion",
@@ -5994,8 +6010,8 @@
    "to": "Cyclops Eye"
   },
   {
-   "from": "DaBashers",
-   "to": "Da Bashers"
+   "from": "Da Bashers",
+   "to": "DaBashers"
   },
   {
    "from": "Dagarn",
@@ -9258,6 +9274,10 @@
    "to": "Jaelen's Katana"
   },
   {
+   "from": "Jahsohn Aksot",
+   "to": "Jahsohn Ak`sot"
+  },
+  {
    "from": "Jaled Dar's Shade",
    "to": "Jaled Dar`s Shade"
   },
@@ -9548,10 +9568,6 @@
   {
    "from": "Knight of sathir",
    "to": "Knight of Sathir"
-  },
-  {
-   "from": "Koada'Dal Blood Doll",
-   "to": "A Koada'Dal Blood Doll"
   },
   {
    "from": "Koada`dal Forge",
@@ -10424,6 +10440,10 @@
   {
    "from": "Lizard meat",
    "to": "Lizard Meat"
+  },
+  {
+   "from": "Loaf of bread",
+   "to": "Loaf of Bread"
   },
   {
    "from": "Loam Encrusted Armor",
@@ -17478,6 +17498,10 @@
    "to": "Words of Imitation"
   },
   {
+   "from": "Words of Magi'kot",
+   "to": "Words of Magi`kot"
+  },
+  {
    "from": "Words of mistbreath",
    "to": "Words of Mistbreath"
   },
@@ -17551,7 +17575,7 @@
   },
   {
    "from": "Wu's Fighting Armor",
-   "to": "Wu's Fighting Armor Set"
+   "to": ":Wu's Fighting Armor Set"
   },
   {
    "from": "Wu's Fighting Set",

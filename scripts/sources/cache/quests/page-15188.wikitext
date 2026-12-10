@@ -1,5 +1,5 @@
-__NOTOC__
-[[File:npc_master_xydoz.png|frame|Master Xydoz]]
+{{Kunark Era}}
+[[File:npc_master_xydoz.png|thumb|Master Xydoz]]
 {| class="questTopTable"
 ! ''' Start Zone: '''
 | [[Cabilis|West Cabilis]]
