@@ -25,6 +25,10 @@ export function isNotableKnowledge(k: ItemKnowledge): boolean {
  *  Asked for many names in one call (`items:marks`), answered off the committed DB, so a table of
  *  2,000 rows costs one round trip per paint instead of one full record per row. */
 export interface ItemMarks {
+  /** Explicit item-page flag, independent of a link from a quest guide. */
+  questFlag?: true
+  /** A wearable item or an item with a use effect should never get a cleanup suggestion. */
+  equipment?: true
   iconId?: number
   lore: boolean
   quest: boolean
@@ -66,6 +70,8 @@ export function marksOf(k: Omit<ItemKnowledge, 'cached'>): ItemMarks {
     ...(k.iconId === undefined ? {} : { iconId: k.iconId }),
     lore: k.lore,
     quest: k.quest,
+    ...(k.stats?.flags?.some(f => /^quest( item)?$/i.test(f)) ? { questFlag: true as const } : {}),
+    ...(k.stats?.slot || k.stats?.skill || k.stats?.effects?.length ? { equipment: true as const } : {}),
     questUses: k.questUses.length,
     quests: [...new Set(k.questUses.map((u) => u.quest))],
     recipes: k.recipes?.length ?? 0,

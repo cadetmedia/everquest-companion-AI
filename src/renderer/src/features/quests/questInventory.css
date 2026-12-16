@@ -1,0 +1,36 @@
+.qi { color:#e9ebf0; font-size:14px; line-height:1.48; min-width:0; }
+.qi h2 { margin:0 auto 0 0; font-size:23px; }
+.qi .qi-row, .qi-tabs { display:flex; gap:8px 12px; align-items:center; flex-wrap:wrap; margin:12px 0; }
+.qi .qi-row>span,.qi p,.qi small,.qi th { color:#b6becc; }
+.qi p { margin:5px 0; font-size:13px; }
+.qi small { font-size:12px; display:block; margin-top:3px; }
+.qi .qi-old { color:#ffca82; }
+.qi-refresh { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; background:#191e26; border:1px solid #3b424e; border-left:3px solid #d9b25f; padding:14px 16px; border-radius:7px; }
+.qi-refresh>div:first-child { flex:1 1 420px; }
+.qi code { user-select:text; color:#f4cf81; white-space:nowrap; }
+.qi-tools { display:flex; flex-wrap:wrap; align-items:center; gap:7px; }
+.qi button,.qi-tabs button,.qi select,.qi input[type=search],.qi .qi-file { font:inherit; font-size:13px; color:#dbe4f3; background:#1b212b; border:1px solid #434c5a; border-radius:6px; padding:6px 11px; cursor:pointer; }
+.qi input[type=search] { cursor:text; flex:1; min-width:180px; }
+.qi :is(input,select) { color-scheme:dark; accent-color:#d9b25f; }
+.qi button:hover, .qi-tabs button:hover, .qi .qi-file:hover { border-color:#d9b25f; }
+.qi-tabs button[aria-pressed=true],.qi button[aria-pressed=true] { color:#f3cd7b; border-color:#987b42; background:#362f23; }
+.qi summary { color:#90caf9; cursor:pointer; font-size:12px; }
+.qi-help { margin:12px 0; }
+.qi-help summary { font-size:13px; }
+.qi-scroll { overflow:auto; border:1px solid #323944; border-radius:8px; }
+.qi table { border-collapse:collapse; width:100%; min-width:760px; table-layout:fixed; font-size:13px; background:#171a21; }
+.qi :is(th,td) { text-align:left; padding:12px; overflow-wrap:anywhere; vertical-align:top; }
+.qi th { font-size:12px; background:#20252e; }
+.qi th:first-child { width:15%; } .qi th:nth-child(4) { width:27%; }
+.qi td { border-top:1px solid #303742; }
+.qi tbody tr:hover { background:#1c222c; }
+.qi td button { border:0; padding:0; text-align:left; background:none; color:#91c9ed; font-weight:600; }
+.qi td button:hover { text-decoration:underline; }
+.qi .qi-place+.qi-place, .qi .qi-use+.qi-use, .qi td details { margin-top:8px; }
+.qi tr { --status:#b7c1cf; }
+.qi [data-priority=Epic] { --status:#edc773; }
+.qi [data-priority=High] { --status:#8fd7b2; }
+.qi [data-priority=Useful] { --status:#86c8ef; }
+.qi [data-priority=Cleanup] { --status:#ffba92; }
+.qi-badge { display:inline-block; color:var(--status); border:1px solid currentColor; padding:1px 7px; font-size:12px; border-radius:5px; }
+.qi-advice { color:var(--status); }

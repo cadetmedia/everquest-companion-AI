@@ -28,7 +28,7 @@ export function QuestNavRow(p: QuestNavRowProps): JSX.Element | null {
   const prev = p.nav.back[p.nav.back.length - 1]
   const next = p.nav.fwd[p.nav.fwd.length - 1]
   const origin = p.originLabel !== undefined && p.onOrigin !== undefined
-  const onList = p.nav.route.kind === 'browse'
+  const onList = p.nav.route.kind === 'browse' || p.nav.route.kind === 'inventory' && !prev && !next
   if (onList && !origin) return null
   return (
     <Stack direction="row" spacing={1} useFlexGap sx={{ flexWrap: 'wrap', alignItems: 'center', mb: 1 }} data-testid="quests-nav">

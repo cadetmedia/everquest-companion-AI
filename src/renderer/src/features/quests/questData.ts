@@ -4,6 +4,7 @@
 
 import { useEffect, useMemo, useState, useSyncExternalStore } from 'react'
 import type { QuestData, QuestEntry } from '@shared/types'
+import { addBeastlord } from '../../../../shared/quests/epicRoutes'
 import { loadQuestPack } from '../../../../shared/quests/questPackCodec'
 import type { QuestDetailIndex, QuestItemIndex, QuestNpcIndex } from '@shared/quests/types'
 
@@ -34,13 +35,8 @@ async function readQuestFiles(): Promise<QuestTabData> {
   // The three files are slim in the repo and packed in a build: loadQuestPack takes either form
   // and fills what neither holds (step ids and order, usedBy).
   const pack = loadQuestPack({ details: details.default, items: items.default, npcs: npcs.default, quests })
-  return {
-    quests,
-    byPage: new Map(quests.map((q) => [q.page, q])),
-    details: pack.details,
-    items: pack.items,
-    npcs: pack.npcs
-  }
+  const data = addBeastlord({ quests, ...pack })
+  return { ...data, byPage: new Map(data.quests.map((q) => [q.page, q])) }
 }
 
 const LOADING: QuestDataState = { ...EMPTY, loading: true }

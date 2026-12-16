@@ -52,6 +52,7 @@ const EXPECTED: Record<string, readonly string[]> = {
   factions: ['classes', 'cleanOnly', 'coinOnly', 'expanded', 'favoritesOnly', 'hideMaxed', 'hideUntouched', 'planner', 'query', 'races', 'recentMinutes', 'recentOnly', 'repeatableOnly', 'rewardsOnly', 'scroll', 'slot', 'unlocksOnly', 'unlocksPending'],
   // the route, its trail, page state, scroll and paging; the side panel
   quests: ['panel', 'tab'],
+  epics: ['class', 'filter', 'mode', 'query', 'targets', 'sections', 'hide', 'targetSearch', 'optional'],
   // the gear area's stored form, per Back step; the table's place
   gear: ['eq.gear.filters', 'eq.gear.search', 'eq.gear.sort', 'scroll'],
   wishlist: ['eq.wishlist.search'],

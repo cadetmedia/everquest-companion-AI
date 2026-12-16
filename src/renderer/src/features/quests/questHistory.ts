@@ -4,7 +4,7 @@
 // list starts a fresh trail; the list itself keeps no trail.
 
 /** Where the tab is. */
-export type QuestRoute = { kind: 'browse' } | { kind: 'quest'; page: string } | { kind: 'plan' }
+export type QuestRoute = { kind: 'browse' } | { kind: 'quest'; page: string } | { kind: 'plan' } | { kind: 'inventory' }
 
 /** A page left behind: its route, its scroll, and the page's own state (open nodes, view mode). */
 export interface QuestSnapshot {
@@ -66,6 +66,7 @@ export function sanitizeRoute(raw: unknown): QuestRoute {
   if (raw === null || typeof raw !== 'object') return BROWSE
   const r = raw as Record<string, unknown>
   if (r.kind === 'quest' && typeof r.page === 'string' && r.page !== '') return { kind: 'quest', page: r.page }
+  if (r.kind === 'inventory') return { kind: 'inventory' }
   if (r.kind === 'plan') return { kind: 'plan' }
   return BROWSE
 }

@@ -13,6 +13,7 @@ import type { NavBack } from '../../appRouting'
 import { useBackTarget, useForwardTarget } from '../../appBack'
 import { ItemDrillDown } from '../mobs/MobDropRow'
 import { useCurrentClasses } from '../profiles/ClassComboData'
+import { QuestInventory } from './QuestInventory'
 import { QuestBrowse } from './QuestBrowse'
 import { QuestNavRow } from './QuestNavRow'
 import { QuestPage } from './QuestPage'
@@ -109,6 +110,7 @@ interface BodyProps {
 function RouteBody({ data, tab, prog, links, myClasses, rg, onOpenNode }: BodyProps): JSX.Element {
   const route = tab.nav.route
   const openPlan = (): void => tab.go({ kind: 'plan' })
+  if (route.kind === 'inventory') return <QuestInventory data={data} prog={prog} links={links} tab={tab} />
   if (route.kind === 'plan') {
     return (
       <QuestPlanPage
@@ -207,12 +209,19 @@ export default function QuestsView(props: QuestsViewProps): JSX.Element {
   useEffect(() => {
     setFullItem(null)
   }, [route])
-  const nameOf = (s: QuestSnapshot): string => (s.route.kind === 'quest' ? (data.byPage.get(s.route.page)?.name ?? s.route.page) : s.route.kind === 'plan' ? 'Plan' : 'Quests')
+  const nameOf = (s: QuestSnapshot): string => (s.route.kind === 'quest' ? (data.byPage.get(s.route.page)?.name ?? s.route.page) : s.route.kind === 'plan' ? 'Plan' : s.route.kind === 'inventory' ? 'Quest items' : 'Quests')
   const ctx = useQuestPageContexts({ data, prog, rg, panel, pageState: tab.pageState, patchPageState: tab.patchPageState, evidenceServed })
   const nodeCtx = ctx.nodeCtx
   return (
     <QuestContextProviders ctx={ctx}>
       <Box ref={rootRef} data-testid="quests-view" sx={{ pb: 4 }}>
+        {(route.kind === 'inventory' || route.kind === 'browse') && (
+          <div className="qi-tabs" role="group" aria-label="Quest views">
+            <button aria-pressed={route.kind === 'browse'} onClick={() => tab.go(BROWSE)}>Browse quests</button>
+            <button data-testid="quests-open-inventory" aria-pressed={route.kind === 'inventory'}
+              onClick={() => tab.go({ kind: 'inventory' })}>Quest items</button>
+          </div>
+        )}
         <QuestNavRow
           nav={tab.nav}
           nameOf={nameOf}
