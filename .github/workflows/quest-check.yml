@@ -5,6 +5,11 @@ on:
     paths:
       - 'src/**'
       - 'tests/**'
+      - 'engine/**'
+      - 'build/**'
+      - 'scripts/quest/**'
+      - 'electron-builder.yml'
+      - '.github/workflows/quest-windows.yml'
       - '.github/workflows/quest-check.yml'
       - 'package*.json'
 permissions:
@@ -22,7 +27,17 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
-      - run: node --import tsx --test tests/epicTracker.test.mts tests/questInventory.test.mts tests/viewHistoryTabs.test.mts tests/communityIdentity.test.mts tests/appUserModelId.test.mts
+      - run: npm run deps:electron
+      - name: Test quest progress, items, navigation and install identity
+        run: >-
+          node --import tsx --test
+          tests/epicTracker.test.mts tests/questInventory.test.mts tests/viewHistoryTabs.test.mts
+          tests/communityIdentity.test.mts tests/appUserModelId.test.mts
+          tests/itemLookup.test.mts tests/itemMarks.test.mts tests/itemTradeskills.test.mts
+          tests/useNotablePickups.test.mts tests/questPackPlugin.test.mts
+          tests/navHidden.test.mts tests/startupBundle.test.mts tests/prefsHydration.test.mts
+          tests/bossDefeatAudio.test.mts tests/overlayIndependent.test.mts
+          tests/overlayReset.test.mts tests/overlaysPage.test.mts
       - run: npm run typecheck
       - run: npm run lint
         if: success() || failure()
