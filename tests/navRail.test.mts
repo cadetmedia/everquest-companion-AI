@@ -132,7 +132,7 @@ test('the collapse button says what a press does, and the nav keeps its names', 
 test('the collapse button takes no sidebar row: it sits in the title bar, out of the drag region', () => {
   // Owner, 2026-12-02: "is there a way it doesn't have to take up an entire row itself?"
   const bar = src('../src/renderer/src/components/TitleBar.tsx')
-  assert.ok(bar.indexOf('<NavRailToggle />') > 0 && bar.indexOf('<NavRailToggle />') < bar.indexOf('EQ Legends Companion CE'), 'left of the app name')
+  assert.ok(bar.indexOf('<NavRailToggle />') > 0 && bar.indexOf('<NavRailToggle />') < bar.indexOf('EQ Companion Quest Edition'), 'left of the app name')
   assert.match(TOGGLE, /data-no-drag/)
   assert.match(TOGGLE, /WebkitAppRegion: 'no-drag'/)
   assert.match(TOGGLE, /useBoolPref\(NAV_RAIL_KEY, NAV_RAIL_DEFAULT\)/)

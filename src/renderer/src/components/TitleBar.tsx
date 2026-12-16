@@ -296,7 +296,7 @@ export default function TitleBar({
       <NavRailToggle />
 
       <Typography variant="subtitle2" sx={{ color: 'primary.main', fontWeight: 700, whiteSpace: 'nowrap' }}>
-        EQ Legends Companion CE
+        EQ Companion Quest Edition
       </Typography>
 
       {/* Drag spacer between brand and the right-hand controls. */}

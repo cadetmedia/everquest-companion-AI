@@ -414,3 +414,9 @@ test('isSafeSourcePath accepts `.`/relative subpaths and rejects escape shapes',
   assert.equal(isSafeSourcePath(null), false)
   assert.equal(isSafeSourcePath(1), false)
 })
+
+test('Quest Edition release links stay inside the Cadet Media repository', () => {
+  const page = 'https://github.com/cadetmedia/everquest-companion-AI/releases/tag/quest-stable'
+  assert.equal(allowedExternalUrl(page), page)
+  assert.ok(!allowedExternalUrl(page.replace('-AI/', '-AI-copy/')))
+})

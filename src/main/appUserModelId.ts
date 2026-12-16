@@ -15,7 +15,7 @@
 // No electron import: pure, so tests/appUserModelId.test.mts pins it against electron-builder.yml.
 
 /** electron-builder.yml `appId`. Never changed (tests/communityIdentity.test.mts); pinned equal by test. */
-export const INSTALLER_APP_ID = 'com.kaltinril.everquest-companion.test'
+export const INSTALLER_APP_ID = 'com.cadetmedia.eqcompanion.quest'
 
 /** The id the running app claims: the installer's for the installed app, the exe path otherwise. */
 export function appUserModelIdFor(channel: 'prod' | 'dev' | 'e2e', execPath: string): string {

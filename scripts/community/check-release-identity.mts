@@ -15,14 +15,14 @@ import { join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 /** The exe name is frozen: see `executableName` in electron-builder.yml. */
-export const FROZEN_EXE = 'EQ Legends Companion TEST.exe'
+export const FROZEN_EXE = 'EQ Companion Quest Edition.exe'
 
 /** What resources/app-update.yml must say, exactly. */
 const UPDATE_CONFIG: Readonly<Record<string, string>> = {
   provider: 'generic',
-  url: 'https://github.com/kaltinril/everquest-companion/releases/latest/download/',
-  channel: 'test',
-  updaterCacheDirName: 'everquest-companion-test-updater'
+  url: 'https://github.com/cadetmedia/everquest-companion-AI/releases/download/quest-stable/',
+  channel: 'quest',
+  updaterCacheDirName: 'eq-companion-quest-updater'
 }
 
 export interface ReleaseBuild {
@@ -47,7 +47,7 @@ function topLevel(text: string): Map<string, string> {
 
 /** Everything wrong with the update file the new build wrote. */
 function updateFileProblems({ dir, version, exe }: ReleaseBuild): string[] {
-  const file = join(dir, 'test.yml')
+  const file = join(dir, 'quest.yml')
   if (!existsSync(file)) return [`no ${file}; the build did not write its update file`]
   const text = readFileSync(file, 'utf8')
   const yml = topLevel(text)
@@ -80,7 +80,7 @@ function unpackedProblems({ dir, requireUnpacked }: ReleaseBuild): string[] {
 
 /** Everything that makes this build unsafe to publish; empty when it is fine. */
 export function identityProblems(build: ReleaseBuild): string[] {
-  const name = /\s/.test(build.exe) ? [`the installer name "${build.exe}" has a space; test.yml carries it bare`] : []
+  const name = /\s/.test(build.exe) ? [`the installer name "${build.exe}" has a space; quest.yml carries it bare`] : []
   return [...name, ...updateFileProblems(build), ...unpackedProblems(build)]
 }
 

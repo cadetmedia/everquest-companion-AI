@@ -1,7 +1,7 @@
 // Where players report problems and ideas: this project's GitHub issues (RULES.md rule 20).
 // Every link here sits under the one github.com subtree `main/security.ts` lets a window open.
 
-export const ISSUES_URL = 'https://github.com/kaltinril/everquest-companion/issues'
+export const ISSUES_URL = 'https://github.com/cadetmedia/everquest-companion-AI/issues'
 export const NEW_ISSUE_URL = `${ISSUES_URL}/new`
 
 /** Under the link checker's 2048 (`MAX_LINK_LEN`, main/security.ts): a longer link opens nothing. */

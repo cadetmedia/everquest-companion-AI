@@ -81,6 +81,7 @@ export const EXTERNAL_LINK_ALLOWLIST: readonly ExternalLinkRule[] = [
   // TEST build (this branch only, never a PR): the community fork's own repo, where its releases
   // live, scoped exactly like the original's.
   { host: 'github.com', pathPrefix: '/kaltinril/everquest-companion' },
+  { host: 'github.com', pathPrefix: '/cadetmedia/everquest-companion-AI' },
   // The licence the wiki's text is under, linked from every credit line shown with that text
   // (shared/wiki.ts EQLWIKI_TEXT_LICENCE, owner and Malkil 2026-12-05): that one deed, not the host.
   { host: 'creativecommons.org', pathPrefix: '/licenses/by-sa/4.0' }

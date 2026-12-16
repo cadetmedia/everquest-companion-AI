@@ -27,7 +27,7 @@ interface State {
  * imports no app code, because the app (or the theme) may be the crash source.
  * `tests/issueLink.test.mts` holds the two spellings together.
  */
-export const CRASH_ISSUE_URL = 'https://github.com/kaltinril/everquest-companion/issues/new'
+export const CRASH_ISSUE_URL = 'https://github.com/cadetmedia/everquest-companion-AI/issues/new'
 
 /**
  * The new-issue link, titled with the error's KIND only. Neither the message nor the stack is

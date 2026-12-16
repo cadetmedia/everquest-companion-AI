@@ -26,8 +26,8 @@ import { type SeedOptions, seedFromLegacy, topUpSeed } from './userDataSeed'
  * `app.getPath('userData')` — nothing in the codebase hardcodes a path, so redirecting the
  * root redirects every consumer):
  *
- *   prod (app.isPackaged)  → %APPDATA%\everquest-companion
- *   dev  (!isPackaged)     → %APPDATA%\everquest-companion-dev
+ *   prod (app.isPackaged)  → %APPDATA%\eq-companion-quest
+ *   dev  (!isPackaged)     → %APPDATA%\eq-companion-quest-dev
  *   e2e  (EQ_E2E=1)        → a throwaway temp dir (wiped per run by the harness)
  *
  * Distinct dirs ⇒ distinct single-instance locks (Chromium's ProcessSingleton keys its
@@ -45,11 +45,9 @@ import { type SeedOptions, seedFromLegacy, topUpSeed } from './userDataSeed'
 export type AppChannel = 'prod' | 'dev' | 'e2e'
 
 /** userData dir names, relative to `app.getPath('appData')` (%APPDATA% on Windows). */
-// `-test`, NOT the official 'everquest-companion': a distinct dir is what gives the test
-// install its own store, caches and — because Chromium keys the single-instance lock off
-// the user-data dir — the ability to RUN BESIDE the official app instead of focusing it.
-const PROD_DIR_NAME = 'everquest-companion-test'
-const DEV_DIR_NAME = 'everquest-companion-dev'
+// A distinct folder gives Quest Edition its own settings and single-instance lock.
+const PROD_DIR_NAME = 'eq-companion-quest'
+const DEV_DIR_NAME = 'eq-companion-quest-dev'
 /**
  * Source of the one-time seed: the OFFICIAL install's userData (upstream seeds from the
  * pre-rename 'eq-tools' here). First launch of the test build copies the user's real

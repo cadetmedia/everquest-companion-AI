@@ -1,21 +1,7 @@
-# THE COMMUNITY EDITION'S IDENTITY. A different appId + productName means the NSIS installer
-# registers as a SEPARATE app: it installs beside the original EQ Legends Companion instead of
-# replacing it, gets its own uninstall entry and its own taskbar identity. Its OWN
-# %LOCALAPPDATA%\Programs FOLDER comes from package.json's `name` (everquest-companion-test since
-# test.20): a one-click per-user install is named after the package, not the product, so before
-# that both apps shared one folder (and one updater cache, which is also named after the package).
-#
-# THE NAME PLAYERS SEE IS CE; THE IDS STAY "test", FOR GOOD. appId (the installer finds the existing
-# install by a GUID made from it), executableName, the package name, the settings folder
-# (PROD_DIR_NAME, src/main/channel.ts) and `channel: test` below are what every install in players'
-# hands is matched on. Changing one strands those installs or splits them in two.
-# tests/communityIdentity.test.mts pins them, and publish-release.sh refuses a build that lost them.
-appId: com.kaltinril.everquest-companion.test
-productName: EQ Legends Companion CE
-# NEVER CHANGE THIS, and never remove it. Without it the exe and uninstaller are named after
-# productName: the new installer then finds no old exe, the old uninstaller deletes the player's
-# shortcuts, and fresh ones come back, including a desktop shortcut they had deleted.
-executableName: EQ Legends Companion TEST
+# Quest Edition uses a separate installation, cache and update feed. Keep these IDs stable.
+appId: com.cadetmedia.eqcompanion.quest
+productName: EQ Companion Quest Edition
+executableName: EQ Companion Quest Edition
 copyright: Copyright © 2026 Josh Moyers
 
 directories:
@@ -187,21 +173,11 @@ asarUnpack:
 npmRebuild: false
 
 # THIS BUILD UPDATES FROM THE FORK'S RELEASES, NEVER FROM THE CREATOR'S (since test.20).
-# A `github` publish block would point app-update.yml at a repo's tags, and the official one
-# would stage the creator's release and silently REPLACE this install on quit. So the feed is a
-# GENERIC one at the fork's "latest release" download URL: `scripts/community/publish-release.sh`
-# uploads the update file beside the installer, and GitHub redirects /releases/latest/download/<file>
-# to the newest release's asset. The file is `test.yml`, not latest.yml, and the version check is a
-# plain semver comparison: 0.1.0-test.54 -> 0.1.55 is an update (0.1.55 has the higher core), and
-# 0.1.55 -> 0.1.56 after it.
-# THE CHANNEL IS PINNED. Left alone, electron-builder names it after the version's prerelease
-# word, so a plain 0.1.N build would write latest.yml while every install already in players' hands
-# keeps asking for test.yml and silently stops updating. Pinned, the file is always test.yml
-# whatever the version looks like (test.20 shipped with this same name).
+# The dedicated release keeps other editions out of this feed.
 publish:
   - provider: generic
-    url: https://github.com/kaltinril/everquest-companion/releases/latest/download/
-    channel: test
+    url: https://github.com/cadetmedia/everquest-companion-AI/releases/download/quest-stable/
+    channel: quest
 
 win:
   target:
@@ -223,7 +199,7 @@ win:
   # (Windows 11) checks every exe and DLL a program loads. What true also does, signed or not:
   # `resedit` (pure JS since 26; the old winCodeSign download this line once avoided is gone)
   # writes the icon and version strings into the exe, so Explorer, the shortcuts (they take the
-  # exe's icon) and Task Manager show the app's icon and "EQ Legends Companion CE" instead of
+  # exe's icon) and Task Manager show the app's icon and "EQ Companion Quest Edition" instead of
   # Electron's. The file NAME is untouched (executableName above, still frozen), and the
   # asar-integrity resource written into the exe earlier (`addWinAsarIntegrity`) is kept, since
   # resedit rewrites only the version and icon entries. Measured with a real unsigned build on
@@ -278,6 +254,6 @@ nsis:
   deleteAppDataOnUninstall: false
   createDesktopShortcut: true
   createStartMenuShortcut: true
-  shortcutName: EQ Legends Companion CE
+  shortcutName: EQ Companion Quest Edition
   # No spaces: test.yml carries this bare file name and it must equal the GitHub asset name.
-  artifactName: everquest-companion-ce-Setup-${version}.${ext}
+  artifactName: EQ-Companion-Quest-Setup-${version}.${ext}

@@ -176,7 +176,7 @@ function buildMenu(prefs: CloseToTrayPrefs): Menu {
   // new rule only accepts values made with `new`, so it misreads a static factory as a forgery.
   // eslint-disable-next-line @typescript-eslint/no-unsafe-class-instance-assignment
   return Menu.buildFromTemplate([
-    { label: 'Open EQ Legends Companion CE', click: restoreMainWindow },
+    { label: 'Open EQ Companion Quest Edition', click: restoreMainWindow },
     {
       label: 'Keep running in the tray when the window closes',
       type: 'checkbox',
@@ -317,7 +317,7 @@ function createTrayNoticeWindow(): BrowserWindow {
     backgroundMaterial: 'none',
     // The app's own background, so the first frame is never a white rectangle beside the taskbar.
     backgroundColor: '#0f1115',
-    title: 'EQ Legends Companion CE',
+    title: 'EQ Companion Quest Edition',
     // ONE definition of the trust boundary, for every window in this app (windows.ts).
     webPreferences: WEB_PREFERENCES(join(__dirname, '../preload/tray.js'))
   })
@@ -377,7 +377,7 @@ export function installCloseToTray(): void {
   if (E2E) return
   try {
     tray = new Tray(trayIconAsset)
-    tray.setToolTip('EQ Legends Companion CE')
+    tray.setToolTip('EQ Companion Quest Edition')
     tray.on('click', restoreMainWindow)
     syncTrayMenu(getCloseToTray())
   } catch (err) {
