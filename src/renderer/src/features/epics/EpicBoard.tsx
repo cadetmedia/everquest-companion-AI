@@ -1,6 +1,7 @@
-import { useEffect, useRef, useState, type JSX, type ReactNode } from 'react'
+import { useEffect, useMemo, useRef, useState, type JSX, type ReactNode } from 'react'
 import { useHistoryState } from '../../lib/useViewHistory'
 import type { Epic, EpicRow } from '../../../../shared/quests/epicTracker'
+import { epicList, epicStages, epicStepStatus, epicTargets, type Selection } from '../../../../shared/quests/epicBoard'
 import { questDoneBox } from '../../../../shared/quests/questNodeLog'
 import { ticksFull } from '../../../../shared/quests/questProgressStore'
 import type { QuestProgressState } from '../../../../shared/quests/types'
@@ -22,12 +23,11 @@ export interface BoardProps {
   tools: (e: Epic) => ReactNode
 }
 
-type Selection = 'All' | 'My classes' | 'Starred' | 'In progress' | 'Ready'
 type Mode = 'Steps' | 'Targets' | 'Ready'
 
 function Progress({ epic: e }: { epic: Epic }): JSX.Element {
   return <span className="ep-progress">
-    <span>{e.finished ? 'Complete' : e.done + ' / ' + e.total + ' steps'}</span>
+    <span>{e.finished ? 'Complete' : `${e.done} / ${e.total} steps`}</span>
     <progress aria-label={e.name + ' progress'} max={e.total || 1} value={e.done} />
   </span>
 }
@@ -39,19 +39,20 @@ function Star({ e, p }: { e: Epic; p: BoardProps }): JSX.Element {
 }
 
 function Place({ row: r, p }: { row: EpicRow; p: BoardProps }): JSX.Element {
+  const quest = r.node.quest
   const npc = r.node.npc ?? r.node.from
   return <div className="ep-line ep-place">
     {npc && <button onClick={() => p.mob(npc)}>{npc}</button>}
     {r.zone && <button onClick={() => p.zone(r.zone)}>{r.zone}</button>}
     {r.loc && <span>/loc {r.loc}</span>}
-    {r.node.quest && <button onClick={() => p.guide(r.node.quest!)}>Open prerequisite ↗</button>}
+    {quest && <button onClick={() => p.guide(quest)}>Open prerequisite ↗</button>}
   </div>
 }
 
 function Supplies({ row: r, p }: { row: EpicRow; p: BoardProps }): JSX.Element | null {
   if (!r.supplies.length || r.done && r.node.why !== 'held') return null
   return <div className="ep-line ep-items">
-    {r.supplies.map((s,i) => <button key={s.name + i} onClick={() => p.item(s.name)}
+    {r.supplies.map((s,i) => <button key={`${s.name}-${i}`} onClick={() => p.item(s.name)}
       title={p.held(s.name, s.have)} className={s.have >= s.need ? 'enough' : r.done ? 'spent' : ''}>
       {s.label} <b>{s.have} / {s.need}</b>
     </button>)}
@@ -80,9 +81,8 @@ function Action({ row: r, p, expanded = false }: { row: EpicRow; p: BoardProps; 
 
 function Step({ row: r, p, next, finished }: { row: EpicRow; p: BoardProps; next: boolean; finished?: boolean }): JSX.Element {
   const box = questDoneBox(r.node, p.progress.ticks, { loading: p.loading, full: ticksFull(p.progress) })
-  const inferred = finished && r.node.why === 'parent'
-  const status = r.done ? r.node.why === 'held' ? 'Held' : r.node.why === 'parent' ? 'Inferred' : 'Done'
-    : r.node.fetch ? 'Retrieve' : r.node.state === 'ready' && p.epics.some(e => e.ready.includes(r)) ? 'Ready' : next ? 'Next' : 'Open'
+  const inferred = !!finished && r.node.why === 'parent'
+  const status = epicStepStatus(r, p.epics, next)
   return <div className="ep-step" data-done={r.done} data-next={next} data-testid="epic-step">
     {box ? <input type="checkbox" aria-label={'Done · ' + r.action} checked={inferred || box.checked} disabled={inferred || box.disabled}
       title={inferred ? 'Undo the final reward to edit earlier steps' : undefined}
@@ -99,16 +99,7 @@ function Step({ row: r, p, next, finished }: { row: EpicRow; p: BoardProps; next
 function Targets({ list, p, select }: { list: Epic[]; p: BoardProps; select?: (e: Epic) => void }): JSX.Element {
   const [query, setQuery] = useHistoryState('epics', 'targetSearch', '')
   const [optional, setOptional] = useHistoryState('epics', 'optional', false)
-  const targets = list.flatMap(e => e.finished ? [] : e.sections.flatMap(s => s.rows.flatMap(r => {
-    if (r.done || r.optional && !optional) return []
-    return r.drops.flatMap(d => {
-      const supply = r.supplies.find(x => x.name === d.item)
-      if (supply && supply.have >= supply.need) return []
-      const item = supply?.label ?? d.item
-      if (![d.zone, d.mob, item, e.name, s.title].join(' ').toLowerCase().includes(query.trim().toLowerCase())) return []
-      return [{ e, d, item, supply, optional: r.optional }]
-    })
-  }))).sort((a,b) => a.d.zone.localeCompare(b.d.zone) || a.d.mob.localeCompare(b.d.mob))
+  const targets = epicTargets(list, query, optional)
   return <div className="ep-targets">
     <div className="ep-line ep-controls">
       <input type="search" placeholder="Find a zone, mob or drop" aria-label="Search targets" value={query} onChange={e => setQuery(e.target.value)} />
@@ -121,7 +112,7 @@ function Targets({ list, p, select }: { list: Epic[]; p: BoardProps; select?: (e
         <td>{d.zone ? <button onClick={() => p.zone(d.zone)}>{d.zone}</button> : 'Unlisted'}</td>
         <td><button onClick={() => p.mob(d.mob)}>{d.mob}</button>{d.uncertain && <small>Single source report</small>}</td>
         <td>{supply ? <button onClick={() => p.item(supply.name)}>{item}</button> : item}{optional && <small>Optional</small>}</td>
-        <td>{supply ? supply.have + ' / ' + supply.need : '—'}</td>
+        <td>{supply ? `${supply.have} / ${supply.need}` : '—'}</td>
         {select && <td><button onClick={() => select(e)}>{e.name}</button></td>}
       </tr>)}</tbody>
     </table></div>}
@@ -131,20 +122,20 @@ function Targets({ list, p, select }: { list: Epic[]; p: BoardProps; select?: (e
 function Stages({ e, p }: { e: Epic; p: BoardProps }): JSX.Element {
   const [hide, setHide] = useHistoryState('epics', 'hide', false)
   const [open, setOpen] = useHistoryState<Record<string, boolean>>('epics', 'sections', {})
-  const current = e.sections.findIndex(s => e.next && s.rows.includes(e.next))
+  const { current, completed, sections } = useMemo(() => epicStages(e, hide), [e, hide])
   const [last, setLast] = useState('')
   const before = useRef<Set<string>>(new Set())
   useEffect(() => {
     if (p.loading || !p.served) return
-    const complete = new Set(e.sections.filter(s => s.total > 0 && s.total === s.done).map(s => s.rows[0].node.key))
-    const newly = e.sections.find(s => complete.has(s.rows[0].node.key) && !before.current.has(s.rows[0].node.key))
+    const complete = new Set(completed.map(s => s.rows[0].node.key))
+    const newly = completed.find(s => !before.current.has(s.rows[0].node.key))
     if (before.current.has('loaded') && newly) {
       setLast(newly.title + ' complete.')
       setOpen(prev => ({ ...prev, [current]: true }))
     } else if (complete.size < before.current.size - 1) setLast('')
     complete.add('loaded')
     before.current = complete
-  }, [e, p.loading, p.served, current])
+  }, [completed, p.loading, p.served, current, setOpen])
   useEffect(() => {
     if (!last) return
     const id = setTimeout(() => setLast(''), 8500)
@@ -169,14 +160,14 @@ function Stages({ e, p }: { e: Epic; p: BoardProps }): JSX.Element {
       <button onClick={() => setOpen(Object.fromEntries(e.sections.map((_,i) => [i, true])))}>Expand all</button>
       <button onClick={() => setOpen({})}>Show current section</button>
     </div>
-    {e.sections.map((s,i) => {
-      const rows = s.rows.filter(r => !hide || !r.done)
+    {sections.map((s,i) => {
+      const rows = s.rows
       if (!rows.length) return null
       const shown = open[i] ?? i === current
       return <section key={i} className="ep-section" data-active={i === current}>
         <button className="ep-heading" aria-expanded={shown} onClick={() => setOpen({ ...open, [i]: !shown })}>
           <span>{shown ? '▾' : '▸'} {i+1}</span><strong>{s.title}</strong>
-          <span>{s.total === 0 ? 'Optional' : s.done === s.total ? '✓ Complete' : s.done + ' / ' + s.total}</span>
+          <span>{s.total === 0 ? 'Optional' : s.done === s.total ? '✓ Complete' : `${s.done} / ${s.total}`}</span>
         </button>
         {shown && rows.map(r => <Step key={r.node.key} row={r} p={p} finished={e.finished} next={r === e.next} />)}
       </section>
@@ -190,7 +181,7 @@ function Detail({ e, p, back }: { e: Epic; p: BoardProps; back: () => void }): J
     <button className="ep-link" onClick={back}>‹ All epics</button>
     <div className="ep-line ep-title"><Star e={e} p={p} /><div><h2>{e.name}</h2><div className="ep-reward">{e.reward}</div></div><Progress epic={e} /></div>
     <div className="ep-line ep-controls">
-      {(['Steps', 'Targets', 'Ready'] as const).map(m => <button key={m} aria-pressed={mode === m} onClick={() => setMode(m)}>{m}{m === 'Ready' ? ' (' + e.ready.length + ')' : ''}</button>)}
+      {(['Steps', 'Targets', 'Ready'] as const).map(m => <button key={m} aria-pressed={mode === m} onClick={() => setMode(m)}>{m}{m === 'Ready' ? ` (${e.ready.length})` : ''}</button>)}
       <button onClick={() => p.guide(e.page)}>Full quest guide ↗</button>{p.tools(e)}
     </div>
     {mode === 'Steps' ? <Stages e={e} p={p} /> : mode === 'Targets' ? <Targets list={[e]} p={p} />
@@ -204,15 +195,7 @@ export function EpicBoard(p: BoardProps): JSX.Element {
   const [targets, setTargets] = useHistoryState('epics', 'targets', false)
   const [active, setActive] = useHistoryState('epics', 'class', '')
   const selected = p.epics.find(e => e.code === active)
-  const starred = (e: Epic) => p.progress.pins.includes(e.page)
-  const list = p.epics.filter(e => {
-    if (![e.reward,e.name,e.code].join(' ').toLowerCase().includes(search.trim().toLowerCase())) return false
-    if (filter === 'Starred') return starred(e)
-    if (filter === 'My classes') return p.mine.includes(e.code)
-    if (filter === 'Ready') return e.ready.length > 0
-    if (filter === 'In progress') return e.done > 0 && !e.finished
-    return true
-  }).sort((a,b) => Number(starred(b)) - Number(starred(a)) || Number(p.mine.includes(b.code)) - Number(p.mine.includes(a.code)))
+  const { list, completed } = epicList(p.epics, { filter, search, mine: p.mine, pins: p.progress.pins })
   const top = useRef<HTMLDivElement>(null)
   const select = (e?: Epic) => {
     setActive(e?.code ?? '')
@@ -221,7 +204,7 @@ export function EpicBoard(p: BoardProps): JSX.Element {
   return <div className="ep-board" ref={top} data-testid="epic-board">
     {ticksFull(p.progress) && <p className="ep-warning">The quest checklist is full. Clear older manual checks to save more.</p>}
     {selected ? <Detail key={selected.code} e={selected} p={p} back={() => select()} /> : <>
-      <div className="ep-line ep-title"><h2>Epic 1.0</h2><span>{p.epics.filter(e => e.finished).length} of {p.epics.length} complete</span></div>
+      <div className="ep-line ep-title"><h2>Epic 1.0</h2><span>{completed} of {p.epics.length} complete</span></div>
       <div className="ep-line ep-controls">
         <input type="search" aria-label="Search epics" placeholder="Class or reward" value={search} onChange={e => setSearch(e.target.value)} />
         {(['All','My classes','Starred','In progress','Ready'] as const).map(f => <button key={f} aria-pressed={filter === f} onClick={() => setFilter(f)}>{f}</button>)}

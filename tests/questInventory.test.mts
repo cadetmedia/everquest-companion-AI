@@ -7,6 +7,7 @@ import { mergeStorageSnapshots } from '../src/shared/outputs/storageSnapshots'
 import type { QuestData, PoskyData, QuestEntry } from '../src/shared/types'
 import { loadQuestPack } from '../src/shared/quests/questPackCodec'
 import { addBeastlord } from '../src/shared/quests/epicRoutes'
+import { inventoryView } from '../src/shared/quests/questInventoryView'
 import { inventoryHoldings, inventoryQuestIndex, rankInventory, type Marks, type RankOptions } from '../src/shared/quests/questInventory'
 import { navGo, navBack, navForward, sanitizeRoute } from '../src/renderer/src/features/quests/questHistory'
 
@@ -118,4 +119,20 @@ test('unknown storage and missing database facts never produce a discard recomme
   const idx = inventoryQuestIndex({quests:[low],details:{},items:{},npcs:{}}, [], 'kunark')
   assert.equal(rankInventory(one('Pebble'),idx,{},opts)[0].tier,'Review')
   assert.equal(run([low],{},{},'Mystery 2').tier,'Review')
+})
+
+test('tier counts reflect the other filters and never hide unknown item warnings', () => {
+  const holdings = [...one('Mystery', 'Bank2'), ...one('Immortals', 'Bank3'), ...one('Unlisted sample')]
+  const marks = { Mystery: mark, Immortals: mark }
+  const rows = rankInventory(holdings, full, marks, opts)
+  const state = { qiPlace: 'Bank', qiTier: 'Epic', qiFlag: true }
+  const result = inventoryView(rows, holdings, marks, state)
+  assert.deepEqual(result.filtered.map(row => row.name), ['Immortals'])
+  assert.equal(result.counts.get(''), 2)
+  assert.equal(result.counts.get('Review'), 1)
+  assert.deepEqual(result.unknown.map(row => row.name), ['Unlisted sample'])
+  const search = inventoryView(rows, holdings, marks, { ...state, qiSearch: ' BANK2 ' })
+  assert.equal(search.filtered.length, 0)
+  assert.equal(search.counts.get(''), 1)
+  assert.equal(search.counts.get('Review'), 1)
 })

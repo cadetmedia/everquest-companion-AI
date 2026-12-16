@@ -34,7 +34,7 @@ import { lazyTab, lazyView, preloadLazyViewsOnceEngineUp } from './lazyTab'
 import { loadMobCatalog } from './features/mobs/mobCatalog'
 // The Sky tab names each item's droppers from the mob catalog, which is off the boot path
 // (features/mobs/mobCatalog.ts): the tab opens once both are in, so it never draws without them.
-const EpicsView = lazyView(() => import('./features/epics/EpicsView'))
+const EpicsView = lazyTab<{ view: View; routing: AppRouting }>('epics', async () => (await import('./features/epics/EpicsView')).default)
 const PoskyView = lazyView(async () => (await Promise.all([import('./features/posky/PoskyView'), loadMobCatalog()]))[0])
 const LootView = lazyView(() => import('./features/loot/LootTabs'))
 const LevelingTabs = lazyView(() => import('./features/leveling/LevelingTabs'))
@@ -238,7 +238,7 @@ function PlainView({
           three branches here would cost `PlainView` three points of the measured complexity
           ceiling, and this file is at its line ceiling already. */}
       <UnreleasedSpellsView view={view} viewKey={viewKey} />
-      {view === 'epics' && <EpicsView key={viewKey} routing={routing} />}
+      <EpicsView view={view} key={viewKey} routing={routing} />
       <QuestsTab view={view} viewKey={viewKey} routing={routing} />
     </>
   )

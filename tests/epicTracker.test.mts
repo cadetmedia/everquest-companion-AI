@@ -4,6 +4,7 @@ import { readFileSync } from 'node:fs'
 import type { QuestData } from '../src/shared/types'
 import { loadQuestPack } from '../src/shared/quests/questPackCodec'
 import { addBeastlord, EPICS } from '../src/shared/quests/epicRoutes'
+import { epicList, epicStages, epicTargets } from '../src/shared/quests/epicBoard'
 import { epicReader, type Epic } from '../src/shared/quests/epicTracker'
 import { questCountKey } from '../src/shared/quests/questEvidence'
 import { nodeTickKeys, setTicks, startQuestOver } from '../src/shared/quests/questProgressStore'
@@ -114,4 +115,29 @@ test('recorded hand-in advances even after consumption, undo applies only to thi
   assert.notEqual(read(data, next, ev).find(e => e.code === 'BST')!.next?.node.key, first.next?.node.key)
   assert.equal(read(data, setTicks(next, keys, null), ev).find(e => e.code === 'BST')!.next?.node.key, first.next?.node.key)
   assert.equal(read(data, initial, empty).find(e => e.code === 'BST')!.done, 0)
+})
+
+test('epic filters keep starred classes first and count completions across the entire roster', () => {
+  const all = read(data, initial, empty)
+  const monk = all.find(e => e.code === 'MNK')!
+  const ranger = all.find(e => e.code === 'RNG')!
+  const opts = { mine: [monk.code], pins: [ranger.page], search: '' }
+  const { list } = epicList(all, { ...opts, filter: 'All' })
+  assert.deepEqual(list.slice(0, 2).map(e => e.code), ['RNG', 'MNK'])
+  const found = epicList([monk, { ...ranger, finished: true }], { ...opts, filter: 'My classes', search: '  FISTS ' })
+  assert.deepEqual(found.list, [monk])
+  assert.equal(found.completed, 1)
+})
+
+test('epic targets exclude held drops and finished routes while chapter positions survive hiding', () => {
+  const monk = withItems('MNK')
+  const matches = epicTargets([monk], '  skyfire ', false)
+  assert.ok(matches.some(t => t.d.item === 'Immortals'))
+  assert.ok(!epicTargets([withItems('MNK', 'Immortals')], '', true).some(t => t.d.item === 'Immortals'))
+  assert.equal(epicTargets([{ ...monk, finished: true }], '', true).length, 0)
+  const advanced = withItems('MNK', 'Robe of the Lost Circle')
+  const hidden = epicStages(advanced, true)
+  assert.equal(hidden.current, epicStages(advanced, false).current)
+  assert.equal(hidden.sections.length, advanced.sections.length)
+  assert.ok(hidden.sections.every(section => section.rows.every(row => !row.done)))
 })

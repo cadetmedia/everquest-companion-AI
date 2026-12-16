@@ -100,7 +100,13 @@ function routeSteps(code: string, steps: QuestStep[]): QuestStep[] {
   return steps
 }
 
-function build(code: string, q: QuestEntry, data: EpicData, progress: QuestProgressState, evidence: QuestEvidence) {
+interface EpicContext {
+  data: EpicData
+  progress: QuestProgressState
+  evidence: QuestEvidence
+}
+
+function build(code: string, q: QuestEntry, { data, progress, evidence }: EpicContext) {
   const detail = data.details[q.page]
   const steps = routeSteps(code, detail.steps ?? [])
   // A prerequisite covered in full by the epic's own steps isn't another mandatory quest.
@@ -133,6 +139,22 @@ function indexSteps(steps: QuestStep[], graph: QuestGraph) {
   }
 }
 
+type AddDrop = (mob: string, zone: string, item: string, uncertain?: boolean) => void
+
+function addSources(n: QuestGraphNode, data: EpicData, target: { zone: string; item: string }, add: AddDrop): void {
+  const { zone, item } = target
+  const source = (name: string, place?: string, witness?: string) =>
+    add(name, zoneDisplay(place) ?? zone, item, !!witness && witness !== 'both')
+  for (const src of n.sources?.shown ?? []) source(src.name, src.zone, src.witness)
+  for (const src of data.items[item]?.sources ?? []) {
+    if (src.kind === 'dropped' && src.from && !questRowOutOfEra(src)) source(src.from, src.zone, src.witness)
+  }
+  if (item === 'Immortals') {
+    for (const mob of ['Guardian of Felia', 'A Lava Walker', 'A Wandering Wurm', 'Black Scar']) add(mob, 'Skyfire Mountains', item)
+  }
+  if (item === 'Manisi Herb') add('Royal Sarnak Herbalist', 'Chardok', item)
+}
+
 function dropsFor(n: QuestGraphNode, data: EpicData, zone: string): EpicRow['drops'] {
   const drops: EpicRow['drops'] = []
   const add = (mob: string, where: string, item: string, uncertain = false) => {
@@ -145,12 +167,7 @@ function dropsFor(n: QuestGraphNode, data: EpicData, zone: string): EpicRow['dro
   if (!names.length && n.npc) add(n.npc, zone, 'Encounter')
   for (const item of names) {
     if (n.kind === 'kill' && n.npc) add(n.npc, zone, item)
-    for (const src of n.sources?.shown ?? []) add(src.name, zoneDisplay(src.zone) ?? zone, item, !!src.witness && src.witness !== 'both')
-    for (const src of data.items[item]?.sources ?? []) {
-      if (src.kind === 'dropped' && src.from && !questRowOutOfEra(src)) add(src.from, zoneDisplay(src.zone) ?? zone, item, !!src.witness && src.witness !== 'both')
-    }
-    if (item === 'Immortals') for (const m of ['Guardian of Felia', 'A Lava Walker', 'A Wandering Wurm', 'Black Scar']) add(m, 'Skyfire Mountains', item)
-    if (item === 'Manisi Herb') add('Royal Sarnak Herbalist', 'Chardok', item)
+    addSources(n, data, { zone, item }, add)
   }
   return drops
 }
@@ -170,16 +187,66 @@ function suppliesFor(n: QuestGraphNode, graph: QuestGraph, data: EpicData, evide
   }))
 }
 
-function describe(n: QuestGraphNode, step: QuestStep | undefined, parent: QuestStep | undefined, graph: QuestGraph, data: EpicData, evidence: QuestEvidence): EpicRow {
+interface RowSteps {
+  step?: QuestStep
+  parent?: QuestStep
+}
+
+function fallbackZone(n: QuestGraphNode, parent?: QuestStep): string | undefined {
+  if (n.kind === 'coin' && parent?.zone != null) return parent.zone
+  if (n.item === 'Jagged Claw of Rending') return 'Butcherblock Mountains'
+}
+
+function rowNpc(n: QuestGraphNode, step: QuestStep | undefined, data: EpicData) {
   const npc = n.npc ?? step?.npc ?? n.from
-  const info = npc ? data.npcs[npc] : undefined
-  const place = step?.zone ?? n.zone ?? info?.zones?.[0] ?? (n.quest ? data.byPage.get(n.quest)?.startZone : undefined)
-  const zone = zoneDisplay(place ?? (n.kind === 'coin' ? parent?.zone : undefined) ?? (n.item === 'Jagged Claw of Rending' ? 'Butcherblock Mountains' : undefined)) ?? ''
+  return npc ? data.npcs[npc] : undefined
+}
+
+function rowPlace(n: QuestGraphNode, { step, parent }: RowSteps, data: EpicData) {
+  const info = rowNpc(n, step, data)
+  const npcZone = info?.zones?.[0]
+  const place = step?.zone ?? n.zone ?? npcZone ?? (n.quest ? data.byPage.get(n.quest)?.startZone : undefined)
+  const zone = zoneDisplay(place ?? fallbackZone(n, parent)) ?? ''
+  return { zone, loc: rowLocation(zone, step, info) }
+}
+
+function rowLocation(zone: string, step: QuestStep | undefined, info: QuestNpcIndex[string] | undefined): string {
   const at = step?.loc ?? (zone === zoneDisplay(info?.zones?.[0]) ? info?.loc : undefined)
-  const loc = at ? [at.y, at.x, at.z].filter(v => v !== undefined).join(', ') : ''
+  return at ? [at.y, at.x, at.z].filter(v => v !== undefined).join(', ') : ''
+}
+
+function actionText(n: QuestGraphNode, step?: QuestStep): string {
+  const useStep = n.kind === 'other' || (n.kind === 'combine' && !n.item) ||
+    !!step?.id.startsWith('bst-') || (n.kind === 'item' && step?.kind === 'get')
+  return useStep ? step?.text ?? n.text ?? n.verb : n.verb
+}
+
+function rowNotes(n: QuestGraphNode, action: string, step?: QuestStep): string {
+  return words([step?.note ?? n.note, n.fetch ? 'Retrieve stored items before traveling.' : undefined,
+    ...(n.notes ?? []), step?.text !== action && step?.text !== n.verb ? step?.text : undefined])
+}
+
+function sectionName({ step, parent }: RowSteps, isRoot: boolean): string {
   const part = step?.part ?? parent?.part
-  const action = n.kind === 'other' || n.kind === 'combine' && !n.item || step?.id.startsWith('bst-') || n.kind === 'item' && step?.kind === 'get'
-    ? step?.text ?? n.text ?? n.verb : n.verb
+  if (part?.startsWith('Kill Brother Zephyl')) return 'Robe of the Lost Circle'
+  if (part) return part
+  return isRoot ? 'Final exchange' : 'Preparations'
+}
+
+function rowOrder(n: QuestGraphNode, { step, parent }: RowSteps, isRoot: boolean): number {
+  if (step) return step.order + (n.step?.id.endsWith('~after') ? 0.2 : 0)
+  if (parent) return parent.order - 0.2
+  return isRoot ? 10000 : -1
+}
+
+function optionalRow(n: QuestGraphNode, { step, parent }: RowSteps): boolean {
+  return !!n.optional || !!step?.optional || (!step && !!parent?.optional)
+}
+
+function describe(n: QuestGraphNode, steps: RowSteps, graph: QuestGraph, { data, evidence }: EpicContext): EpicRow {
+  const { step } = steps
+  const { zone, loc } = rowPlace(n, steps, data)
+  const action = actionText(n, step)
   const isRoot = graph.roots.includes(n.key)
   const drops = dropsFor(n, data, zone)
   const supplies = suppliesFor(n, graph, data, evidence)
@@ -187,28 +254,16 @@ function describe(n: QuestGraphNode, step: QuestStep | undefined, parent: QuestS
     const name = 'Jagged Claw of Rending'
     supplies.push({ name, label: name, have: evidence.held[questCountKey(name)] ?? 0, need: 2 })
   }
-  const note = words([step?.note ?? n.note, n.fetch ? 'Retrieve stored items before traveling.' : undefined,
-    ...(n.notes ?? []), step?.text !== action && step?.text !== n.verb ? step?.text : undefined])
   return {
-    node: n, done: closed(n), action, zone: zone || drops.find(d => d.zone)?.zone || '', loc, note, warn: words([n.warn, step?.warn, ...(n.pageWarns ?? [])]),
+    node: n, done: closed(n), action, zone: zone || (drops.find(d => d.zone)?.zone ?? ''), loc,
+    note: rowNotes(n, action, step), warn: words([n.warn, step?.warn, ...(n.pageWarns ?? [])]),
     commands: questNodeSays(n), supplies, drops,
-    optional: !!(n.optional || step?.optional || (!step && parent?.optional)),
-    part: part?.startsWith('Kill Brother Zephyl') ? 'Robe of the Lost Circle' : part || (isRoot ? 'Final exchange' : 'Preparations'),
-    order: step ? step.order + (n.step?.id.endsWith('~after') ? 0.2 : 0) : parent ? parent.order - 0.2 : isRoot ? 10000 : -1
+    optional: optionalRow(n, steps),
+    part: sectionName(steps, isRoot), order: rowOrder(n, steps, isRoot)
   }
 }
 
-function summarize(entry: typeof EPICS[number], data: EpicData, progress: QuestProgressState, evidence: QuestEvidence) {
-  const [code, name, reward] = entry
-  const page = name + ' Epic Quest'
-  const q = data.byPage.get(page)
-  if (!q || !data.details[page]?.steps?.length) return undefined
-  const { graph, steps } = build(code, q, data, progress, evidence)
-  const lookup = indexSteps(steps, graph)
-  const rows = graph.nodes.map(n => {
-    const { step, parent } = lookup(n)
-    return describe(n, step, parent, graph, data, evidence)
-  }).sort((a,b) => a.order - b.order)
+function applyFinalRewards(rows: EpicRow[], graph: QuestGraph, code: string, { evidence, progress }: EpicContext): boolean {
   // A final weapon is stronger evidence than an intermediate reward. Keep the two Ranger
   // rewards independent, and respect taking an inferred check back by hand.
   const held = (name: string) => (evidence.held[questCountKey(name)] ?? 0) > 0
@@ -221,22 +276,44 @@ function summarize(entry: typeof EPICS[number], data: EpicData, progress: QuestP
     }
   }
   const finished = graph.roots.length > 0 && graph.roots.every(k => rows.some(r => r.node.key === k && r.done))
+  if (finished) completeRequired(rows)
+  return finished
+}
+
+function completeRequired(rows: EpicRow[]): void {
   // The final reward settles the route, without writing inferred steps into the player's save.
-  if (finished) for (const r of rows) {
+  for (const r of rows) {
     if (r.optional || r.done) continue
     r.done = true
     r.node = { ...r.node, state: 'done', why: 'parent' }
   }
+}
+
+function groupRows(rows: EpicRow[]): EpicSection[] {
   const sections: EpicSection[] = []
   for (const r of rows) {
     const last = sections.at(-1)
-    if (!last || last.title !== r.part) sections.push({ title: r.part, rows: [r], total: 0, done: 0 })
+    if (last?.title !== r.part) sections.push({ title: r.part, rows: [r], total: 0, done: 0 })
     else last.rows.push(r)
   }
   for (const s of sections) {
     s.total = s.rows.filter(r => !r.optional).length
     s.done = s.rows.filter(r => !r.optional && r.done).length
   }
+  return sections
+}
+
+function summarize(entry: typeof EPICS[number], ctx: EpicContext) {
+  const { data, evidence } = ctx
+  const [code, name, reward] = entry
+  const page = name + ' Epic Quest'
+  const q = data.byPage.get(page)
+  if (!q || !data.details[page]?.steps?.length) return undefined
+  const { graph, steps } = build(code, q, ctx)
+  const lookup = indexSteps(steps, graph)
+  const rows = graph.nodes.map(n => describe(n, lookup(n), graph, ctx)).sort((a,b) => a.order - b.order)
+  const finished = applyFinalRewards(rows, graph, code, ctx)
+  const sections = groupRows(rows)
   const required = rows.filter(r => !r.optional)
   const pending = finished ? [] : required.filter(r => !r.done)
   const ready = pending.filter(r => r.node.state === 'ready' && !r.node.fetch &&
@@ -259,8 +336,8 @@ export function epicReader() {
   const cache = new Map<string, { data: EpicData; progress: QuestProgressState; read: GraphEvidenceRead; epic: Epic }>()
   return (data: EpicData, progress: QuestProgressState, evidence: QuestEvidence): Epic[] => EPICS.flatMap(entry => {
     const prior = cache.get(entry[0])
-    if (prior && prior.data === data && prior.progress === progress && sameGraphEvidence(prior.read, evidence)) return [prior.epic]
-    const result = summarize(entry, data, progress, evidence)
+    if (prior?.data === data && prior.progress === progress && sameGraphEvidence(prior.read, evidence)) return [prior.epic]
+    const result = summarize(entry, { data, progress, evidence })
     if (!result) return []
     cache.set(entry[0], { ...result, data, progress })
     return [result.epic]

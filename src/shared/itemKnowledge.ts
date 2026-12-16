@@ -63,22 +63,36 @@ function folded(skills: readonly (Tradeskill | undefined)[]): Tradeskill[] {
   return [...new Set(skills.filter((t): t is Tradeskill => t !== undefined))]
 }
 
-export function marksOf(k: Omit<ItemKnowledge, 'cached'>): ItemMarks {
+type MarkSource = Omit<ItemKnowledge, 'cached'>
+
+function craftingMarks(k: MarkSource): Pick<ItemMarks, 'recipes' | 'tradeskills' | 'madeBy' | 'crafted'> {
   const skills = [...(k.recipes ?? []), ...(k.craftedBy ?? [])].map((r) => tradeskillOf(r.tradeskill))
   const madeBy = folded((k.craftedBy ?? []).map((r) => tradeskillOf(r.tradeskill)))
   return {
-    ...(k.iconId === undefined ? {} : { iconId: k.iconId }),
-    lore: k.lore,
-    quest: k.quest,
-    ...(k.stats?.flags?.some(f => /^quest( item)?$/i.test(f)) ? { questFlag: true as const } : {}),
-    ...(k.stats?.slot || k.stats?.skill || k.stats?.effects?.length ? { equipment: true as const } : {}),
-    questUses: k.questUses.length,
-    quests: [...new Set(k.questUses.map((u) => u.quest))],
     recipes: k.recipes?.length ?? 0,
     tradeskills: folded(skills),
     ...(madeBy.length === 0 ? {} : { madeBy }),
     ...(k.playerCrafted === true ? { crafted: true as const } : {}),
-    noTrade: (k.stats?.flags ?? []).some((f) => NO_TRADE.has(f.toLowerCase())),
+  }
+}
+
+function itemFlags(stats: MarkSource['stats']): Pick<ItemMarks, 'questFlag' | 'equipment' | 'noTrade'> {
+  return {
+    ...(stats?.flags?.some(f => /^quest( item)?$/i.test(f)) ? { questFlag: true as const } : {}),
+    ...(stats?.slot || stats?.skill || stats?.effects?.length ? { equipment: true as const } : {}),
+    noTrade: (stats?.flags ?? []).some((f) => NO_TRADE.has(f.toLowerCase())),
+  }
+}
+
+export function marksOf(k: MarkSource): ItemMarks {
+  return {
+    ...(k.iconId === undefined ? {} : { iconId: k.iconId }),
+    lore: k.lore,
+    quest: k.quest,
+    ...itemFlags(k.stats),
+    questUses: k.questUses.length,
+    quests: [...new Set(k.questUses.map((u) => u.quest))],
+    ...craftingMarks(k),
     ...(k.soldBy === undefined || k.soldBy.length === 0 ? {} : { soldBy: k.soldBy })
   }
 }

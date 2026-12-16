@@ -31,7 +31,11 @@ export default function EpicsView({ routing }: { routing: AppRouting }): JSX.Ele
     onOpenMob: routing.openMob, onOpenMapZone: routing.openMapZone, onOpenMapAt: routing.openMapAt,
     onOpenWorldMap: routing.openWorldMap, onOpenTradeskills: routing.openTradeskills
   }, routing.openQuestPage, setPanel)
-  const ctx = useQuestPageContexts({ data, prog, rg: null, panel, pageState: {}, patchPageState: () => {}, evidenceServed: served })
+  const [pageState, setPageState] = useState<Record<string, unknown>>({})
+  const ctx = useQuestPageContexts({
+    data, prog, rg: null, panel, pageState, evidenceServed: served,
+    patchPageState: patch => setPageState(prev => ({ ...prev, ...patch }))
+  })
   if (data.error) return <p role="alert">{data.error}</p>
   if (data.loading) return <p role="status">Loading epic quests…</p>
   const epics = read(data, prog.progress, prog.evidence)
