@@ -1,0 +1,28 @@
+name: Quest Edition checks
+on:
+  push:
+    branches: [epic-quest-items]
+    paths:
+      - 'src/**'
+      - 'tests/**'
+      - '.github/workflows/quest-check.yml'
+      - 'package*.json'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: windows-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: node --import tsx --test tests/epicTracker.test.mts tests/questInventory.test.mts tests/viewHistoryTabs.test.mts tests/communityIdentity.test.mts tests/appUserModelId.test.mts
+      - run: npm run typecheck
+      - run: npm run lint
+        if: success() || failure()
