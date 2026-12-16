@@ -1,27 +1,22 @@
-<p align="center"><img src="build/icon.png" width="112" height="112" alt="The Community Edition's logo: a gold compass rose on a round navy badge"></p>
+# EQ Companion Quest Edition
 
-# EQ Legends Companion: Community Edition
+Track **all 16 Epic 1.0 quests** and find out what the items in your bags and bank are used for in EverQuest Legends.
 
-[![Latest release](https://img.shields.io/github/v/release/kaltinril/everquest-companion?label=release&color=d4a017)](https://github.com/kaltinril/everquest-companion/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/kaltinril/everquest-companion/total?color=2ea44f)](https://github.com/kaltinril/everquest-companion/releases)
-![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4)
-[![License: MIT and FSL-1.1-MIT](https://img.shields.io/badge/license-MIT%20%2B%20FSL--1.1--MIT-lightgrey)](licenses/LICENSING.md)
-[![Open issues](https://img.shields.io/github/issues/kaltinril/everquest-companion)](https://github.com/kaltinril/everquest-companion/issues)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-64--bit-207346?style=for-the-badge&logo=windows)](https://github.com/cadetmedia/everquest-companion-AI/releases/download/quest-stable/EQ-Companion-Quest-Setup-1.0.0.exe)
 
-<p align="center">
-  <a href="https://github.com/kaltinril/everquest-companion/releases/latest"><img alt="Download for Windows" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20DOWNLOAD%20FOR%20WINDOWS-latest%20release-2ea44f?style=for-the-badge&labelColor=1a7f37"></a>
-</p>
-<p align="center">On the release page, under <b>Assets</b>, click the file ending in <code>Setup-&lt;version&gt;.exe</code>.<br>
-Your browser or Windows warns about it? <a href="docs/INSTALL.md"><b>How to install, step by step</b></a>.</p>
+[Release notes and SHA-256 checksum](https://github.com/cadetmedia/everquest-companion-AI/releases/tag/quest-stable) · [Installation guide](docs/INSTALL.md) · [License](licenses/LICENSING.md)
 
-A Windows desktop companion for **EverQuest Legends**. It reads the log file the game already
-writes and turns it into live, useful views: a DPS meter, floating overlays, quest, loot and gear
-tracking, trade-chat prices, tradeskills, maps and alerts.
+For Windows 10 or 11, 64-bit. This unsigned installer creates a separate app. Existing AI and Community Edition installations keep their settings and update channels.
 
-**[Download the latest release](https://github.com/kaltinril/everquest-companion/releases/latest)** ·
-[What it does](#what-it-does) · [A look around](#a-look-around) ·
-[First run](#download-and-first-run) · [Install help](docs/INSTALL.md) ·
-[Report a problem](https://github.com/kaltinril/everquest-companion/issues)
+## Start tracking quests
+
+1. Open **Research → Epic 1.0**. Select **My classes** or star a quest. Use **Targets** for missing drops and **Ready** for the next hand-ins.
+2. Open your bank, Dragon's Hoard and Tradeskill Depot in game. Run `/outputfile inventory` while the storage you want to check is open.
+3. Open **Research → Quests → Quest items**. Search an item or filter by location and priority. Select a quest to see its steps. Run the command again to refresh the export.
+
+Older storage snapshots can be incomplete. Check other uses before discarding items.
+
+This is Cadet Media's Quest Edition, based on [Kaltinril's Community Edition](https://github.com/kaltinril/everquest-companion) and Josh Moyers' original EQ Legends Companion. The separate AI edition is on [main_community](https://github.com/cadetmedia/everquest-companion-AI/tree/main_community).
 
 ![The Combat tab: a Nagafen's Lair fight with the group's damage meter, procs per minute and the combat log](docs/screenshots/combat.png)
 
@@ -138,17 +133,8 @@ you play.
 **Requires 64-bit Windows 10 or 11.** Windows 8.1 and older cannot run it: the installer checks
 and stops with a message.
 
-1. Download the newest `everquest-companion-ce-Setup-<version>.exe` from this repo's
-   [**Releases**](https://github.com/kaltinril/everquest-companion/releases/latest) page.
-2. Keep it and run it. The app is new and not code-signed yet, so your browser and Windows warn
-   about it the first time:
-   - **Edge:** in the Downloads panel, click **...** beside the file, then **Keep**, then the arrow
-     next to **Delete**, then **Keep anyway**.
-   - **"Windows protected your PC":** click **More info**, then **Run anyway**.
-
-   Step by step, with pictures (and Chrome): [**Installing on Windows**](docs/INSTALL.md). It is a
-   one-click, per-user install with no admin prompt. It adds a Start-menu and a desktop shortcut
-   named **EQ Legends Companion CE**.
+1. Download the **Quest Edition** installer from [quest-stable](https://github.com/cadetmedia/everquest-companion-AI/releases/tag/quest-stable).
+2. Check the SHA-256 checksum using the [installation guide](docs/INSTALL.md), then run the Setup file.
 3. In EverQuest, type `/log on`.
 
 The app finds your log by itself, usually in
@@ -161,7 +147,7 @@ cannot be overlaid by anything, so use borderless if you want them.
 ## If you have the original app installed
 
 The app installs **beside** the original app, never over it. It has its own name, its own install
-folder and its own settings folder (`%AppData%\everquest-companion-test\`), so the two never
+folder and its own settings folder (`%AppData%\eq-companion-quest\`), so the two never
 overwrite each other and can run at the same time.
 
 On its first launch, if the original app's settings folder is there, the app copies these from it
@@ -171,7 +157,7 @@ the original app and its folder are never changed.
 
 ## Updates
 
-The app updates itself in the background from this repo's Releases page, and from nowhere else.
+Quest Edition checks the dedicated [quest-stable feed](https://github.com/cadetmedia/everquest-companion-AI/releases/tag/quest-stable) for updates.
 When a new version has downloaded, a **Restart to update** button appears at the bottom of the left
 menu. Click it to update now, or the update installs the next time you quit the app (if the app
 closes to the tray, use **Quit** on the tray icon). To stay on the version you have, turn off
@@ -185,7 +171,7 @@ the same as a download by hand.
 - **Sound and voice packs.** Alert sounds come from packs. One voice pack installs itself on first
   launch, and you can browse and install more from inside the app (**Alerts**, then
   **Sound packs…**). To add your own: drop a folder into
-  `%AppData%\everquest-companion-test\soundpacks\<your-pack>\` containing your `.wav`, `.mp3` or
+  `%AppData%\eq-companion-quest\soundpacks\<your-pack>\` containing your `.wav`, `.mp3` or
   `.ogg` files and a small `manifest.json` naming them. It then shows up in every sound picker.
 - **Share alerts.** An alert, or all of them at once, copies to a short paste-safe string. Whoever
   pastes it back in gets a preview before anything is added. Imports only add: they never
@@ -216,19 +202,12 @@ project. What it does ask the network for:
 
 ## Reporting a problem
 
-Open an issue on [**this repo's Issues page**](https://github.com/kaltinril/everquest-companion/issues).
+Open an issue on [**this repo's Issues page**](https://github.com/cadetmedia/everquest-companion-AI/issues).
 The **Open GitHub issue** row in the app's menu opens the page for a new one.
 
 ## Development
 
-Contributions are welcome as pull requests to this repo. Each one is read in full before it is
-taken in. Read these in order:
-
-1. [docs/community/README.md](docs/community/README.md): how the project is run (branches, the
-   checks every change must pass).
-2. [docs/community/RULES.md](docs/community/RULES.md): the rules that bind every change.
-3. [`AGENTS.md`](AGENTS.md): the code manual, written by the original author. Where it and the
-   rules disagree, the rules win.
+Work on `epic-quest-items`. See [Windows builds and releases](docs/QUEST-RELEASE.md) for this edition. The inherited Community Edition release scripts target a different project.
 
 Building from source: `npm run dev` and `npm start` first check that the data engine
 (`engine/target/release/engined.exe`) was built from the current engine sources and rebuild it
@@ -246,7 +225,7 @@ version, about August-September 2028): see [`LICENSE`](LICENSE), Copyright © 20
 EQ Legends Companion was created by **Josh Moyers**. The original app and its code, engine
 included, are his work, and he holds the copyright on them (© 2026 Josh Moyers, FSL-1.1-MIT):
 [jmoyers/everquest-companion](https://github.com/jmoyers/everquest-companion). That repo is no
-longer updated (its last release is v1.16.0). This Community Edition builds on his work and is
+longer updated (its last release is v1.16.0). The upstream Community Edition builds on his work and is
 maintained by Kaltinril and contributors. It would not exist without him. Thank you, Josh.
 
 The compass logo is the Community Edition's own; it took the place of the original app's "EQC"

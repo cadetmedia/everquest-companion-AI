@@ -1,0 +1,132 @@
+name: Publish Quest Edition
+on:
+  push:
+    branches: [epic-quest-items]
+    paths: ['.github/quest-release.json']
+permissions: {}
+concurrency:
+  group: quest-release
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.repository == 'cadetmedia/everquest-companion-AI'
+    runs-on: windows-latest
+    timeout-minutes: 10
+    permissions:
+      actions: read
+      contents: read
+    steps:
+      - name: Retrieve the verified Windows build
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $encoded = gh api "repos/$env:GH_REPO/contents/.github/quest-release.json?ref=$env:GITHUB_SHA" --jq .content
+          $request = [Text.Encoding]::UTF8.GetString([Convert]::FromBase64String(($encoded -join ''))) | ConvertFrom-Json
+          $run = [long]$request.run
+          $info = gh api "repos/$env:GH_REPO/actions/runs/$run" | ConvertFrom-Json
+          if ($info.head_repository.full_name -ne $env:GH_REPO -or $info.head_branch -ne 'epic-quest-items' -or $info.path -ne '.github/workflows/quest-windows.yml' -or $info.event -ne 'push' -or $info.head_sha -ne $request.commit -or $info.conclusion -ne 'success') { throw 'Not a verified Quest Edition build' }
+          gh run download "$run" -n quest-installer -D dist
+          if ($LASTEXITCODE -ne 0) { throw 'Download failed' }
+      - name: Confirm the installed main window appears
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $setup = @(Get-ChildItem dist -Filter 'EQ-Companion-Quest-Setup-*.exe')
+          if ($setup.Count -ne 1) { throw 'Expected one installer' }
+          $process = Start-Process -FilePath $setup[0].FullName -ArgumentList '/S' -Wait -PassThru
+          if ($process.ExitCode -ne 0) { throw 'Windows setup failed' }
+          Add-Type -AssemblyName UIAutomationClient
+          Add-Type -AssemblyName UIAutomationTypes
+          $title = 'EQ Companion Quest Edition'
+          $condition = [System.Windows.Automation.PropertyCondition]::new([System.Windows.Automation.AutomationElement]::NameProperty, $title)
+          $root = [System.Windows.Automation.AutomationElement]::RootElement
+          $app = Start-Process -FilePath "$env:LOCALAPPDATA\Programs\eq-companion-quest\$title.exe" -PassThru
+          try {
+            for ($i=0; $i -lt 60; $i++) {
+              Start-Sleep -Seconds 2
+              if ($app.HasExited) { throw 'The app exited early' }
+              $window = $root.FindFirst([System.Windows.Automation.TreeScope]::Children, $condition)
+              if ($window -and $window.Current.ProcessId -eq $app.Id -and !$window.Current.IsOffscreen -and $app.Responding) {
+                Write-Host "Verified installed main window: $($window.Current.Name)"
+                break
+              }
+            }
+            if ($i -ge 60) { throw 'Could not verify the Quest Edition window' }
+          } finally {
+            if (!$app.HasExited) { Stop-Process -Id $app.Id -Force }
+          }
+  publish:
+    needs: verify
+    if: github.repository == 'cadetmedia/everquest-companion-AI'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      actions: read
+      contents: write
+    env:
+      GH_REPO: ${{ github.repository }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Check the Windows build and download only its tested installer
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api "repos/$GH_REPO/contents/.github/quest-release.json?ref=$GITHUB_SHA" --jq .content | base64 -d > request.json
+          version=$(jq -er .version request.json)
+          run=$(jq -er .run request.json)
+          sha=$(jq -er .commit request.json)
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ && "$run" =~ ^[0-9]+$ && "$sha" =~ ^[0-9a-f]{40}$ ]]
+          gh api "repos/$GH_REPO/actions/runs/$run" > run.json
+          jq -e --arg sha "$sha" --arg repo "$GH_REPO" '.head_repository.full_name == $repo and .head_branch == "epic-quest-items" and .head_sha == $sha and .path == ".github/workflows/quest-windows.yml" and .event == "push" and .conclusion == "success"' run.json
+          gh api "repos/$GH_REPO/compare/$sha...$GITHUB_SHA" --jq .status | grep -Fx ahead
+          gh run download "$run" -n quest-installer -D dist
+          cd dist
+          exe="EQ-Companion-Quest-Setup-$version.exe"
+          test -s "$exe.blockmap"
+          test -s "$exe"
+          tr -d '\r' < quest.yml > manifest.txt
+          grep -Fx "version: $version" manifest.txt
+          grep -Fx "path: $exe" manifest.txt
+          printf '%s  %s\n' "$(sha256sum "$exe" | cut -d' ' -f1)" "$exe" > expected.txt
+          diff -u expected.txt <(tr -d '\r' < SHA256SUMS.txt)
+          grep -Fx "sha512: $(openssl dgst -sha512 -binary "$exe" | openssl base64 -A)" manifest.txt
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+          echo "SOURCE_SHA=$sha" >> "$GITHUB_ENV"
+          echo "EXE=$exe" >> "$GITHUB_ENV"
+      - name: Publish the independent Quest Edition channel
+        shell: bash
+        working-directory: dist
+        run: |
+          set -euo pipefail
+          tag=quest-stable
+          title="EQ Companion Quest Edition $VERSION for Windows"
+          url="https://github.com/$GH_REPO/releases/download/$tag"
+          cat > notes.md <<EOF
+          **[Download Quest Edition $VERSION for Windows 10 or 11 (64-bit)]($url/$EXE)**
+
+          Run the Setup file to install. Open Research → Epic 1.0 or Research → Quests → Quest items to get started. This edition has separate shortcuts, settings and updates from the AI and Community editions.
+
+          The installer is unsigned. Windows may show an unknown publisher warning. Verify the SHA-256 hash against [SHA256SUMS.txt]($url/SHA256SUMS.txt) before running it.
+
+          [Source for this build](https://github.com/$GH_REPO/tree/$SOURCE_SHA) · [License](https://github.com/$GH_REPO/blob/$SOURCE_SHA/LICENSE)
+          EOF
+          if gh release view "$tag" --json isDraft > existing.json; then
+            jq -e '.isDraft == false' existing.json
+            mkdir previous
+            gh release download "$tag" -p quest.yml -D previous
+            old=$(sed -n 's/^version: //p' previous/quest.yml | tr -d '\r')
+            [[ "$old" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ && "$old" != "$VERSION" ]]
+            [[ "$(printf '%s\n' "$old" "$VERSION" | sort -V | tail -1)" == "$VERSION" ]]
+            gh release upload "$tag" "$EXE" "$EXE.blockmap"
+            gh release upload "$tag" SHA256SUMS.txt --clobber
+            gh release upload "$tag" quest.yml --clobber
+            gh release edit "$tag" --title "$title" --notes-file notes.md --latest=false
+          else
+            gh release create "$tag" "$EXE" "$EXE.blockmap" quest.yml SHA256SUMS.txt --target "$SOURCE_SHA" --title "$title" --notes-file notes.md --latest=false
+          fi
+          curl --retry 5 --retry-all-errors --fail -LsS "$url/$EXE" -o downloaded.exe
+          cmp "$EXE" downloaded.exe
+          curl --retry 5 --retry-all-errors --fail -LsS "$url/quest.yml" | cmp quest.yml -
