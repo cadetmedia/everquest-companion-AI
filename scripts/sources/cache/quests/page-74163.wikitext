@@ -1,0 +1,52 @@
+{{Kunark Era}}
+{{Namedmobpage
+
+| imagefilename     = npc_scout_vyrak.png
+
+| name              = Scout Vyrak
+| race              = [[Iksar]]
+| class             = [[Beastlord]]
+| level             = 15
+| agro_radius       = 
+| run_speed         = 
+
+| zone              = [[Emerald Jungle]]
+| location          = (240, 4214, 32)
+| respawn_time      = 
+
+| AC                = 
+| HP                = 
+| HP_regen          = 
+| mana_regen        = 
+
+| attacks_per_round = 
+| attack_speed      = 
+| damage_per_hit    = 
+| special           = 
+
+| description = 
+
+| known_loot = 
+
+<ul>
+<li> {{:None}}</li>
+</ul>
+
+| common_loot = 
+
+| factions = 
+
+* None
+
+| opposing_factions = 
+
+* None
+
+| related_quests = 
+
+* [[Beastlord Epic Quest]]
+
+}}
+
+[[Category:Emerald Jungle]]
+[[Category:Beastlord Quests]]
