@@ -80,6 +80,10 @@
   "content": "{{Classic Era}}\n<onlyinclude>{{Itempage\n|notes       = Haste value scales as you level from 30 to 50, maxing out at 50.\n|itemname    = Executioner's Axe\n|lucy_img_ID = 1164\n|statsblock  = \nLore, Attunable<br>\nSlot: PRIMARY<br>\nSkill: 2H Slashing  Atk Delay: 50<br>\nDMG: 25 <br>\nEffect:  [[Haste]] (Combat, Casting Time: Instant) at Level 30<br>\nWT: 8.5  Size: LARGE<br>\nClass: WAR BER<br>\nRace: ALL<br>\n\n|merchant_value = 190p 4g 7s 6c\n\n|dropsfrom = \n\n[[Lower Guk]]\n\n* [[a ghoul executioner]]\n\n}}</onlyinclude>\n\n[[Category:Berserker Equipment]]\n[[Category:Warrior Equipment]]\n[[Category:Primary]]\n[[Category:2H Slashing]]\n[[Category:Lower Guk]]"
  },
  {
+  "title": "Archeologist Pack",
+  "content": "<onlyinclude>{{Itempage\n|notes       = {{Item Lore Missing}}\n|itemname    = Archaeologist Pack\n|lucy_img_ID = 884\n|statsblock  = \nLORE ITEM<br>\nWT: 0.4  Weight Reduction: 25%<br>\nCapacity: 6  Size Capacity: LARGE<br>\n|dropsfrom = \n\n[[Permafrost]]\n\n* [[a goblin archeologist]]\n\n}}</onlyinclude>\n\n[[Category:Containers]]\n\n[[Category:Weight Reduction]]\n[[Category:Permafrost]]"
+ },
+ {
   "title": "Balanced Fer'Esh",
   "content": "{{Kunark Era}}\n\n<onlyinclude>{{Itempage\n|notes       = \n|merchant_value = 2p 1g 8s 3c with 111 Charisma\n|itemname    = Balanced Fer`Esh\n|lucy_img_ID = 1174\n|statsblock  = \nSlot: PRIMARY SECONDARY<br>\nSkill: 1H Slashing  Atk Delay: 30<br>\nDMG: 5 <br>\nWT: 7.5  Size: MEDIUM<br>\nClass: WAR PAL RNG SHD DRU BRD ROG<br>\nRace: ALL<br>\n|dropsfrom = \n\n[[Field of Bone]]\n\n* [[a lesser charbone skeleton]]\n* [[an iksar manslayer]]\n\n[[Howling Stones]]\n\n* [[a sepulcher skeleton]]\n* [[greater plaguebone]]\n* [[greater war boned skeleton]]\n\n[[Kurn's Tower]]\n\n* [[lesser icebone skeleton]]\n\n[[Lake of Ill Omen]]\n\n* [[charbone skeleton]]\n* [[icebone skeleton]]\n\n[[Warsliks Woods]]\n\n* [[iksar pariah]]\n\n}}</onlyinclude>\n\n[[Category:Bard Equipment]]\n[[Category:Druid Equipment]]\n[[Category:Paladin Equipment]]\n[[Category:Ranger Equipment]]\n[[Category:Rogue Equipment]]\n[[Category:Shadow Knight Equipment]]\n[[Category:Warrior Equipment]]\n[[Category:Primary]]\n[[Category:Secondary]]\n[[Category:1H Slashing]]"
  },
@@ -106,6 +110,18 @@
  {
   "title": "Bladesman's Greaves",
   "content": "{{Velious Era}}\n\n<onlyinclude>{{Itempage\n|notes       = Part of the [[Berserker's Armor]] set.\n|itemname    = Berserker's Greaves\n|lucy_img_ID = 540\n|statsblock  = \nMAGIC ITEM  NO DROP<br>\nSlot: LEGS<br>\nAC: 34<br>\nSTR: +9  STA: +7<br>\nSV MAGIC: +4<br>\nWT: 8.5  Size: LARGE<br>\nClass: WAR<br>\nRace: ALL<br>\n|dropsfrom = \n\n[[Plane of Growth]]\n\n* [[a feral amalgam]]\n* [[Galiel Spirithoof]]\n\n}}</onlyinclude>\n\n[[Category:Warrior Equipment]]\n[[Category:Legs]]\n[[Category:Plane of Growth]]\n[[Category:Fashion: Velious Plate 1]]"
+ },
+ {
+  "title": "Bleeder Wing",
+  "content": ""
+ },
+ {
+  "title": "Bleeder's Poison Sac",
+  "content": ""
+ },
+ {
+  "title": "Bloodneedle",
+  "content": "{{Classic Era}}\n{{Namedmobpage\n\n| imagefilename     = npc_bloodneedle.png\n\n| name              = Bloodneedle\n| race              = \n| class             = \n| level             = 7\n| agro_radius       = \n| run_speed         = \n\n| zone              = [[Rathe Mountains]]\n| location          = \n| respawn_time      = \n\n| AC                = \n| HP                = \n| HP_regen          = \n| mana_regen        = \n\n| attacks_per_round = \n| attack_speed      = \n| damage_per_hit    = \n| special           = \n\n| description = \n\n| known_loot = \n\n<ul>\n<li> {{:Bloodneedle}} </li>\n<li> {{:Chunk of Mosquito Meat}} </li>\n<li> {{:Giant Mosquito Wings}} </li>\n<li> {{:Pristine Bleeder Skin}} </li>\n</ul>\n<p><b>MONEY DROPS</b></p>\n<ul>\n<li> 0 - 0 <span style=\"color:#e5e4e2\"><b>Platinums</b></span></li>\n<li> 0 - 0 <span style=\"color:gold\"><b>Golds</b></span></li>\n<li> 0 - 3 <span style=\"color:silver\"><b>Silvers</b></span></li>\n<li> 3 - 5 <span style=\"color:#CD7F32\"><b>Coppers</b></span></li>\n</ul>\n\n| common_loot = \n\n| factions = \n\n| opposing_factions = \n\n| related_quests = \n\n}}\n\n[[Category:Rathe Mountains]]"
  },
  {
   "title": "Bloody Protector of Zek's Head",
@@ -160,7 +176,15 @@
   "content": "<noinclude>{{Classic Era}}</noinclude>\n{{Spellpagesmart|\n\n| spellname = Cantana of Soothing\n| spellicon = 99\n| description = A light cantata that regenerates the health, mana, and endurance of your entire group.\n| Table = {{{Table|0}}}\n| TableLevel = {{{TableLevel|}}}\n\n| classes = \n\n* [[Bard]] - Level 34\n\n| slots = \n\n{{SpellSlotRowSmart | 1 | Increase Hitpoints by 4 per tick | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}\n{{SpellSlotRowSmart | 2 | Increase Mana by 5 per tick | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}\n{{SpellSlotRowSmart | 3 | Decrease Stamina Loss by 4 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}\n{{SpellSlotRowSmart | Enhanced by instrument? | '''Required''' | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}\n\n| skill = [[Skill Stringed | Stringed]] †\n\n| mana = 0\n| range = 0\n| casting_time = 3.00\n| fizzle_time = 0.00\n| recast_time = 0.00\n| duration = 3 ticks\n| target_type = Group\n| spell_type = Beneficial\n| resist = Unresistable\n\n| other = \n\n* '''Focus:''' Lute\n\n| msg_cast_on_you = You feel replenished.\n| msg_cast_on_other =  \n| msg_wears_off = The cantata of soothing fades.\n\n| where_to_obtain = \n\n<ul>\n<li>[[Bard#Song_Vendors|Bard Song Vendors]]</li>\n</ul>\n}}"
  },
  {
+  "title": "Chant Rock",
+  "content": ""
+ },
+ {
   "title": "Chipped Onyx",
+  "content": ""
+ },
+ {
+  "title": "Chunk of Mosquito Meat",
   "content": ""
  },
  {
@@ -185,7 +209,7 @@
  },
  {
   "title": "Color Slant",
-  "content": "{{Spellpage|\n\n| spellname = Color Slant\n| spellicon = D\n| description = Creates a wave of intense color around you that assaults your opponent's senses, briefly stunning all nearby creatures, as well as draining their mana. Works on mobs up to level 55.\n\n| classes = \n\n* [[Enchanter]] - Level 52\n\n| slots = \n\n{{SpellSlotRow | 1 | Stun for 8.0 seconds }}\n{{SpellSlotRow | 2 | Decrease Mana by 100 }}\n\n| skill = [[Skill Divination | Divination]]\n\n| mana = 125\n| range = 35 (AOE)\n| casting_time = 1.50\n| fizzle_time = 2.25\n| recast_time = 12.00\n| duration = Instant\n| target_type = PB AE\n| spell_type = Detrimental\n| resist = Magic (0)\n\n| msg_cast_on_you = Scintillating colors dazzle your brain.\n| msg_cast_on_other = Someone  is dazzled by scintillating colors.\n| msg_wears_off = The pretty colors fade.\n\n| where_to_obtain = \n\n* Kunark Level 50+ Mob Drop\n\n\n==Related Quests==\n\n* [[Enchanter Spells (Good)]]\n* [[Enchanter Spells (Evil)]]\n\n}}"
+  "content": "{{Spellpage|\n\n| spellname = Color Slant\n| spellicon = D\n| description = Creates a wave of intense color around you that assaults your opponent's senses, briefly stunning all nearby creatures, as well as draining their mana. Works on mobs up to level 55.\n\n| classes = \n\n* [[Enchanter]] - Level 52\n\n| slots = \n\n{{SpellSlotRow | 1 | Stun for 8.0 seconds }}\n{{SpellSlotRow | 2 | Decrease Mana by 100 }}\n{{SpellSlotRow | 3 | Hits up to 8 targets }}\n\n| skill = [[Skill Divination | Divination]]\n\n| mana = 125\n| range = 35 (AOE)\n| casting_time = 1.50\n| fizzle_time = 2.25\n| recast_time = 12.00\n| duration = Instant\n| target_type = PB AE\n| spell_type = Detrimental\n| resist = Magic (0)\n\n| msg_cast_on_you = Scintillating colors dazzle your brain.\n| msg_cast_on_other = Someone  is dazzled by scintillating colors.\n| msg_wears_off = The pretty colors fade.\n\n| where_to_obtain = \n\n* Kunark Level 50+ Mob Drop\n\n\n==Related Quests==\n\n* [[Enchanter Spells (Good)]]\n* [[Enchanter Spells (Evil)]]\n\n}}"
  },
  {
   "title": "Composition of Ervaj",
@@ -238,6 +262,10 @@
  {
   "title": "Doll",
   "content": "{{Classic Era}}\n<onlyinclude>{{Itempage\n|notes       = \n|itemname    = A Doll\n|lucy_img_ID = 720\n|statsblock  = \nWT: 1.0  Size: TINY<br>\nClass: ALL<br>\nRace: ALL<br>\n|dropsfrom = \n\n[[East Freeport]]\n\n* [[a shark]]\n\n[[Erudin]]\n\n* [[a sand shark]]\n* [[a young shark]]\n\n[[Ocean of Tears]]\n\n* [[a shark]]\n\n[[Qeynos Aqueducts]]\n\n* [[a shark]]\n\n|relatedquests = \n\n* [[Indaria's Doll]]\n\n}}</onlyinclude>\n\n\n[[Category:Erudin]]\n[[Category:Ocean of Tears]]\n[[Category:East Freeport]]\n\n[[Category:Quest Items]]"
+ },
+ {
+  "title": "Engraved Di'Zok Deathbringer",
+  "content": "{{Kunark Era}}\n<onlyinclude>{{Itempage\n|notes       = {{Item Lore|An inscription reads `The dead must rest`}}\n|itemname    = Engraved Di`Zok Deathbringer\n|lucy_img_ID = 581\n|statsblock  = \nMAGIC ITEM  LORE ITEM  NO DROP<br>\nSlot: PRIMARY<br>\nSkill: 1H Blunt  Atk Delay: 22<br>\nDMG: 16 <br>\nWIS: +15  INT: +15<br>\nEffect:  [[Expel Undead]] (Combat, Casting Time: Instant) at Level 50<br>\nWT: 5.0  Size: TINY<br>\nClass: CLR PAL SHD<br>\nRace: ALL<br>\n|dropsfrom = \n\n[[Chardok]]\n\n* [[Grave Master Zo`lun]]\n\n}}</onlyinclude>\n\n[[Category:Cleric Equipment]]\n[[Category:Paladin Equipment]]\n[[Category:Shadow Knight Equipment]]\n[[Category:Primary]]\n[[Category:1H Blunt]]\n[[Category:Chardok]]"
  },
  {
   "title": "Etched Iron Armor",
@@ -328,6 +356,10 @@
   "content": "{{Classic Era}}\n<onlyinclude>{{Itempage\n|notes       = \n|itemname    = A Gypsy Medallion\n|lucy_img_ID = 566\n|statsblock  = \nMAGIC ITEM<br>\nSlot: NECK<br>\nAC: 2<br>\nCHA: +9<br>\nSV DISEASE: +10<br>\nWT: 0.1  Size: SMALL<br>\nClass: ALL<br>\nRace: ALL<br>\n|dropsfrom = \n\n[[Northern Karana]]\n\n* [[Korvik the Cursed]]\n\n}}</onlyinclude>\n\n[[Category:Bard Equipment]]\n[[Category:Cleric Equipment]]\n[[Category:Druid Equipment]]\n[[Category:Enchanter Equipment]]\n[[Category:Magician Equipment]]\n[[Category:Monk Equipment]]\n[[Category:Necromancer Equipment]]\n[[Category:Paladin Equipment]]\n[[Category:Ranger Equipment]]\n[[Category:Rogue Equipment]]\n[[Category:Shaman Equipment]]\n[[Category:Shadow Knight Equipment]]\n[[Category:Warrior Equipment]]\n[[Category:Wizard Equipment]]\n[[Category:Neck]]\n[[Category:Northern Karana]]"
  },
  {
+  "title": "Head of Guard Nash",
+  "content": "[[File:Head of Guard Nash.png|thumb]]"
+ },
+ {
   "title": "High Quality Bear Pelt",
   "content": "{{Classic Era}}\n\n<onlyinclude>{{Itempage\n|notes       = Coveted for [[tailoring]].\n|itemname    = High Quality Bear Skin\n|lucy_img_ID = 554\n|statsblock  = \nWT: 4.0  Size: LARGE<br>\nClass: ALL<br>\nRace: ALL<br>\n|dropsfrom = \n\n[[Blackburrow]]\n\n* [[a grizzly bear]]\n\n[[East Commonlands]]\n* [[a black bear]]\n* [[a young kodiak]]\n\n[[Eastern Plains of Karana]]\n\n* [[a brown bear]]\n\n[[Everfrost Peaks]]\n\n* [[a glacier bear]]\n* [[a polar bear]]\n* [[a polar bear cub]]\n\n[[Misty Thicket]]\n\n* [[a young kodiak]]\n\n[[Nektulos Forest]]\n\n* [[a black bear]]\n* [[a young kodiak]]\n\n[[Northern Plains of Karana]]\n\n* [[a brown bear]]\n* [[a grizzly bear]]\n* [[A Rabid Grizzly]]\n\n[[Rathe Mountains]]\n\n* [[a black bear]]\n* [[a brown bear]]\n* [[a grizzly bear]]\n\n[[Qeynos Hills]]\n\n* [[a brown bear]]\n\n[[Southern Plains of Karana]]\n\n* [[a brown bear]]\n\n[[Surefall Glade]]\n\n* [[a bear cub]]\n\n[[The Feerrott]]\n\n* [[A Marsh Bear]]\n* [[a marsh bear cub]]\n\n[[West Commonlands]]\n\n* [[a black bear]]\n* [[a kodiak]]\n* [[a young kodiak]]\n\n[[Western Plains of Karana]]\n\n* [[a brown bear]]\n* [[a grizzly bear]]\n* [[A Rabid Grizzly]]\n\n|relatedquests = \n\n* [[Bearskin Gloves Quest]]\n* [[Bear Hide Armor]]\n\n\n|recipes = \n\n* [[Tailoring]]\n** [[Reinforced Armor]] (large sizes)(Trivial: 108)\n** [[Medium Quality Bear Skin]] (Trivial: 15)\n** [[Hand Made Backpack]] (Trivial: 88)\n\n}}</onlyinclude>\n\n[[Category:Tradeskill Ingredient]]\n\n[[Category:Quest Items]]"
  },
@@ -362,6 +394,10 @@
  {
   "title": "King Cod Card",
   "content": "{{Velious Era}}\n\n<onlyinclude>{{Itempage\n|notes       = Obtained from [[Ferjeneror]] from the 4 Colored Cod Cards.\n|itemname    = A King Cod Card\n|lucy_img_ID = 651\n|statsblock  = \nMAGIC ITEM  QUEST ITEM<br>\nWT: 0.0  Size: TINY<br>\nClass: NONE<br>\nRace: NONE<br>\n|relatedquests = \n\n* [[Deck of Spontaneous Generation Quest]]\n}}</onlyinclude>\n\n\n\n[[Category:Quest Items]]"
+ },
+ {
+  "title": "Kobold Talon",
+  "content": "{{Classic Era}}\n<onlyinclude>{{Itempage\n|itemname = Kobold Talon\n|lucy_img_ID = 1203\n|merchant_value = 1s 8c\n|statsblock = \nSize: SMALL WT: 1.0<br>\nClass: NONE<br>\nRace: NONE<br>\n|dropsfrom = \n\n[[Rathe Mountains]]\n\n* [[A kobold (Rathe Mountains)]]\n\n}}</onlyinclude>\n\n[[Category:Rathe Mountains]]"
  },
  {
   "title": "Large Cloth Armor",
@@ -464,6 +500,14 @@
   "content": "{{Classic Era}}\n<onlyinclude>{{Itempage\n|itemname       = Ringmail Sleeves\n|lucy_img_ID    = 543\n|statsblock     = \nAttunable<br>\nSlot: ARMS<br>\nAC: 6<br>\nSize: SMALL  WT: 4.7<br>\nClass: WAR CLR PAL RNG SHD BRD ROG SHM BER<br>\nRace: ALL<br>\n|merchant_value = 2p 4g 7s 6c\n|notes          = Part of the [[Ringmail Armor Set]].\n|dropsfrom      = \n\n[[Befallen]]\n\n* [[a Teir'Dal ranger]]\n\n[[Butcherblock Mountains]]\n\n* [[a crazed goblin]]\n\n[[Mistmoore Castle]]\n\n* [[a fallen noble]]\n* [[a glyphed aegis]]\n* [[a glyphed custodian]]\n* [[a glyphed forbidder]]\n* [[a glyphed ghoul]]\n* [[a glyphed guard]]\n* [[a glyphed sentry]]\n* [[a glyphed warder]]\n\n[[The Estate of Unrest]]\n\n* [[a lurking mummy]]\n\n[[Highpass Hold]]\n\n* [[an orc berserker]]\n* [[an orc scout]]\n\n[[Kithicor Forest]]\n\n* [[Kithicor]]\n\n}}</onlyinclude>\n\n[[Category:Bard Equipment]]\n[[Category:Cleric Equipment]]\n[[Category:Paladin Equipment]]\n[[Category:Ranger Equipment]]\n[[Category:Rogue Equipment]]\n[[Category:Shaman Equipment]]\n[[Category:Shadow Knight Equipment]]\n[[Category:Warrior Equipment]]\n[[Category:Arms]]\n[[Category:Fashion: Chain]]\n[[Category:Berserker Equipment]]"
  },
  {
+  "title": "Larvae Skin",
+  "content": ""
+ },
+ {
+  "title": "Larval Carapace",
+  "content": ""
+ },
+ {
   "title": "Lasnik`s Staff",
   "content": "{{Kunark Era}}\n\n<onlyinclude>{{Itempage\n|notes       = \n|itemname    = Lasnik's Staff\n|merchant_value=62.5p\n|lucy_img_ID = 811\n|statsblock  = \nMAGIC ITEM  LORE ITEM  <br>\nSlot: PRIMARY<br>\nSkill: 2H Blunt  Atk Delay: 40<br>\nDMG: 12 <br>\nINT: +5  MANA: +15<br>\nSV MAGIC: +15<br>\nWT: 9.5  Size: LARGE<br>\nClass: MNK WIZ<br>\nRace: ALL<br>\n|dropsfrom = \n\n[[Trakanon's Teeth]]\n\n* [[Keeper Lasnik]]\n\n}}</onlyinclude>\n\n[[Category:Monk Equipment]]\n[[Category:Wizard Equipment]]\n[[Category:Primary]]\n[[Category:2H Blunt]]\n[[Category:Trakanon's Teeth]]"
  },
@@ -476,6 +520,10 @@
   "content": ""
  },
  {
+  "title": "Liquid Fungus",
+  "content": "{{Classic Era}}\n<onlyinclude>{{Itempage\n|itemname = Liquid Fungus\n|lucy_img_ID = 1158\n|merchant_value = 1s 4c\n|statsblock = \nSize: TINY WT: 0.2<br>\nClass: NONE<br>\nRace: NONE<br>\n|dropsfrom = \n\n[[Rathe Mountains]]\n\n* [[A fungus spore]]\n* [[A fungus sporeling]]\n* [[Fungus man tracker]]\n\n}}</onlyinclude>\n\n[[Category:Rathe Mountains]]"
+ },
+ {
   "title": "Locket",
   "content": "{{Temple Era}}\n<onlyinclude>{{Itempage\n|notes       = {{Item Lore | Sentinel Alechin's Locket}}\n|itemname    = A Locket\n|lucy_img_ID = 1147\n|statsblock  = \nLORE ITEM  NO DROP<br>\nWT: 0.1  Size: TINY<br>\nClass: ALL<br>\nRace: ALL<br>\n|dropsfrom = \n\n[[Southern Karana]]\n\n* [[a werewolf]]\n* [[Sentry Alechin]]\n\n|relatedquests = \n\n* [[Armor of Ro Quests|Gauntlets of Ro]]\n\n}}</onlyinclude>\n\n\n[[Category:Southern Karana]]\n\n[[Category:Quest Items]]"
  },
@@ -486,6 +534,14 @@
  {
   "title": "Lustrous Russet Armor",
   "content": "{{Classic Era}}\n\n[[File:Lustrous_Russet_Armor.png|thumb|[[Half Elf]] in a Lustrous Russet set.|left]]\n\nA planar armor set for chain and plate wearing classes; similar to how Midnight Armor is for cloth and leather classes. It drops as part of [[Classic Planar Armor: Group 1|Group 1 Armor Sets]] in the [[Plane of Fear]] and [[Plane of Hate]].\n\n{{Gear Set\n|Lustrous Russet Boots\n|Lustrous Russet Bracer\n|Lustrous Russet Breastplate\n|Lustrous Russet Gauntlets\n|Lustrous Russet Greaves\n|Lustrous Russet Helm\n|Lustrous Russet Vambraces\n}}\n\n== Farming Lustrous Russet Armor ==\n\n{{#lsth:A Haunted Chest|Notes}}\n\n[[Category: Armor Sets]]"
+ },
+ {
+  "title": "Malleable Bleeder Skin",
+  "content": ""
+ },
+ {
+  "title": "Manna Robe",
+  "content": "{{Kunark Era}}\n\n<onlyinclude>{{Itempage\n|notes       = \n|itemname    = Mana Robe\n|lucy_img_ID = 838\n|statsblock  = \nMAGIC ITEM<br>\nSlot: CHEST<br>\nAC: 14<br>\nINT: +8  MANA: +500<br>\nEffect:  [[Mana Conversion]] (Must Equip, Casting Time: 3.0) at Level 50<br>\nWT: 3.5  Size: MEDIUM<br>\nClass: NEC WIZ MAG ENC<br>\nRace: ALL<br>\n\n|dropsfrom = \n\n[[Old Sebilis]]\n\n* [[Trakanon]]\n\n}}</onlyinclude>\n\n[[Category:Enchanter Equipment]]\n[[Category:Magician Equipment]]\n[[Category:Necromancer Equipment]]\n[[Category:Wizard Equipment]]\n[[Category:Chest]]\n[[Category:Old Sebilis]]"
  },
  {
   "title": "Medium Quality Bear Pelt",
@@ -509,11 +565,15 @@
  },
  {
   "title": "Monster Summoning II",
-  "content": "{{Classic Era}}\n{{Spellpagesmart|\n\n| spellname = Monster Summoning II\n| spellicon = 38\n| description = Conjures a pet in the form of a local monster to aid you in battle.\n\n| classes = \n\n* [[Magician]] - Level 50\n\n| slots = \n\n{{SpellSlotRow | 1 | Summon Pet: Level 42 [[Monster Summoning II Summon|Monster]] }}\n\n| skill = [[Skill Conjuration | Conjuration]]\n\n| mana = 200\n| range =  \n| casting_time = 10.00\n| fizzle_time = 1.50\n| recast_time = 1.50\n| duration = Instant\n| target_type = Self\n| spell_type = Pet\n| resist = Unresistable\n\n| other = \n\n* '''Reagent:''' [[Malachite]]\n\n| msg_cast_on_you =  \n| msg_cast_on_other =  \n| msg_wears_off =  \n\n| where_to_obtain = \n\n<ul>\n<li>[[Magician#Spell Vendors|Magician Spell Vendors]]</li>\n</ul>\n}}"
+  "content": "{{Classic Era}}\n{{Spellpagesmart|\n\n| spellname = Monster Summoning II\n| spellicon = 38\n| description = Conjures a pet in the form of a local monster to aid you in battle.\n\n| classes = \n\n* [[Magician]] - Level 50\n\n| slots = \n\n{{SpellSlotRow | 1 | Summon Pet: Level 41 [[Monster Summoning II Summon|Monster]] }}\n\n| skill = [[Skill Conjuration | Conjuration]]\n\n| mana = 200\n| range =  \n| casting_time = 10.00\n| fizzle_time = 1.50\n| recast_time = 1.50\n| duration = Instant\n| target_type = Self\n| spell_type = Pet\n| resist = Unresistable\n\n| other = \n\n* '''Reagent:''' [[Malachite]]\n\n| msg_cast_on_you =  \n| msg_cast_on_other =  \n| msg_wears_off =  \n\n| where_to_obtain = \n\n<ul>\n<li>[[Magician#Spell Vendors|Magician Spell Vendors]]</li>\n</ul>\n}}"
  },
  {
   "title": "Monster Summoning III",
   "content": "{{Velious Era}}{{Spellpage|\n\n| spellname = Monster Summoning III\n| spellicon = L\n| description = Conjures a pet in the form of a local monster to aid you in battle.\n\n| classes = \n\n* [[Magician]] - Level 60\n\n| slots = \n\n{{SpellSlotRow | 1 | Summon Pet: MonsterSum3 }}\n\n| skill = [[Skill Conjuration | Conjuration]]\n\n| mana = 400\n| range =  \n| casting_time = 10.00\n| fizzle_time = 2.25\n| recast_time = 2.25\n| duration = Instant\n| target_type = Self\n| spell_type = Beneficial\n| resist = Unresistable\n\n| other = \n\n* '''Reagent:''' [[Malachite]]\n\n| msg_cast_on_you =  \n| msg_cast_on_other =  \n| msg_wears_off =  \n\n| where_to_obtain = \n\n* Velious Level 50+ Mob Drop\n\n[[Icewell Keep]]\n* [[Dain Frostreaver IV]]\n\n[[Plane of Growth]]\n* [[Fayl Everstrong]]\n* [[Prince Thirneg]]\n* [[Undogo Digolo]]\n\n}}"
+ },
+ {
+  "title": "Mosquito Carcass",
+  "content": ""
  },
  {
   "title": "Netted Armor",
@@ -576,6 +636,10 @@
   "content": "<noinclude>{{Kunark Era}}</noinclude>{{Spellpagesmart|\n\n| spellname = Pillar of Frost\n| spellicon = S\n| description = Creates a pillar of frost, causing between 755 and 800 damage on up to four creatures in the vicinity of your target. Single target mana efficiency is 2.32 to 2.46.\n<br>\n<br>\nThis is a '''recommended''' quad-kiting spell for Wizards, replacing [[Circle of Force]] and being replaced by [[Pillar of Lightning]].\n\n| Table = {{{Table|0}}}\n| TableLevel = {{{TableLevel|}}}\n| classes = \n\n* [[Wizard]] - Level 51\n\n| slots = \n\n{{SpellSlotRowSmart | 1 | Decrease Hitpoints by 755 (L51) to 800 (L60) | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}\n\n| skill = [[Skill Evocation | Evocation]]\n\n| mana = 325\n| range = 200\n| casting_time = 4.50\n| fizzle_time = 2.50\n| recast_time = 6.00\n| duration = Instant\n| target_type = Targeted AE\n| spell_type = Detrimental\n| resist = Cold (-10)\n\n| msg_cast_on_you = You are encased within a pillar of frost.\n| msg_cast_on_other = Someone  is encased within a pillar of frost.\n| msg_wears_off =  \n\n| where_to_obtain = \n\n* Drops from Level 50+ Kunark Mobs\n\n\n==Related Quests==\n\n* [[Wizard Spells (Good)]]\n* [[Wizard Spells (Evil)]]\n\n| TableLocations = [[Wizard Spells (Evil)]] or [[Wizard Spells (Good)]]\n| TableEra = {{{TableEra|Kunark}}}\n}}"
  },
  {
+  "title": "Pristine Bleeder Skin",
+  "content": ""
+ },
+ {
   "title": "Protection of the Glades",
   "content": "<noinclude>{{Velious Era}}</noinclude>{{Spellpagesmart|\n\n| spellname = Protection of the Glades\n| spellicon = K\n| description = Hardens the skin of your group, increasing their hit points, mana regeneration, and armor class for 1 hour(s) 40.0 mins.  Also known as PotG. The glades confer a great boon to any adventurer, unrestricted by normal Kunark era minimum level requirements. [[Aegolism]] and PotG do not stack with each other and neither will override the other.\n\n| Table = {{{Table|0}}}\n| TableLevel = {{{TableLevel|}}}\n| classes = \n\n* [[Druid]] - Level 60\n\n| slots = \n\n{{SpellSlotRowSmart | 1 | Increase AC by 24 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}\n{{SpellSlotRowSmart | 2 | Increase Max Hitpoints by 470 (L60) | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}\n{{SpellSlotRowSmart | 3 | Increase HP when cast by 470 (L60) | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}\n{{SpellSlotRowSmart | 4 | Increase Mana by 6 per tick | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}\n\n| skill = [[Skill Abjuration | Abjuration]]\n\n| mana = 1200\n| range = 100\n| casting_time = 6.00\n| fizzle_time = 2.50\n| recast_time = 18.00\n| duration = 1 hour 40 minutes\n| target_type = Group v2\n| spell_type = Beneficial\n| resist = Unresistable\n\n| msg_cast_on_you = Your skin shimmers.\n| msg_cast_on_other = Someone 's skin shimmers.\n| msg_wears_off = Your skin returns to normal.\n\n| where_to_obtain = \n* Velious Level 50+ Mob Drop\n\n[[Plane of Growth]]\n* [[Ail the Elder]]\n* [[Prince Thirneg]]\n* [[Rumbleroot]]\n* [[Treah Greenroot]]\n* [[Undogo Digolo]]\n\n[[Western Wastes]]\n* [[Harla Dar]]\n\n[[Sleeper's Tomb]]\n* [[an ancient sentry]]\n\n| TableLocations = 50+ Mobs\n| TableEra = {{{TableEra|Velious}}}\n\n}}"
  },
@@ -609,6 +673,10 @@
  },
  {
   "title": "Recovered Loot",
+  "content": ""
+ },
+ {
+  "title": "Red Globule",
   "content": ""
  },
  {
@@ -666,10 +734,6 @@
  {
   "title": "Ry'Gorr Scalp",
   "content": "{{Velious Era}}\n\n\n<onlyinclude>{{Itempage\n|notes       = Vendors will not buy.\n|itemname    = Ry`Gorr Scalp\n|lucy_img_ID = 555\n|statsblock  = \nWT: 1.0  Size: MEDIUM<br>\nClass: ALL<br>\nRace: ALL<br>\n|dropsfrom = \n\n[[Eastern Wastes]]\n\n* [[a Ry`Gorr centurion]]\n* [[a Ry`Gorr prison guard]]\n* [[a Ry`Gorr snow trooper]]\n* [[Ry'Gorr Messenger]]\n\n}}</onlyinclude>\n\n\n[[Category:Eastern Wastes]]"
- },
- {
-  "title": "Sarialiyn's Lute",
-  "content": "Sarialiyn's Lute"
  },
  {
   "title": "Scarlet Stone",
@@ -888,6 +952,10 @@
   "content": "{{Velious Era}}\n\n\n<onlyinclude>{{Itempage\n|notes       = \n|itemname    = A smashed protector of Zek's Head\n|lucy_img_ID = 920\n|statsblock  = \nMAGIC ITEM  LORE ITEM  NO DROP<br>\nWT: 1.0  Size: MEDIUM<br>\nClass: ALL<br>\nRace: ALL<br>\n|dropsfrom = \n\n[[Kael Drakkel]]\n\n* [[protector of Zek]]\n* [[A Protector of Zek]]\n\n|relatedquests = \n\n* [[Helm of the Tracker Quest]]\n\n}}</onlyinclude>\n\n\n[[Category:Kael Drakkel]]\n\n[[Category:Quest Items]]"
  },
  {
+  "title": "Snake Bile",
+  "content": "{{Classic Era}}\n<onlyinclude>{{Itempage\n|itemname = Snake Bile\n|lucy_img_ID = 1006\n|statsblock = \nNo Trade<br>\nSize: SMALL WT: 0.2<br>\nClass: ALL<br>\nRace: ALL<br>\n|dropsfrom = \n\n[[Toxxulia Forest]]\n\n* [[A large thistle snake]]\n\n}}</onlyinclude>\n\n[[Category:Toxxulia Forest]]"
+ },
+ {
   "title": "Soft Wicker Armor",
   "content": "{{Classic Era}}\n\nAn Leather armor set for Large and Medium races from [[The Warrens]] and [[Stonebrunt Mountains]]. Dark green in color.\n\n{{Gear Set\n|Soft Wicker Belt\n|Soft Wicker Boots\n|Soft Wicker Cloak\n|Soft Wicker Gloves\n|Soft Wicker Gorget\n|Soft Wicker Helm\n|Soft Wicker Leggings\n|Soft Wicker Mask\n|Soft Wicker Shoulderpads\n|Soft Wicker Sleeves\n|Soft Wicker Tunic\n|Soft Wicker Wristbands\n}}\n\n[[Category:Armor Sets]]"
  },
@@ -924,6 +992,14 @@
   "content": "{{Classic Era}}\n<onlyinclude>{{Itempage\n|notes       = '''Note: There Are Multiple Versions of This Item.'''\n\nMost Classes start of with a tattered note to give to their respective guild master for starting armor and some are dropped.\n\n|itemname    = A Tattered Note\n|lucy_img_ID = 504\n|statsblock  = \nQuest<br>\nWT: 0.1  Size: TINY<br>\n\n|dropsfrom = \n\n[[Ocean of Tears]]\n\n* [[Boog Mudtoe]]\n\n[[Lake of Ill Omen]]\n\n* [[a sarnak revenant]]\n\n[[Kaesora]]\n\n* [[failed crypt raider]] (\"Journal Page\")\n\n[[Qeynos Hills]]\n* [[Gnasher Furgutt]] (Lore of \"Order Slip\")\n\n|relatedquests = \n\n* [[Crusader's Tests]] (\"Journal Page\")\n* [[Karana Clovers]]\n* [[Gnasher's Head]]\n\n}}</onlyinclude>\n\n<h1>Identify & Text of A Tattered Note</h1>\n\n{{Item Lore|Message to Clan McMannus}}\n: To Einhorst McMannus Please give our delivery of Karana Clovers to this courier. We await our shipmetn. Jinkus of the Shaman of Justice\n\n{{Item Lore|Boog Mudtoe's Tattered Note}}\n: HELLO GOOB. COME VISIT YER BROTHER'S ISLAND. ME CLOSE BY YOU. LONG LIVE MUDTOES. BOOG MUDTOE\n\n{{Item Lore|Memo To The Keepmaster}}\n: Must deliver word to the all-father of the loss of the base of the artifact from Kor Sha. The band of Iksar adventurers overtook the main chamber as most of the dragoons were on a mission. I shall remember the one who snached the base, but he and his watcher robe shall be difficult to track.\n\n{{Item Lore|Journal Page}}\n: I have found one more of the scrolls and have learned the final three were en route to be rescribed in some ancient city called Torsis. <br> When I find them I shall see that the final four are rejoined in my masters realm.\n\nHuman Monk (Freeport) Tattered Note\n: Unleash the rare power of your physical and spiritual being. Join the Ashen Order. Go to the east side of WestFreeport, and across from the Theater of the Tranquil, to the Ashen House. Find Master Closk, give him this note and he shall train you well.\n\nOgre Shaman (Oggok) Tattered Note\n: Find Zulort...Give note...Follow Zulort...Follow Greenbloods.\n\n[[Gnasher Furgutt]]<br>\n{{Item Lore|Order Slip}}\n: 1 case Blackburrow Stout for McNeal Jocub of Qeynos\n\n\n[[Category:Book]]\n\n[[Category:Quest Items]]"
  },
  {
+  "title": "Teir`Dal Arcane Insignia",
+  "content": ""
+ },
+ {
+  "title": "Tier'Dal Chainmail Tunic",
+  "content": "[[File:Tier'Dal Chainmail Tunic.png|thumb]]"
+ },
+ {
   "title": "Tijoely`s Bracelet",
   "content": "{{Velious Era}}\n\n<onlyinclude>{{Itempage\n|notes       = \n|itemname    = Tijoely's Bracelet\n|lucy_img_ID = 1071\n|statsblock  = \nLORE ITEM  NO DROP<br>\nSlot: WRIST<br>\nAC: 20<br>\nSTR: +3  DEX: +3<br>\nSV MAGIC: +7<br>\nWT: 0.5  Size: SMALL<br>\nClass: WAR MNK<br>\nRace: ALL<br>\n|dropsfrom = \n\n[[Velketor's Labyrinth]]\n\n* [[Tijoely]]\n\n}}</onlyinclude>\n\n[[Category:Monk Equipment]]\n[[Category:Warrior Equipment]]\n[[Category:Wrist]]\n[[Category:Velketor's Labyrinth]]\n[[Category:Fashion: Velious Leather 2]]"
  },
@@ -940,6 +1016,10 @@
   "content": "\n<onlyinclude>{{Itempage\n|notes       = \n|itemname    = Torn Cloth Tunic*\n|lucy_img_ID = 678\n|statsblock  = \nLORE ITEM<br>\nSlot: CHEST<br>\nAC: 2<br>\nWT: 0.4  Size: MEDIUM<br>\nClass: MNK<br>\nRace: ALL<br>\n<br />\n\n|dropsfrom = \n\n[[North Qeynos]]\n\n* [[Tomer Instogle]]\n\n[[Qeynos Hills]]\n\n* [[Konem Matse]]\n\n[[Rathe Mountains]]\n\n* [[Brother Zephyl]]\n\n[[Southern Karana]]\n\n* [[Brother Qwinn]]\n\n|relatedquests = \n\n* [[Guild Summons - Order of the Silent Fist]]\n\n[[Category:Monk Equipment]]\n[[Category:Chest]]\n}}</onlyinclude>\n\n[[Category:Quest Items]]"
  },
  {
+  "title": "Traitorous Froglok's Tongue",
+  "content": ""
+ },
+ {
   "title": "Translocate",
   "content": "<noinclude>{{Classic Era}}</noinclude>{{Spellpagesmart|\n\n| spellname = Translocate\n| spellicon = V\n| description = Opens an arcane portal that teleports your target to their bind point.\n\n| Table = {{{Table|0}}}\n| TableLevel = {{{TableLevel|}}}\n| classes = \n\n* [[Wizard]] - Level 50\n\n| slots = \n\n{{SpellSlotRowSmart | 1 | Translocate to 1,0,0 in [[bind]] | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}\n\n| skill = [[Skill Alteration | Alteration]]\n\n| mana = 200\n| range = 100\n| casting_time = 8.00\n| fizzle_time = 2.25\n| recast_time = 6.00\n| duration = Instant\n| target_type = Single\n| spell_type = Beneficial\n| resist = Unresistable\n\n| msg_cast_on_you =  \n| msg_cast_on_other = Someone  fades away.\n| msg_wears_off =  \n\n| where_to_obtain = \n* Drops from Level 50+ Velious Mobs\n\n[[Dragon Necropolis]]\n* [[A Chetari Deathbinder]]\n* [[A Chetari Deathshaper]]\n* [[A Chetari Dominator]]\n* [[A Chetari seeker]]\n\n[[Siren's Grotto]]\n* [[A servant manatee]]\n* [[A siren priestess]]\n* [[A neriad maiden]]\n* [[A neriad mistress]]\n\n[[Velketor's Labyrinth]]\n* [[A Crystalline Gargoyle]]\n* [[A Crystalline Hunter]]\n* [[A Frenzied Velium Broodling]]\n* [[A Frenzied Velium Stalker]]\n* [[A Large Crystal Shard]]\n* [[A Velium Broodling]]\n* [[A Velium Hunter]]\n\n[[Great Divide]]\n* [[a crystaline shardwurm]]\n\n| TableLocations = Level 50+ Mobs\n| TableEra = {{{TableEra|Velious}}}\n\n}}"
  },
@@ -949,11 +1029,11 @@
  },
  {
   "title": "Translocate: Cobalt Scar",
-  "content": "<noinclude>{{Chardok Revamp Era}}</noinclude>{{Spellpagesmart|\n\n| spellname = Translocate: Cobalt Scar\n| spellicon = V\n| description = Opens an arcane portal that teleports your target to the [[Cobalt Scar]]. The recipient of this spell must be a certain level, if they are too low level they will be evacuated to their current zone's [[Travel_Guide#Evacuate_Locations|safe spot]]. The required level is not known, level 1 is insufficient. Unlike the equivalent Circle and Portal spells, Velious translocate spells do not require teeth like [[Tooth of the Cobalt Scar]].\n\n| Table = {{{Table|0}}}\n| TableLevel = {{{TableLevel|}}}\n| classes = \n\n* [[Wizard]] - Level 49\n\n| slots = \n\n{{SpellSlotRowSmart | 1 | Translocate to -1065,-1634,299 in cobaltscar | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}\n\n| skill = [[Skill Alteration | Alteration]]\n\n| mana = 225\n| range = 100\n| casting_time = 10.00\n| fizzle_time = 2.25\n| recast_time = 6.00\n| duration = Instant\n| target_type = Single\n| spell_type = Beneficial\n| resist = Unresistable\n\n| other = \n\n* '''Reagent:''' [[Small Portal Fragments]]\n\n| msg_cast_on_you =  \n| msg_cast_on_other = Someone  fades away.\n| msg_wears_off =  \n\n| where_to_obtain = \n\n{{SpellWhereTable|\n{{SpellWhereRowB | [[Temple of Solusek Ro]] | [[Terblyn Zelbus]] | Caster Quest NPC Area | (441,-72) }}\n}}\n| TableLocations = Temple of Solusek Ro\n| TableEra = {{{TableEra|Chardok}}}\n\n}}"
+  "content": "<noinclude>{{Kunark Era}}</noinclude>{{Spellpagesmart|\n\n| spellname = Translocate: Cobalt Scar\n| spellicon = V\n| description = Opens an arcane portal that teleports your target to the [[Cobalt Scar]]. The recipient of this spell must be a certain level, if they are too low level they will be evacuated to their current zone's [[Travel_Guide#Evacuate_Locations|safe spot]]. The required level is not known, level 1 is insufficient. Unlike the equivalent Circle and Portal spells, Velious translocate spells do not require teeth like [[Tooth of the Cobalt Scar]].\n\n| Table = {{{Table|0}}}\n| TableLevel = {{{TableLevel|}}}\n| classes = \n\n* [[Wizard]] - Level 49\n\n| slots = \n\n{{SpellSlotRowSmart | 1 | Translocate to -1065,-1634,299 in cobaltscar | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}\n\n| skill = [[Skill Alteration | Alteration]]\n\n| mana = 225\n| range = 100\n| casting_time = 10.00\n| fizzle_time = 2.25\n| recast_time = 6.00\n| duration = Instant\n| target_type = Single\n| spell_type = Beneficial\n| resist = Unresistable\n\n| other = \n\n* '''Reagent:''' [[Small Portal Fragments]]\n\n| msg_cast_on_you =  \n| msg_cast_on_other = Someone  fades away.\n| msg_wears_off =  \n\n| where_to_obtain = \n\n{{SpellWhereTable|\n{{SpellWhereRowB | [[Temple of Solusek Ro]] | [[Terblyn Zelbus]] | Caster Quest NPC Area | (441,-72) }}\n}}\n| TableLocations = Temple of Solusek Ro\n| TableEra = {{{TableEra|Chardok}}}\n\n}}"
  },
  {
   "title": "Translocate: Combine",
-  "content": "<noinclude>{{Velious Era}}</noinclude>{{Spellpagesmart|\n\n| spellname = Translocate: Combine\n| spellicon = V\n| description = Opens an arcane portal that teleports your target to the Dreadlands.\n\n| Table = {{{Table|0}}}\n| TableLevel = {{{TableLevel|}}}\n| classes = \n\n* [[Wizard]] - Level 39\n\n| slots = \n\n{{SpellSlotRowSmart | 1 | Translocate to 3047,9658,1052 in dreadlands | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}\n\n| skill = [[Skill Alteration | Alteration]]\n\n| mana = 225\n| range = 100\n| casting_time = 10.00\n| fizzle_time = 2.25\n| recast_time = 6.00\n| duration = Instant\n| target_type = Single\n| spell_type = Beneficial\n| resist = Unresistable\n\n| msg_cast_on_you =  \n| msg_cast_on_other = Someone  fades away.\n| msg_wears_off =  \n\n| where_to_obtain = \n\n{{SpellWhereTable|\n{{SpellWhereRowB | [[Temple of Solusek Ro]] | [[Terblyn Zelbus]] | Caster Quest NPC Area | (441,-72) }}\n}}\n| TableLocations = Temple of Solusek Ro\n| TableEra = {{{TableEra|Velious}}}\n\n}}"
+  "content": "{{Kunark Era}}{{Spellpagesmart|\n\n| spellname = Translocate: Combine\n| spellicon = V\n| description = Opens an arcane portal that teleports your target to the Dreadlands.\n\n| Table = {{{Table|0}}}\n| TableLevel = {{{TableLevel|}}}\n| classes = \n\n* [[Wizard]] - Level 38\n\n| slots = \n\n{{SpellSlotRowSmart | 1 | Translocate to 3047,9658,1052 in dreadlands | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}\n\n| skill = [[Skill Alteration | Alteration]]\n\n| mana = 225\n| range = 100\n| casting_time = 10.00\n| fizzle_time = 2.25\n| recast_time = 6.00\n| duration = Instant\n| target_type = Single\n| spell_type = Beneficial\n| resist = Unresistable\n\n| msg_cast_on_you =  \n| msg_cast_on_other = Someone  fades away.\n| msg_wears_off =  \n\n| where_to_obtain = \n\n{{SpellWhereTable|\n{{SpellWhereRowB | [[Temple of Solusek Ro]] | [[Terblyn Zelbus]] | Caster Quest NPC Area (unconfirmed for Kunark) | (441,-72) }}\n{{SpellWhereRowB | [[Cabilis|Cabilis]] | [[Scribe Traxiss]] | Southwest region | (-105,490) }}\n}}\n| TableLocations = Temple of Solusek Ro\n| TableEra = {{{TableEra|Kunark}}}\n\n}}"
  },
  {
   "title": "Translocate: Common",
@@ -996,6 +1076,10 @@
   "content": "{{Classic Era}}\n\n<onlyinclude>{{Itempage\n|itemname       = Treasure Hunter`s Satchel\n|lucy_img_ID    = 691\n|statsblock     = \nSize: SMALL  WT: 0.4<br>\nWeight Reduction: 100%  Capacity: 10  Size Capacity: GIANT<br>\nClass: ALL<br>\nRace: ALL<br>\n|merchant_value = 142p 8g 5s 7c\n|notes          = \n|dropsfrom      = \n\n[[Emerald Jungle]]\n\n* [[Severilous]]\n\n[[Nagafen's Lair]]\n\n* [[Lord Nagafen]]\n\n[[Skyfire Mountains]]\n\n* [[Talendor]]\n\n[[Timorous Deep]]\n\n* [[Faydedar]] \n\n[[Western Wastes]]\n\n* [[Melalafen]]\n\n}}</onlyinclude>\n\n[[Category:Containers]]\n\n[[Category:Emerald Jungle]]\n[[Category:Nagafen's Lair]]\n[[Category:Timorous Deep]]\n[[Category:Western Wastes]]"
  },
  {
+  "title": "Troll Raider's Head",
+  "content": ""
+ },
+ {
   "title": "Truesilver Mail",
   "content": ""
  },
@@ -1009,7 +1093,7 @@
  },
  {
   "title": "Upheaval",
-  "content": "{{Classic Era}}\n{{Spellpagesmart|\n\n| spellname = Upheaval\n| spellicon = 161\n| description = Causes the earth to tremble around you, causing between 648 and 728 (Level 59) damage to all nearby enemies.\n\n| Table = {{{Table|0}}}\n| TableLevel = {{{TableLevel|}}}\n\n| classes = \n\n* [[Druid]] - Level 48\n* [[Cleric]] - Level 52\n\n| slots = \n\n{{SpellSlotRowSmart | 1 | Decrease Hitpoints by 618 (L48) to 638 (L50) | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}\n\n| skill = [[Skill Evocation | Evocation]]\n\n| mana = 625\n| range =  \n| casting_time = 5.00\n| fizzle_time = 2.50\n| recast_time = 24.00\n| duration = Instant\n| target_type = PB AE\n| spell_type = Detrimental\n| resist = Magic (0)\n\n| msg_cast_on_you = You feel the ground scream and heave.\n| msg_cast_on_other = Someone  is mauled by the moving ground.\n| msg_wears_off =  \n\n| where_to_obtain = \n\n<ul>\n<li>[[Cleric#Spell Vendors|Cleric Spell Vendors]]</li>\n<li>[[Druid#Spell Vendors|Druid Spell Vendors]]</li>\n</ul>\n}}"
+  "content": "{{Classic Era}}\n{{Spellpagesmart|\n\n| spellname = Upheaval\n| spellicon = 161\n| description = Causes the earth to tremble around you, causing between 648 and 728 (Level 59) damage to all nearby enemies.\n\n| Table = {{{Table|0}}}\n| TableLevel = {{{TableLevel|}}}\n\n| classes = \n\n* [[Druid]] - Level 48\n* [[Cleric]] - Level 52\n\n| slots = \n\n{{SpellSlotRowSmart | 1 | Decrease Hitpoints by 618 (L48) to 688 (L55) | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}\n{{SpellSlotRowSmart | 2 | Hits up to 8 targets | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}\n\n| skill = [[Skill Evocation | Evocation]]\n\n| mana = 625\n| range =  \n| casting_time = 5.00\n| fizzle_time = 2.50\n| recast_time = 24.00\n| duration = Instant\n| target_type = PB AE\n| spell_type = Detrimental\n| resist = Magic (0)\n\n| msg_cast_on_you = You feel the ground scream and heave.\n| msg_cast_on_other = Someone  is mauled by the moving ground.\n| msg_wears_off =  \n\n| where_to_obtain = \n\n<ul>\n<li>[[Cleric#Spell Vendors|Cleric Spell Vendors]]</li>\n<li>[[Druid#Spell Vendors|Druid Spell Vendors]]</li>\n</ul>\n}}"
  },
  {
   "title": "Velishoul's Tome Pg.109",
