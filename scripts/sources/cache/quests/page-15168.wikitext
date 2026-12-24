@@ -1,4 +1,5 @@
 {{Epics Era}}
+{{Kunark Era}}
 
 __NOTOC__
 {| class="questTopTable"
@@ -41,16 +42,21 @@ __NOTOC__
 ** Get a [[Giant Sized Monocle]] from [[A mountain giant patriarch]] in [[Dreadlands]]
 ** Give the [[Giant Sized Monocle]] to [[Mentrax Mountainbone]] in [[Frontier Mountains]] and receive [[Rejesiam Ore]].
 ** Kill [[Fright]], [[Dread]], or [[Terror]] and loot [[Ball of Everliving Golem]] in [[Plane of Fear]]
-** Give [[Severely Damaged Dragon Head Hilt]], [[Rejesiam Ore]], and [[Ball of Everliving Golem]] to [[Wenden Blackhammer]] (MQable)
+** Give [[Severely Damaged Dragon Head Hilt]], [[Rejesiam Ore]], and [[Ball of Everliving Golem]] to [[Wenden Blackhammer]]
 ** Receive [[Finely Crafted Dragon Head Hilt]]
 
 * '''The Blades'''
-** Purchase A [[Keg of Vox Tail Ale]] from various merchants across Norrath.
-** Purchase two(2) [[Rebreather]]s from other players, or craft as a Gnome with [[Tinkering]] Skill, Trivial 175.
-** Kill Ice Giants and Loot [[Block of Permafrost]] in [[Permafrost]]
-** Give [[Block of Permafrost]], A [[Keg of Vox Tail Ale]], and the two(2) [[Rebreather]]s to [[Denken Strongpick]] in [[Ocean of Tears]].
-** Receive [[Ancient Sword Blade]]
-** Kill [[Queen Velazul Di`zok]] in [[Chardok]] and loot [[Ancient Blade]]
+** [[Ancient Sword  Blade]]
+*** Option 1 (Recommended)
+**** Kill [[Denken Strongpick]] in [[Ocean of Tears]]. Loot [[Ancient Sword  Blade]].  Always drops. Confirmed to drop in EQL
+*** Option 2 (Not recommended due to being time consuming and is expensive due to rebreathers)
+**** Purchase A [[Keg of Vox Tail Ale]] from various merchants across Norrath.
+**** Purchase two(2) [[Rebreather]]s from other players, or craft as a Gnome with [[Tinkering]] Skill, Trivial 175.
+**** Kill Ice Giants and Loot [[Block of Permafrost]] in [[Permafrost]]
+**** Give [[Block of Permafrost]], A [[Keg of Vox Tail Ale]], and the two(2) [[Rebreather]]s to [[Denken Strongpick]] in [[Ocean of Tears]].
+**** Receive [[Ancient Sword Blade]]
+** [[Ancient Blade]]
+*** Kill [[Queen Velazul Di`zok]] in [[Chardok]] and loot [[Ancient Blade]]
 
 * '''The Red Scabbard'''
 ** Hail [[Kargek Redblade]] and get [[Wax Sealed Note]] by saying "what favor" 
@@ -380,9 +386,9 @@ You say, 'I have an Unjeweled Dragon Head Hilt.'
 
 As originally instructed, place the Ancient Sword Blade, Ancient Blade, Finely Crafted Dragon Head Hilt and the Jeweled Dragon Head Hilt into the Red Scabbard to receive your rewards. 
 
-'''Combining Items'''
+<s>'''Combining Items'''
 
-Combining the Jagged Blade of War in the Red Scabbard splits it into the Blade of Strategy and the Blade of Tactics. Combine the two blades in the Red Scabbard to get the two-handed version again.
+Combining the Jagged Blade of War in the Red Scabbard splits it into the Blade of Strategy and the Blade of Tactics. Combine the two blades in the Red Scabbard to get the two-handed version again. </s>
 
 [[Category:Quests]]
 [[Category:East Freeport]]

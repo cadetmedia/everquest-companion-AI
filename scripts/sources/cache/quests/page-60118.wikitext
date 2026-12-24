@@ -1,24 +1,78 @@
 {{Classic Era}}
 
-[[File:item_sealed_letter.png|200px|thumb|'''sealed letter''']]
-
 <onlyinclude>{{Itempage
-|notes       = {{Item Lore|Note For Emil Parsin}}
-|itemname = Sealed Letter
-|lucy_img_ID = 
+|notes       = '''Note:''' There are lots of different items called a "Sealed Letter", take care!
+
+They can be [[Identify|identified]] to determine which you have and what it is used for.
+|itemname    = Sealed Letter
+|lucy_img_ID = 682
 |statsblock  = 
-No Trade, Quest<br>
-WT: 0  Size: TINY<br>
-Class: None<br>
-Race: None<br>
+MAGIC ITEM, Lore Equipped, No Trade<br>
+WT: 0.0  Size: TINY<br>
+Class: ALL<br>
+Race: ALL<br>
+|dropsfrom = 
+
+[[Nektulos Forest]]
+
+* [[orc runner]]
+
+[[Western Wastes]]
+
+* [[Shardwing Courier]] ("Sealed Letter to Wenglawks")
+
+[[Highpass Hold]]
+
+* [[Malik Zaren]] ("ID 12270")
+
+[[Greater Faydark]]
+
+* [[orc runner]] ("Letter To King Naythox Thex")
+
+[[Everfrost Peaks]]
+
+* [[Eichvul]] ("Note from House X`Lottl")
+
+Others
+
+[[Freeport]]
+
+* [[Hollish Tnoops]]
+
 |relatedquests = 
 
-* [[Peacekeeper Staff]]
+* [[The Waylaid Courier]] ("ID 12270")
+* [[Crude Stein Quest]] ("Letter To King Naythox Thex")
+* [[Orc Runner (Kelethin)]] ("Letter To King Naythox Thex")
+* [[Orc Runner (Felwithe)]] ("Letter To King Naythox Thex")
+* [[Wenglawks The Traitor]] ("Sealed Letter to Wenglawks")
+* [[Teir`Dal Courier]]
+* [[Hogcaller's Inn]]
+* [[Cold Iron]] ("Note from House X`Lottl")
+* [[Peacekeeper Staff Quest]] ("Note for Emil Parsin") ''(Note the last name spelling error)''
+
+|bookcontents = 
+
+'''Letter To King Naythox Thex:'''
+
+King Naythox Thex, Continue with your plans to exile the inept Ogres. Emperor Crush has agreed to aid us in our wars. He will require the help of the Indigo Brotherhood to rid him of the traitorous Deathfist Clan of Orcs in the Eastern Antonican region. We shall also continue our supply of arcane knowledge to their agent in Freeport. Ambassador D'Vinn Crushbone Region
+
+'''Note from House X`Lottl:'''
+
+The seal is pressed with the mark of house X`Lottl, second House of Neriak. However, the note appears to be blank.
+
+'''Note for Emil Parsin'''
+
+Hail [[Emil Parsini]], I have sent this new member of the Temple of Light to retrieve our delivery of the Peacekeeper Staff.
+Please see that the staff is given to this member. [[Lumi Stergnon]]
 
 }}</onlyinclude>
 
 
-[[Category:Quests]]
-[[Category:Erudin]]
-[[Category:Cleric Quests]]
-[[Category:Paladin Quests]]
+[[Category:Western Wastes]]
+[[Category:Highpass Hold]]
+[[Category:Greater Faydark]]
+[[Category:Nektulos Forest]]
+
+[[Category:Quest Items]]
+[[Category:Everfrost Peaks]]

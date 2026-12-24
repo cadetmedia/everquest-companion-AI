@@ -34,4 +34,18 @@ Note: [[Riotous Health]] provides 10 more stamina.
 
 * Kunark Level 50+ Mob Drop
 
+[[Chardok]]
+* [[A Di`Zok Cryptmaster]]
+
+[[Old Sebilis]]
+* [[Myconid Warrior]]
+* [[Sebilite Juggernaut]]
+* [[Skeletal harbinger]]
+
+[[Plane of Sky]]
+* [[A windrider drake]]
+* [[Bzzzt]]
+* [[Heart harpie]]
+* [[Keeper of Souls]]
+
 }}

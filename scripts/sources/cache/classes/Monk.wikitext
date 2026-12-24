@@ -63,6 +63,10 @@ Monks get little choice of religion. Iksars must choose Cazic-Thule.  Humans hav
 
 Your choice of religion will determine your starting city: agnostic Monks begin in Qeynos, while Monks who follow Quellious will start in Freeport.  Also Quellious worshippers can use a (''very limited'') extra set of equipment that agnostics can't: {{Class And Religion Gear Search|Monk|Quellious}}.  The two best such items are {{:Idol of Quellious}} and {{:Imbued Platinum Topaz Necklace}}, and neither is very good for Monks, so this gear is largely meaningless.
 
+
+== Resist Bonuses ==
+Monks have a Fire Resist bonus of up to +14, and Disease Resist and Poison Resist bonuses of up to +5 each.
+
 = Monk AAs =
 All AAs are available at [[Alternate Advancement]], the class AAs listed here are updated automatically from there.
 {{#lsth:Alternate Advancement|Monk Class AAs}}
@@ -527,6 +531,19 @@ Unsure if weight limits exist on Legends. They were as follows:
 | Level 60
 | 24.9
 |-
+|}
+
+= Reincarnation =
+Monk reincarnation has 3 ranks, gained through the [[Reincarnation System]]. Rank 3 grants both the passive and the activated ability. The activated ability has a 2 minute cooldown, shared with other reincarnation abilities.
+
+{| class="wikitable"
+! Rank !! Passive !! Activated ability
+|-
+| 1 || +2% dodge chance || None
+|-
+| 2 || +4% dodge chance || None
+|-
+| 3 || +6% dodge chance || '''Perfect Self''': Cures all detrimental effects and heals 50% of maximum hit points.
 |}
 
 = Monk-Specific Quests =

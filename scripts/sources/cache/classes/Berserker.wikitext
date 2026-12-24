@@ -55,6 +55,10 @@ This section should be deleted
 
 Prioritize Strength and Stamina, with Dexterity also worth considering depending on gearing goals
 
+
+== Resist Bonuses ==
+Berserkers have a Magic Resist bonus that grows by +1 every 2 levels.
+
 = Berserker AAs =
 All AAs are available at [[Alternate Advancement]], the class AAs listed here are updated automatically from there.
 {{#lsth:Alternate Advancement|Berserker Class AAs}}
@@ -226,6 +230,19 @@ Berserkers rely on aggressive offensive disciplines and abilities to maximize da
 |-
 | Berserker Stance
 | {{#section:Stances & Invocations|Berserker}}
+|}
+
+= Reincarnation =
+Berserker reincarnation has 3 ranks, gained through the [[Reincarnation System]]. Rank 3 grants both the passive and the activated ability. The activated ability has a 2 minute cooldown, shared with other reincarnation abilities.
+
+{| class="wikitable"
+! Rank !! Passive !! Activated ability
+|-
+| 1 || -3% endurance costs || None
+|-
+| 2 || -6% endurance costs || None
+|-
+| 3 || -9% endurance costs || '''Blood Scar''': Grants a Blood Rune equal to 66% of your missing hit points, replacing any existing Blood Rune. This can exceed your Blood Rune cap, but you gain no further Blood Runes until you fall back below it.
 |}
 
 = Berserker-Specific Quests =

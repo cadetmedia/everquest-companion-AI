@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-01T17:29:52.546Z",
+ "updatedAt": "2026-12-24T03:20:35.771Z",
  "redirects": [
   {
    "from": "1 Hand Blunt",
@@ -8,6 +8,14 @@
   {
    "from": "1 Hand Slashing",
    "to": "Skill 1H Slash"
+  },
+  {
+   "from": "10 Dose Ethiras Poison Antidote",
+   "to": "10 Dose Ethira's Poison Antidote"
+  },
+  {
+   "from": "10 Dose Kithars Disease Treatment",
+   "to": "10 Dose Kithar's Disease Treatment"
   },
   {
    "from": "1h blunt",
@@ -219,7 +227,7 @@
   },
   {
    "from": "A chardoki golem",
-   "to": "A Chardoki Golem"
+   "to": ":A Chardoki Golem"
   },
   {
    "from": "A chasm minotaur",
@@ -263,11 +271,11 @@
   },
   {
    "from": "A chokidai mangler",
-   "to": "A Chokidai Mangler"
+   "to": ":A Chokidai Mangler"
   },
   {
    "from": "A chokidai sunderfiend",
-   "to": "A Chokidai Sunderfiend"
+   "to": ":A Chokidai Sunderfiend"
   },
   {
    "from": "A chromadrac",
@@ -587,39 +595,39 @@
   },
   {
    "from": "A Di'Zok Captain",
-   "to": "A Di`Zok Captain"
+   "to": ":A Di`Zok Captain"
   },
   {
    "from": "A Di'Zok Cryptmaster",
-   "to": "A Di`Zok Cryptmaster"
+   "to": ":A Di`Zok Cryptmaster"
   },
   {
    "from": "A Di'Zok Dragoon",
-   "to": "A Di`Zok Dragoon"
+   "to": ":A Di`Zok Dragoon"
   },
   {
    "from": "A Di'zok Herbalist",
-   "to": "A Di`zok Herbalist"
+   "to": ":A Di`zok Herbalist"
   },
   {
    "from": "A Di'zok Librarian",
-   "to": "A Di`zok Librarian"
+   "to": ":A Di`zok Librarian"
   },
   {
    "from": "A Di'zok recruit",
-   "to": "A Di`zok Recruit"
+   "to": ":A Di`zok Recruit"
   },
   {
    "from": "A Di'zok Recruit",
-   "to": "A Di`zok Recruit"
+   "to": ":A Di`zok Recruit"
   },
   {
    "from": "A Di'zok Underling",
-   "to": "A Di`zok Underling"
+   "to": ":A Di`zok Underling"
   },
   {
    "from": "A Di`zok recruit",
-   "to": "A Di`zok Recruit"
+   "to": ":A Di`zok Recruit"
   },
   {
    "from": "A drachnid recluse",
@@ -823,7 +831,7 @@
   },
   {
    "from": "A faerie guard",
-   "to": "A Faerie Guard"
+   "to": ":A Faerie Guard (Lesser Faydark)"
   },
   {
    "from": "A faerie maiden",
@@ -1094,6 +1102,14 @@
    "to": "A Froglok Ton Warrior"
   },
   {
+   "from": "A froglok ton warrior (Kunark)",
+   "to": "froglok ton warrior"
+  },
+  {
+   "from": "A froglok ton warrior (Upper Guk)",
+   "to": "a Froglok Ton Warrior"
+  },
+  {
    "from": "A froglok tonta knight",
    "to": "A Froglok Tonta Knight"
   },
@@ -1108,6 +1124,14 @@
   {
    "from": "A froglok tuk warrior",
    "to": "A Froglok Tuk Warrior"
+  },
+  {
+   "from": "A froglok tuk warrior (Kunark)",
+   "to": "froglok tuk warrior"
+  },
+  {
+   "from": "A froglok tuk warrior (Upper Guk)",
+   "to": "a froglok tuk warrior"
   },
   {
    "from": "A froglok urd shaman",
@@ -1339,7 +1363,7 @@
   },
   {
    "from": "A Glowing Cliff Golem",
-   "to": "A glowing cliff golem"
+   "to": "a glowing cliff golem"
   },
   {
    "from": "A glyphed aegis",
@@ -2547,7 +2571,7 @@
   },
   {
    "from": "A sandwich of foul smelling herbs",
-   "to": "Sandwich of Foul Smelling Herbs"
+   "to": ":Sandwich of Foul Smelling Herbs"
   },
   {
    "from": "A Sandwich of Foul Smelling Herbs",
@@ -2631,11 +2655,11 @@
   },
   {
    "from": "A sarnak myrmidon",
-   "to": "A Sarnak Myrmidon"
+   "to": ":A Sarnak Myrmidon"
   },
   {
    "from": "A Sarnak myrmidon",
-   "to": "A Sarnak Myrmidon"
+   "to": ":A Sarnak Myrmidon"
   },
   {
    "from": "A Sarnak Mystic",
@@ -2643,7 +2667,7 @@
   },
   {
    "from": "A sarnak pitboss",
-   "to": "A Sarnak pitboss"
+   "to": ":A Sarnak pitboss"
   },
   {
    "from": "A Sarnak Pitboss",
@@ -2667,7 +2691,11 @@
   },
   {
    "from": "A sarnak vindicator",
-   "to": "A Sarnak Vindicator"
+   "to": ":A Sarnak Vindicator"
+  },
+  {
+   "from": "A Sarnak War Braid",
+   "to": "Sarnak War Braid"
   },
   {
    "from": "A sarnak warlord",
@@ -2712,6 +2740,10 @@
   {
    "from": "A seafury cyclops",
    "to": "A Seafury Cyclops"
+  },
+  {
+   "from": "A sealed letter",
+   "to": "Sealed Letter"
   },
   {
    "from": "A Sealed List",
@@ -2803,7 +2835,7 @@
   },
   {
    "from": "A Shai'din Soultrapper",
-   "to": "A Shai`din Soultrapper"
+   "to": ":A Shai`din Soultrapper"
   },
   {
    "from": "A shambling cube",
@@ -3062,6 +3094,10 @@
    "to": "A Storm Giant Foreman"
   },
   {
+   "from": "A strategic map of Kithicor",
+   "to": "A Strategic Map of Kithicor"
+  },
+  {
    "from": "A sturdy skeleton",
    "to": "A Sturdy Skeleton"
   },
@@ -3238,8 +3274,12 @@
    "to": "A Velium Stalker"
   },
   {
+   "from": "A Very Large Pelt",
+   "to": "Very Large Pelt"
+  },
+  {
    "from": "A veteran overseer",
-   "to": "A Veteran Overseer"
+   "to": ":A Veteran Overseer"
   },
   {
    "from": "A vile substance",
@@ -3923,7 +3963,7 @@
   },
   {
    "from": "An off duty Accountant",
-   "to": "An Off Duty Accountant"
+   "to": ":An Off Duty Accountant"
   },
   {
    "from": "An ogre guard",
@@ -4130,12 +4170,12 @@
    "to": "Aqua goblin sacrifice"
   },
   {
-   "from": "Arch Duke Latol",
-   "to": "Arch Duke Iatol"
+   "from": "Arch Duke Iatol",
+   "to": "Arch Duke Latol"
   },
   {
    "from": "Arch Inspector Nibi'zi",
-   "to": "Arch Inspector Nibi`zi"
+   "to": ":Arch Inspector Nibi`zi"
   },
   {
    "from": "Arch Mage",
@@ -4148,6 +4188,10 @@
   {
    "from": "Arch magi",
    "to": "The ghoul arch magus"
+  },
+  {
+   "from": "Archeologist Pack",
+   "to": "Archaeologist Pack"
   },
   {
    "from": "Archery",
@@ -4200,6 +4244,10 @@
   {
    "from": "Arreken",
    "to": "Arreken Skyward"
+  },
+  {
+   "from": "Artes",
+   "to": "Stances & Invocations"
   },
   {
    "from": "Articles For Deletion",
@@ -4455,7 +4503,7 @@
   },
   {
    "from": "Battle Master Ska'tu",
-   "to": "Battle Master Ska`tu"
+   "to": ":Battle Master Ska`tu"
   },
   {
    "from": "Battleworn canteen",
@@ -4698,6 +4746,14 @@
    "to": "Berserker's Vambraces"
   },
   {
+   "from": "Bladesman`s Axe",
+   "to": "Berserker's Axe"
+  },
+  {
+   "from": "Bladesman`s Sword",
+   "to": "Bladesman's Sword"
+  },
+  {
    "from": "Blaize The Radiant",
    "to": "Blaize the Radiant"
   },
@@ -4716,6 +4772,10 @@
   {
    "from": "Blighted",
    "to": "Blighted Armor"
+  },
+  {
+   "from": "Blizzent's Fang",
+   "to": "Bllizent's Fang"
   },
   {
    "from": "Block",
@@ -4990,8 +5050,8 @@
    "to": "Broken Disk"
   },
   {
-   "from": "Broken Sacrificial Blade",
-   "to": "Broken Sacrificial Dagger"
+   "from": "Broken Sacrificial Dagger",
+   "to": "Broken Sacrificial Blade"
   },
   {
    "from": "Broken Vine",
@@ -5044,6 +5104,10 @@
   {
    "from": "Brother Z",
    "to": "Brother Zephyl"
+  },
+  {
+   "from": "Brownie brain",
+   "to": "Brownie Brain"
   },
   {
    "from": "Brownie scout",
@@ -5179,7 +5243,7 @@
   },
   {
    "from": "Captain Di'ouz",
-   "to": "Captain Di`ouz"
+   "to": ":Captain Di`ouz"
   },
   {
    "from": "Captain N'Farre",
@@ -5200,6 +5264,10 @@
   {
    "from": "Carrion queen",
    "to": "Carrion Queen"
+  },
+  {
+   "from": "Carved Elm, Silk",
+   "to": "Carved Elm Recurve Bow (Silk)"
   },
   {
    "from": "Castle Mistmoore",
@@ -5342,10 +5410,6 @@
    "to": "Charbone Skeleton"
   },
   {
-   "from": "Chardok",
-   "to": "Chardok (Post-Revamp)"
-  },
-  {
    "from": "Chest Room",
    "to": "Plane of Mischief"
   },
@@ -5399,7 +5463,7 @@
   },
   {
    "from": "Circle of surefall glade",
-   "to": "Circle of Surefall Glade"
+   "to": ":Circle of Surefall Glade"
   },
   {
    "from": "Circle Of Unseen Hands",
@@ -5416,6 +5480,10 @@
   {
    "from": "Circlet of shadows",
    "to": "Circlet of Shadows"
+  },
+  {
+   "from": "Circlet of Shadows",
+   "to": "Circlet of Shadow"
   },
   {
    "from": "Circlet of suffering",
@@ -5882,6 +5950,10 @@
    "to": "Crookstinger (mob)"
   },
   {
+   "from": "Crown Of Elemental Mastery",
+   "to": "Crown of Elemental Mastery"
+  },
+  {
    "from": "Crown of hatred",
    "to": "Crown of Hatred"
   },
@@ -5994,8 +6066,8 @@
    "to": "Cyclops Eye"
   },
   {
-   "from": "DaBashers",
-   "to": "Da Bashers"
+   "from": "Da Bashers",
+   "to": "DaBashers"
   },
   {
    "from": "Dagarn",
@@ -6080,6 +6152,10 @@
   {
    "from": "Dark Runed Armor Quests",
    "to": "Shadowknight Thurgadin Armor Quests"
+  },
+  {
+   "from": "Dark Stained Training Robe",
+   "to": "Dark Stained Training Robe*"
   },
   {
    "from": "Dark-boned Bracelet",
@@ -6219,7 +6295,7 @@
   },
   {
    "from": "Di'zok Escape Staff",
-   "to": "Di`zok Escape Staff"
+   "to": ":Di`zok Escape Staff"
   },
   {
    "from": "Di'zok Signet of Service",
@@ -6366,6 +6442,10 @@
    "to": "Skill Double Attack"
   },
   {
+   "from": "Double recurve velium bow",
+   "to": "Double Recurved Velium Bow"
+  },
+  {
    "from": "Double-bladed Bone Axe",
    "to": "Double-Bladed Bone Axe"
   },
@@ -6422,6 +6502,10 @@
    "to": "Porlos' Fury"
   },
   {
+   "from": "Dragonbone dust",
+   "to": "Dragonbone Dust"
+  },
+  {
    "from": "Dragoon Barber W'Selo",
    "to": "Dragoon Barber W`Selo"
   },
@@ -6448,6 +6532,10 @@
   {
    "from": "Dragoon X'Lottl",
    "to": "Dragoon X`Lottl"
+  },
+  {
+   "from": "Drake lava powder",
+   "to": "Drake Lava Powder"
   },
   {
    "from": "Drake-Hide Leggings",
@@ -6770,6 +6858,10 @@
    "to": "Emerald Dragon Scales"
   },
   {
+   "from": "Emerald palm root",
+   "to": "Emerald Palm Root"
+  },
+  {
    "from": "Emerald Warrior's Items",
    "to": "Emerald Warriors' Items"
   },
@@ -6895,7 +6987,11 @@
   },
   {
    "from": "Engraved velium spear",
-   "to": "Engraved velium spear (duplicate)"
+   "to": "Engraved Velium Spear"
+  },
+  {
+   "from": "Engraved velium spear (duplicate)",
+   "to": "Engraved Velium Spear"
   },
   {
    "from": "Enraged relative",
@@ -6980,6 +7076,14 @@
   {
    "from": "Essence of dol",
    "to": "Essence of Dol"
+  },
+  {
+   "from": "Essence of Gnome (Wormwood)",
+   "to": "Essence of Gnome"
+  },
+  {
+   "from": "Essence of Iksar (Wormwood)",
+   "to": "Essence of Iksar"
   },
   {
    "from": "Essence of moonlight",
@@ -7118,8 +7222,8 @@
    "to": "Faelin Bloodbriar"
   },
   {
-   "from": "Faerie",
-   "to": "Fairie"
+   "from": "Fairie",
+   "to": "Faerie"
   },
   {
    "from": "Familiar: Werewolf",
@@ -7140,10 +7244,6 @@
   {
    "from": "Fardonad Fe'Dhar",
    "to": "Fardonad Fe`Dhar"
-  },
-  {
-   "from": "Farsight Crystal",
-   "to": "A Farsight Crystal"
   },
   {
    "from": "Fashion",
@@ -7379,7 +7479,7 @@
   },
   {
    "from": "Foreman Mirt'akk",
-   "to": "Foreman Mirt`akk"
+   "to": ":Foreman Mirt`akk"
   },
   {
    "from": "Forest Stalker's Armor",
@@ -7586,12 +7686,24 @@
    "to": "Froglok Ton Knight"
   },
   {
-   "from": "Froglok ton warrior",
+   "from": "Froglok ton warrior (Kunark)",
    "to": "Froglok Ton Warrior"
+  },
+  {
+   "from": "Froglok ton warrior (Upper Guk)",
+   "to": "A Froglok Ton Warrior"
   },
   {
    "from": "Froglok tsu shaman",
    "to": "Froglok Tsu Shaman"
+  },
+  {
+   "from": "Froglok tuk warrior (Kunark)",
+   "to": "froglok tuk warrior"
+  },
+  {
+   "from": "Froglok tuk warrior (Upper Guk)",
+   "to": "a froglok tuk warrior"
   },
   {
    "from": "Froglok Urd Shaman",
@@ -7638,6 +7750,10 @@
    "to": "First to engage"
   },
   {
+   "from": "Full Curskin bag",
+   "to": "Full Curskin Bag"
+  },
+  {
    "from": "Full server respawn",
    "to": "Game Mechanics"
   },
@@ -7676,6 +7792,10 @@
   {
    "from": "Fv",
    "to": "Firiona Vie"
+  },
+  {
+   "from": "Gaint Laceless Sandal",
+   "to": "Giant Laceless Sandal"
   },
   {
    "from": "Gale Wolf",
@@ -8034,6 +8154,10 @@
    "to": "Monk Kael Armor Quests"
   },
   {
+   "from": "Gorge moss",
+   "to": "Gorge Moss"
+  },
+  {
    "from": "Gorge of king xorbb",
    "to": "Gorge of King Xorbb"
   },
@@ -8063,7 +8187,7 @@
   },
   {
    "from": "Grand Herbalist Mak'ha",
-   "to": "Grand Herbalist Mak`ha"
+   "to": ":Grand Herbalist Mak`ha"
   },
   {
    "from": "Grand Master's Armor",
@@ -8083,7 +8207,7 @@
   },
   {
    "from": "Grave Master Zo'lun",
-   "to": "Grave Master Zo`lun"
+   "to": ":Grave Master Zo`lun"
   },
   {
    "from": "Grazhak the Berserker",
@@ -8359,7 +8483,7 @@
   },
   {
    "from": "Haggle Baron Dry'dn",
-   "to": "Haggle Baron Dry`dn"
+   "to": ":Haggle Baron Dry`dn"
   },
   {
    "from": "Half Elf",
@@ -8502,6 +8626,10 @@
    "to": "Head of Ghanex Drah"
   },
   {
+   "from": "Head of Ghlonor",
+   "to": "Head of Glohnor"
+  },
+  {
    "from": "Heart of frost",
    "to": "Heart of Frost"
   },
@@ -8639,15 +8767,15 @@
   },
   {
    "from": "History of the Di'zok",
-   "to": "History of the Di`zok"
+   "to": ":History of the Di`zok"
   },
   {
    "from": "History of the Di'Zok",
-   "to": "History of the Di`zok"
+   "to": ":History of the Di`zok"
   },
   {
    "from": "History of the Di`Zok",
-   "to": "History of the Di`zok"
+   "to": ":History of the Di`zok"
   },
   {
    "from": "Hit points",
@@ -8764,6 +8892,10 @@
   {
    "from": "Icepaw kobold",
    "to": "An Icepaw Kobold"
+  },
+  {
+   "from": "Icetooth`s Pelt",
+   "to": "Icetooth's Pelt"
   },
   {
    "from": "Icicle Armor",
@@ -9159,7 +9291,7 @@
   },
   {
    "from": "Interrogator Gi'mok",
-   "to": "Interrogator Gi`mok"
+   "to": ":Interrogator Gi`mok"
   },
   {
    "from": "Intimidation",
@@ -9251,6 +9383,10 @@
   },
   {
    "from": "Jade Chokidai Prod",
+   "to": "Jade Chokidai Prod (nerfed)"
+  },
+  {
+   "from": "Jade Chokidai Prod (Pre-Nerf)",
    "to": "Jade Chokidai Prod (nerfed)"
   },
   {
@@ -9399,7 +9535,7 @@
   },
   {
    "from": "Kennel Master Al'ele",
-   "to": "Kennel Master Al`ele"
+   "to": ":Kennel Master Al`ele"
   },
   {
    "from": "Kerafyrm's Lair",
@@ -9498,6 +9634,10 @@
    "to": "King Tormax (Faction)"
   },
   {
+   "from": "Kiola nut",
+   "to": "Kiola Nut"
+  },
+  {
    "from": "Kiraikuei flesh",
    "to": "Kiraikuei Flesh"
   },
@@ -9550,10 +9690,6 @@
    "to": "Knight of Sathir"
   },
   {
-   "from": "Koada'Dal Blood Doll",
-   "to": "A Koada'Dal Blood Doll"
-  },
-  {
    "from": "Koada`dal Forge",
    "to": "Forge"
   },
@@ -9579,7 +9715,7 @@
   },
   {
    "from": "Korucust's Courier",
-   "to": "Korucust`s Courier"
+   "to": ":Korucust`s Courier"
   },
   {
    "from": "Kozz",
@@ -10426,6 +10562,10 @@
    "to": "Lizard Meat"
   },
   {
+   "from": "Loaf of bread",
+   "to": "Loaf of Bread"
+  },
+  {
    "from": "Loam Encrusted Armor",
    "to": "Loam Encrusted Armor Set"
   },
@@ -10527,7 +10667,7 @@
   },
   {
    "from": "Loremaster Piza'tak",
-   "to": "Loremaster Piza`tak"
+   "to": ":Loremaster Piza`tak"
   },
   {
    "from": "Loremaster Piza'Tak",
@@ -10634,6 +10774,14 @@
    "to": "Maestro of Rancor"
   },
   {
+   "from": "Maestro's Symphony Page 24 bottom",
+   "to": "Maestro's Symphony Page 24 Bottom"
+  },
+  {
+   "from": "Maestro's Symphony Page 24 top",
+   "to": "Maestro's Symphony Page 24 Top"
+  },
+  {
    "from": "MAG",
    "to": "Magician"
   },
@@ -10652,6 +10800,10 @@
   {
    "from": "Mages",
    "to": "Magician"
+  },
+  {
+   "from": "Magi Frinon",
+   "to": "Magus Frinon"
   },
   {
    "from": "Magi P'Tasa",
@@ -10766,10 +10918,6 @@
    "to": "Skill Meditate"
   },
   {
-   "from": "Mana Robe",
-   "to": "Manna Robe"
-  },
-  {
    "from": "Mancatcher Crown",
    "to": "A Mancatcher Crown"
   },
@@ -10788,6 +10936,10 @@
   {
    "from": "Mark of karn",
    "to": "Mark of Karn"
+  },
+  {
+   "from": "Markar's Relocation",
+   "to": "Emerald Jungle Portal"
   },
   {
    "from": "Markar`s Clash",
@@ -10930,6 +11082,10 @@
    "to": "Skill Mend"
   },
   {
+   "from": "Mercenary Assingment",
+   "to": "Mercenary Assignment"
+  },
+  {
    "from": "Merchant junk",
    "to": "Vendor Junk"
   },
@@ -10959,7 +11115,7 @@
   },
   {
    "from": "Metal pipe",
-   "to": "Metal Pipe"
+   "to": ":Metal Pipe"
   },
   {
    "from": "MEZ",
@@ -11286,10 +11442,6 @@
    "to": "Skill Research"
   },
   {
-   "from": "Necromancer Skullcap",
-   "to": "Necromancer Skullcap Quests"
-  },
-  {
    "from": "Necromancer Words",
    "to": "Necromancer Words - X`Ta Tempi"
   },
@@ -11534,6 +11686,10 @@
    "to": "Does Not Exist"
   },
   {
+   "from": "Note for Kanthuk",
+   "to": "Note to Kanthuk"
+  },
+  {
    "from": "Nox spider",
    "to": "Noxious spider"
   },
@@ -11583,7 +11739,7 @@
   },
   {
    "from": "Observer Aq'touz",
-   "to": "Observer Aq`touz"
+   "to": ":Observer Aq`touz"
   },
   {
    "from": "Obsolete Model",
@@ -11684,6 +11840,10 @@
   {
    "from": "Oracle of Ry'Gorr",
    "to": "Oracle of Ry`Gorr"
+  },
+  {
+   "from": "Orange flavored cod",
+   "to": "Orange Flavored Cod"
   },
   {
    "from": "Orb of mastery",
@@ -11791,7 +11951,7 @@
   },
   {
    "from": "Overseer Dal'guur",
-   "to": "Overseer Dal`guur"
+   "to": ":Overseer Dal`guur"
   },
   {
    "from": "Overseer Miklik",
@@ -11803,7 +11963,7 @@
   },
   {
    "from": "Overseer's Signet",
-   "to": "Overseer`s Signet"
+   "to": ":Overseer`s Signet"
   },
   {
    "from": "Overthere",
@@ -11812,6 +11972,10 @@
   {
    "from": "Ovp",
    "to": "Ornate Velium Pendant"
+  },
+  {
+   "from": "Packmasters Lash",
+   "to": "Packmaster's Lash"
   },
   {
    "from": "Page of a Poem",
@@ -11994,6 +12158,10 @@
    "to": "Skill Pick Pocket"
   },
   {
+   "from": "Pickled storm giant",
+   "to": "Pickled Storm Giant"
+  },
+  {
    "from": "Picklock",
    "to": "Lockpicks"
   },
@@ -12080,6 +12248,10 @@
   {
    "from": "Platinum Full Plate",
    "to": "Cultural Tradeskills: Human"
+  },
+  {
+   "from": "Platinum speckled powder",
+   "to": "Platinum Speckled Powder"
   },
   {
    "from": "Play Nice Policies",
@@ -12698,6 +12870,10 @@
    "to": "Bandits"
   },
   {
+   "from": "Raids",
+   "to": ":Category: Raid Encounters"
+  },
+  {
    "from": "Raiment of the chosen",
    "to": "Raiment of the Chosen"
   },
@@ -13314,6 +13490,10 @@
    "to": "Aviaks"
   },
   {
+   "from": "Root (Item)",
+   "to": "A Root"
+  },
+  {
    "from": "Root pot",
    "to": "Bark Potion"
   },
@@ -13466,6 +13646,18 @@
    "to": "Sebilis and Veeshan's Peak Key Quest"
   },
   {
+   "from": "Rune of The Astral",
+   "to": "Rune of the Astral"
+  },
+  {
+   "from": "Rune of The Combine",
+   "to": "Rune of the Combine"
+  },
+  {
+   "from": "Rune of The Cyclone",
+   "to": "Rune of the Cyclone"
+  },
+  {
    "from": "Rune of The Helix",
    "to": "Rune of the Helix"
   },
@@ -13578,6 +13770,10 @@
    "to": "Ry`Gorr Elite Guard"
   },
   {
+   "from": "Ry`Gorr Invasion Plans",
+   "to": "Ry'Gorr Invasion Plans"
+  },
+  {
    "from": "Rygar's Guide to The Hole",
    "to": "Wedar's Guide to The Hole"
   },
@@ -13662,6 +13858,10 @@
    "to": "Scale of Wolf"
   },
   {
+   "from": "Scaled curskin",
+   "to": "Scaled Curskin"
+  },
+  {
    "from": "Scaled Curskins",
    "to": "Curscale Armor Quest"
   },
@@ -13708,6 +13908,10 @@
   {
    "from": "SCDC",
    "to": "Spawn Chance Drop Chance"
+  },
+  {
+   "from": "Scent of Marr",
+   "to": "The Scent of Marr"
   },
   {
    "from": "Scepter of flame",
@@ -13816,6 +14020,14 @@
   {
    "from": "Sense Traps",
    "to": "Skill Sense Traps"
+  },
+  {
+   "from": "Sentient Boots",
+   "to": "Sentient Plate Boots"
+  },
+  {
+   "from": "Sentient Bracers",
+   "to": "Sentient Bracer"
   },
   {
    "from": "Sentry Xyrinn",
@@ -13947,7 +14159,7 @@
   },
   {
    "from": "Shai'din Revenant Bauble",
-   "to": "Shai`din Revenant Bauble"
+   "to": ":Shai`din Revenant Bauble"
   },
   {
    "from": "SHAMAN",
@@ -13996,6 +14208,10 @@
   {
    "from": "Shardwurm matriarch",
    "to": "Shardwurm Matriarch"
+  },
+  {
+   "from": "Shark fillet",
+   "to": "Shark Fillet"
   },
   {
    "from": "Shark Meat (Quest)",
@@ -14064,6 +14280,10 @@
   {
    "from": "Shining Armor",
    "to": "Paladin Kael Armor Quests"
+  },
+  {
+   "from": "Shiny tin bowl",
+   "to": "Shiny Tin Bowl"
   },
   {
    "from": "Shiver-back Hide",
@@ -14330,6 +14550,10 @@
    "to": "Skull of Jhen`Tra"
   },
   {
+   "from": "Skullcrusher of Kragg",
+   "to": "Skullcrusher"
+  },
+  {
    "from": "Skullhelm of krenlek",
    "to": "Skullhelm of Krenlek"
   },
@@ -14356,6 +14580,14 @@
   {
    "from": "Skyfire mountains",
    "to": "Skyfire Mountains"
+  },
+  {
+   "from": "Skyiron Shard",
+   "to": "Shard of Skyiron"
+  },
+  {
+   "from": "Skylron Cudgel of the Arisen",
+   "to": "SkyIron Cudgel of the Arisen"
   },
   {
    "from": "Skyshrine Armor",
@@ -14406,8 +14638,16 @@
    "to": "A slime elemental"
   },
   {
+   "from": "Sloths Healing",
+   "to": "Sloth's Healing"
+  },
+  {
    "from": "Sltw",
    "to": "Swift Like The Wind"
+  },
+  {
+   "from": "Slugs Healing",
+   "to": "Slug's Healing"
   },
   {
    "from": "Sly Summoner's Robe",
@@ -14902,6 +15142,10 @@
    "to": "Rawhide Wristbands"
   },
   {
+   "from": "Small Reinforced Coak",
+   "to": "Small Reinforced Cloak"
+  },
+  {
    "from": "Small Ringmail Armor",
    "to": "Ringmail Armor"
   },
@@ -15030,8 +15274,16 @@
    "to": "Skill Blacksmithing"
   },
   {
+   "from": "Smoke Base Mold",
+   "to": "Smoker Base Mold"
+  },
+  {
    "from": "SMR",
    "to": "Shining Metallic Robes"
+  },
+  {
+   "from": "Snails Healing",
+   "to": "Snail's Healing"
   },
   {
    "from": "Sneak",
@@ -15462,6 +15714,10 @@
    "to": "Staff of the Earthcrafter"
   },
   {
+   "from": "Staff of the Magister",
+   "to": "Staff of The Magister"
+  },
+  {
    "from": "Staff of undead legions",
    "to": "Staff of Undead Legions"
   },
@@ -15495,7 +15751,7 @@
   },
   {
    "from": "Stave of shielding",
-   "to": "Stave of Shielding"
+   "to": ":Stave of Shielding"
   },
   {
    "from": "Steam Elemental",
@@ -15550,12 +15806,24 @@
    "to": "Stonebrunt Mountains"
   },
   {
+   "from": "Storm Giant Steaks",
+   "to": "Storm Giant Steak"
+  },
+  {
    "from": "Stormguard Forge",
    "to": "Forge"
   },
   {
    "from": "STR",
    "to": "Statistics"
+  },
+  {
+   "from": "Straeven's Head",
+   "to": "Streaven's Head"
+  },
+  {
+   "from": "Strategic Map of Kithicor",
+   "to": "A Strategic Map of Kithicor"
   },
   {
    "from": "Strategy",
@@ -15762,6 +16030,10 @@
    "to": "Talisman of the Rhino"
   },
   {
+   "from": "Tanik's Note",
+   "to": "Tanik's note"
+  },
+  {
    "from": "Tanned Splitpaw Skin",
    "to": "Tanned Split Paw Skin"
   },
@@ -15906,12 +16178,20 @@
    "to": "Cultural Tradeskills: Dark Elf"
   },
   {
+   "from": "Teir`Dal Arcane Insignia",
+   "to": "Tier'Dal Arcane Insignia"
+  },
+  {
    "from": "Teir`Dal Chainmail",
    "to": "Cultural Tradeskills: Dark Elf"
   },
   {
    "from": "Teir`dal Forge",
    "to": "Forge"
+  },
+  {
+   "from": "Teir`Dal Priest Insignia",
+   "to": "Tier'Dal Priest Insignia"
   },
   {
    "from": "Teir`dal sai",
@@ -16018,6 +16298,10 @@
    "to": "The Froglok Warden"
   },
   {
+   "from": "The Gardens of Sebilis",
+   "to": "An Emerald"
+  },
+  {
    "from": "The ghoul arch magus",
    "to": "The ghoul arch magi"
   },
@@ -16106,6 +16390,10 @@
    "to": "Plane of Sky"
   },
   {
+   "from": "The Pools of Sebilis",
+   "to": "A Sapphire"
+  },
+  {
    "from": "The Qeynos Aqueduct System",
    "to": "Qeynos Aqueducts"
   },
@@ -16124,6 +16412,10 @@
   {
    "from": "The Ruins of Old Paineel",
    "to": "The Hole"
+  },
+  {
+   "from": "The Ruins of Sebilis",
+   "to": "Old Sebilis"
   },
   {
    "from": "The scent of marr",
@@ -16318,8 +16610,16 @@
    "to": "Tiny Miller"
   },
   {
+   "from": "Tiny collar",
+   "to": "Tiny Collar"
+  },
+  {
    "from": "Tishan's Discord",
    "to": "Tishan`s Discord"
+  },
+  {
+   "from": "Tishan's Relocation",
+   "to": "Skyfire Mountains Portal"
   },
   {
    "from": "Titanium client",
@@ -16414,6 +16714,10 @@
    "to": "Torrent of Poison"
   },
   {
+   "from": "Tortoises Healing",
+   "to": "Tortoise's Healing"
+  },
+  {
    "from": "Totem fiendling",
    "to": "Totem Fiendling"
   },
@@ -16492,6 +16796,10 @@
   {
    "from": "Treasure Hunter's Satchel",
    "to": "Treasure Hunter`s Satchel"
+  },
+  {
+   "from": "Treatise on The Summoner Arte",
+   "to": "Treatise on the Summoner Arte"
   },
   {
    "from": "Tribunal",
@@ -16778,6 +17086,10 @@
    "to": "Varsoon the Undying"
   },
   {
+   "from": "Vastly Deep Ale",
+   "to": "Vasty Deep Ale"
+  },
+  {
    "from": "Velious",
    "to": "Zones"
   },
@@ -16804,6 +17116,10 @@
   {
    "from": "Velishoul's Tome Pg.17",
    "to": "Velishoul's Tome Pg. 17"
+  },
+  {
+   "from": "Velishoul's Tome Pg.43",
+   "to": "Velishoul's Tome Pg. 43"
   },
   {
    "from": "Velishoul's Tome Pg.76",
@@ -17139,7 +17455,7 @@
   },
   {
    "from": "Watch Captain Hir'roul",
-   "to": "Watch Captain Hir`roul"
+   "to": ":Watch Captain Hir`roul"
   },
   {
    "from": "Watch sergeant deraekk",
@@ -17151,7 +17467,7 @@
   },
   {
    "from": "Watch Sergeant Riz'oul",
-   "to": "Watch Sergeant Riz`oul"
+   "to": ":Watch Sergeant Riz`oul"
   },
   {
    "from": "Watcman Ymmedlor",
@@ -17182,6 +17498,10 @@
    "to": "Leatherfoot Raider Skullcap"
   },
   {
+   "from": "Wedding Cake Slices",
+   "to": "Wedding Cake Slice"
+  },
+  {
    "from": "Weight",
    "to": "Statistics"
   },
@@ -17196,6 +17516,10 @@
   {
    "from": "Weighted Axe",
    "to": "A Weighted Axe"
+  },
+  {
+   "from": "Welgaz",
+   "to": "an injured traveller"
   },
   {
    "from": "Well Balanced Long Sword",
@@ -17350,6 +17674,14 @@
    "to": "Wind of Tishanian"
   },
   {
+   "from": "Wind of the North",
+   "to": "Circle of Skyfire Mountains"
+  },
+  {
+   "from": "Wind of the South",
+   "to": "Circle of the Emerald Jungle"
+  },
+  {
    "from": "Windraider's Belt",
    "to": "Windraider`s Belt"
   },
@@ -17438,6 +17770,10 @@
    "to": "Woodsman's Staff"
   },
   {
+   "from": "Woolie Spider Crunchies",
+   "to": "Wooly Spider Crunchies"
+  },
+  {
    "from": "Wooly fungus",
    "to": "Wooly Fungus"
   },
@@ -17478,6 +17814,10 @@
    "to": "Words of Imitation"
   },
   {
+   "from": "Words of Magi'kot",
+   "to": "Words of Magi`kot"
+  },
+  {
    "from": "Words of mistbreath",
    "to": "Words of Mistbreath"
   },
@@ -17488,6 +17828,18 @@
   {
    "from": "Words of Rev",
    "to": "Words of Reviviscence"
+  },
+  {
+   "from": "Words of The Extinct",
+   "to": "Words of the Extinct"
+  },
+  {
+   "from": "Words of The Psyche",
+   "to": "Words of the Psyche"
+  },
+  {
+   "from": "Words of The Spoken",
+   "to": "Words of the Spoken"
   },
   {
    "from": "Wort pot",
@@ -17535,7 +17887,7 @@
   },
   {
    "from": "Writ of Di'zok",
-   "to": "Writ of Di`zok"
+   "to": ":Writ of Di`zok"
   },
   {
    "from": "WT",
@@ -17551,7 +17903,7 @@
   },
   {
    "from": "Wu's Fighting Armor",
-   "to": "Wu's Fighting Armor Set"
+   "to": ":Wu's Fighting Armor Set"
   },
   {
    "from": "Wu's Fighting Set",

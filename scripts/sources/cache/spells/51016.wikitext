@@ -48,9 +48,16 @@
 [[Old Sebilis]]
 * [[Sebilite protector]]
 * [[Trakanon]]
+* [[Sebilite Juggernaut]]
 
 [[The Overthere]]
 * [[a cliff golem]]
+
+[[Plane of Sky]]
+* [[A windrider drake]]
+* [[An avenging gazer]]
+* [[Keeper of Souls]]
+
 | TableLocations = 50+ Mobs
 | TableEra = {{{TableEra|Kunark}}}
 
