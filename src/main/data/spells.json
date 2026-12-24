@@ -1,8 +1,8 @@
 {
-  "scrapedAt": "2026-11-01T17:29:52.542Z",
+  "scrapedAt": "2026-12-24T03:20:35.763Z",
   "schema": 3,
-  "count": 2024,
-  "withEffects": 2019,
+  "count": 2126,
+  "withEffects": 2115,
   "spells": [
     {
       "name": "Aanya's Animation",
@@ -133,14 +133,14 @@
       "eraTag": "Kunark",
       "durationText": "Instant",
       "durationMs": null,
-      "castTimeMs": 7000,
+      "castTimeMs": 5000,
       "recastMs": 10000,
       "targetType": "Self",
       "spellType": "Beneficial",
       "classes": "* Wizard - Level 52",
       "msgCastOnOther": "Someone fades away.",
       "illusion": false,
-      "mana": 600,
+      "mana": 100,
       "effects": [
         "Evacuate to -1,-1,-1 in same zone"
       ]
@@ -451,6 +451,25 @@
       ]
     },
     {
+      "name": "Affliction Haste III",
+      "durationText": "2:24:00 (3:36:00)",
+      "durationMs": 8640000,
+      "castTimeMs": 0,
+      "targetType": "Self",
+      "spellType": "Beneficial",
+      "classes": "No eligible class",
+      "illusion": false,
+      "effects": [
+        "Increase Spell Haste by 33%",
+        "Limit Max Level: 60 (lose 5% per level after)",
+        "Limit Min Duration: 30s",
+        "Limit Min Casting Time: 2s",
+        "Limit Type: Detrimental",
+        "Limit Effect: Current HP",
+        "Limit Type: Exclude Combat Skills"
+      ]
+    },
+    {
       "name": "Agility",
       "eraTag": "Classic",
       "durationText": "63 minutes",
@@ -488,7 +507,28 @@
       "instrumentEnhanced": "Required"
     },
     {
+      "name": "Aid of Khurenz",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 3750,
+      "recastMs": 1500,
+      "targetType": "Pet",
+      "spellType": "Beneficial",
+      "classes": "* Beastlord - Level 52",
+      "msgCastOnOther": "feels much better.",
+      "illusion": false,
+      "mana": 293,
+      "effects": [
+        "Increase Hitpoints by 1,044",
+        "Cure Disease: 16 counters",
+        "Cure Poison: 16 counters",
+        "Cure Curse: 16 counters"
+      ]
+    },
+    {
       "name": "Air Elemental Attack",
+      "eraTag": "Classic",
       "durationText": "Instant",
       "durationMs": null,
       "castTimeMs": 0,
@@ -992,6 +1032,24 @@
       ]
     },
     {
+      "name": "Aria of Innocence",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 3000,
+      "recastMs": 0,
+      "targetType": "Friendly",
+      "spellType": "Beneficial",
+      "classes": "* Bard - Level 52",
+      "msgCastOnYou": "The notes tear the curse away from your soul.",
+      "msgCastOnOther": "is surrounded in an aura of innocence.",
+      "illusion": false,
+      "mana": 0,
+      "effects": [
+        "Cure Curse: 2 counters"
+      ]
+    },
+    {
       "name": "Armor of Faith",
       "eraTag": "Classic",
       "durationText": "1 hour 3 minutes",
@@ -1110,8 +1168,8 @@
     {
       "name": "Assiduous Vision",
       "eraTag": "Classic",
-      "durationText": "150 Min",
-      "durationMs": 9000000,
+      "durationText": "165 Min",
+      "durationMs": 9900000,
       "castTimeMs": 6000,
       "recastMs": 12000,
       "targetType": "Single Friendly (or Self)",
@@ -1166,7 +1224,8 @@
       "illusion": false,
       "mana": 125,
       "effects": [
-        "Decrease Movement Speed by 60%"
+        "Decrease Movement Speed by 60%",
+        "Hits up to 30 targets"
       ]
     },
     {
@@ -1361,6 +1420,24 @@
       "effects": [
         "Increase AGI by 3 (L1) to 25 (L12)",
         "Increase Fire Resist by 3 (L1) to 25 (L12)"
+      ]
+    },
+    {
+      "name": "Aura of Elemental Mastery",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 0,
+      "recastMs": 0,
+      "targetType": "Single",
+      "spellType": "Beneficial",
+      "classes": "This spell is cast by NPCs only.",
+      "msgCastOnOther": "Someone begins to radiate with an aura of Elemental Mastery.",
+      "illusion": false,
+      "mana": 0,
+      "effects": [
+        "Increase Damage Shield by 2 (L1) to 56 (L55)",
+        "Increase Fire Resist by 5"
       ]
     },
     {
@@ -1575,10 +1652,27 @@
       ]
     },
     {
+      "name": "Bandolier of Luclin",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 4000,
+      "recastMs": 1500,
+      "targetType": "Self",
+      "spellType": "Beneficial",
+      "classes": "* Magician - Level 54",
+      "illusion": false,
+      "mana": 60,
+      "effects": [
+        "Bandolier of Luclin",
+        "Summoned: Knife of Luclin (×100)"
+      ]
+    },
+    {
       "name": "Bane of Nife",
       "durationText": "7 ticks",
       "durationMs": 42000,
-      "castTimeMs": 5000,
+      "castTimeMs": 3000,
       "recastMs": 2250,
       "targetType": "Single",
       "spellType": "Detrimental",
@@ -1587,7 +1681,7 @@
       "msgCastOnOther": "Someone 's veins have been filled with deadly poison.",
       "msgWearsOff": "The poison has run its course.",
       "illusion": false,
-      "mana": 425,
+      "mana": 860,
       "effects": [
         "Increase Poison Counter by 10",
         "Decrease HP when cast by 150",
@@ -1792,6 +1886,24 @@
       ]
     },
     {
+      "name": "Battlecry of the Vah Shir",
+      "eraTag": "Kunark",
+      "durationText": "18 Sec",
+      "durationMs": 18000,
+      "castTimeMs": 3000,
+      "recastMs": 0,
+      "targetType": "Group",
+      "spellType": "Beneficial",
+      "classes": "* Bard - Level 52",
+      "msgCastOnYou": "Your attacks accelerate.",
+      "msgWearsOff": "The acceleration fades.",
+      "illusion": false,
+      "mana": 0,
+      "effects": [
+        "Increase AttackSpeedMax by 15"
+      ]
+    },
+    {
       "name": "Bedlam",
       "durationText": "6.8 minutes @L58 to 7.0 minutes @L60",
       "durationMs": 420000,
@@ -1932,6 +2044,25 @@
       "mana": 170,
       "effects": [
         "Charm up to level 46"
+      ]
+    },
+    {
+      "name": "Beguiling Visage",
+      "eraTag": "Kunark",
+      "durationText": "24 Sec",
+      "durationMs": 24000,
+      "castTimeMs": 1000,
+      "recastMs": 300000,
+      "targetType": "Self",
+      "spellType": "Beneficial",
+      "classes": "* Enchanter - Level 54",
+      "msgCastOnYou": "You take on a beguiling visage.",
+      "msgCastOnOther": "takes on a beguiling visage.",
+      "msgWearsOff": "The beguiling visage fades.",
+      "illusion": false,
+      "mana": 250,
+      "effects": [
+        "Decrease Hate by 50"
       ]
     },
     {
@@ -2377,6 +2508,49 @@
       ]
     },
     {
+      "name": "Blessed Armor of the Risen",
+      "eraTag": "Kunark",
+      "durationText": "Permanent",
+      "durationMs": null,
+      "castTimeMs": 4500,
+      "recastMs": 1500,
+      "targetType": "Self",
+      "spellType": "Beneficial",
+      "classes": "* Cleric - Level 58",
+      "msgCastOnYou": "You feel protected.",
+      "msgCastOnOther": "looks protected.",
+      "msgWearsOff": "Your protection fades.",
+      "illusion": false,
+      "mana": 275,
+      "effects": [
+        "Increase Max Hitpoints by 285",
+        "Increase AC by 25",
+        "Increase Hitpoints by 285",
+        "Increase Mana by 6 per tick"
+      ]
+    },
+    {
+      "name": "Blessing of Aegolism",
+      "eraTag": "Kunark",
+      "durationText": "150 Min",
+      "durationMs": 9000000,
+      "castTimeMs": 24000,
+      "recastMs": 1500,
+      "targetType": "Group",
+      "spellType": "Beneficial",
+      "classes": "* Cleric - Level 60",
+      "msgCastOnYou": "You are filled with the power of Aegolism.",
+      "msgCastOnOther": "'s eye gleams with the power of Aegolism.",
+      "msgWearsOff": "Your aegolism fades.",
+      "illusion": false,
+      "mana": 2000,
+      "effects": [
+        "Increase Max Hitpoints by 1,150",
+        "Increase Hitpoints by 1,150",
+        "Increase AC by 50"
+      ]
+    },
+    {
       "name": "Blessing of Faith",
       "durationText": "40:00",
       "durationMs": 2400000,
@@ -2727,7 +2901,7 @@
       "recastMs": 1500,
       "targetType": "Single",
       "spellType": "Detrimental",
-      "classes": "* Shaman - Level 44",
+      "classes": "* Shaman - Level 44 * Beastlord - Level 59",
       "msgCastOnYou": "You stagger as spirits of frost slam against you.",
       "msgCastOnOther": "Someone staggers as spirits of frost slam against them.",
       "illusion": false,
@@ -2795,6 +2969,24 @@
       ]
     },
     {
+      "name": "Blood of Hate",
+      "durationText": "0:36 (6 ticks total)",
+      "durationMs": 36000,
+      "castTimeMs": 2000,
+      "recastMs": 1000,
+      "targetType": "Single",
+      "spellType": "Detrimental",
+      "classes": "* Shadowknight - Level 63",
+      "msgCastOnYou": "Hatred burns your veins.",
+      "msgCastOnOther": "Soandso's blood is seared with hatred.",
+      "msgWearsOff": "Your blood cools.",
+      "illusion": false,
+      "mana": 330,
+      "effects": [
+        "Decreases Health by 156 per tick"
+      ]
+    },
+    {
       "name": "Blood of Pain",
       "eraTag": "Classic",
       "durationText": "36 Sec",
@@ -2810,7 +3002,7 @@
       "illusion": false,
       "mana": 172,
       "effects": [
-        "Decrease Hitpoints by 56 (L41) to 65 (L50) per tick"
+        "Decrease Hitpoints by 56 (L41) to 68 (L53) per tick"
       ]
     },
     {
@@ -2987,7 +3179,7 @@
       "durationText": "6.3 minutes @L53 to 7.0 minutes @L60",
       "durationMs": 420000,
       "castTimeMs": 4000,
-      "recastMs": 0,
+      "recastMs": 1500,
       "targetType": "Single",
       "spellType": "Detrimental",
       "classes": "* Enchanter - Level 53",
@@ -3035,6 +3227,26 @@
       ]
     },
     {
+      "name": "Bond of the Wild",
+      "eraTag": "Kunark",
+      "durationText": "60 Min",
+      "durationMs": 3600000,
+      "castTimeMs": 6500,
+      "recastMs": 1500,
+      "targetType": "Pet",
+      "spellType": "Beneficial",
+      "classes": "* Beastlord - Level 52",
+      "msgCastOnOther": "growls with savage fury.",
+      "illusion": false,
+      "mana": 450,
+      "effects": [
+        "Increase Strength by 51 (L52) to 52 (L55)",
+        "Increase Attack Speed by 60%",
+        "Increase ATK by 25",
+        "Increase AC by 11"
+      ]
+    },
+    {
       "name": "Bonds of Force",
       "eraTag": "Classic",
       "durationText": "2 Min",
@@ -3069,7 +3281,8 @@
       "illusion": false,
       "mana": 115,
       "effects": [
-        "Decrease Movement Speed by 65%"
+        "Decrease Movement Speed by 65%",
+        "Hits up to 30 targets"
       ]
     },
     {
@@ -3297,7 +3510,7 @@
       "msgCastOnYou": "You are slammed by an intense gust of wind.",
       "msgCastOnOther": "Someone is slammed by an intense gust of wind.",
       "illusion": false,
-      "mana": 250,
+      "mana": 180,
       "effects": [
         "Decrease Hitpoints by 772 (L56) to 812 (L60)",
         "Stun for 0.0 seconds"
@@ -3317,7 +3530,7 @@
       "msgCastOnOther": "Someone is immolated by blazing flames.",
       "msgWearsOff": "The flames die down.",
       "illusion": false,
-      "mana": 250,
+      "mana": 157,
       "effects": [
         "Decrease AC by 20 (L55)",
         "Decrease Hitpoints by 92 per tick",
@@ -4679,14 +4892,15 @@
       "illusion": false,
       "mana": 123,
       "effects": [
-        "Decrease Hitpoints by 90 (L24) to 101 (L30)"
+        "Decrease Hitpoints by 90 (L24) to 101 (L30)",
+        "Hits up to 8 targets"
       ]
     },
     {
       "name": "Cast Sight",
       "eraTag": "Classic",
-      "durationText": "150 Min",
-      "durationMs": 9000000,
+      "durationText": "165 Min",
+      "durationMs": 9900000,
       "castTimeMs": 4000,
       "recastMs": 5000,
       "targetType": "Single",
@@ -4883,7 +5097,7 @@
       "illusion": false,
       "mana": 245,
       "effects": [
-        "Increase Hitpoints by 262 (L34) to 310 (L50)",
+        "Increase Hitpoints by 262 (L34) to 325 (L55)",
         "Increase Hitpoints between 165 and 190 for two additional ticks."
       ]
     },
@@ -5004,7 +5218,7 @@
       "name": "Cessation of Cor",
       "durationText": "1.0 minute",
       "durationMs": 60000,
-      "castTimeMs": 5000,
+      "castTimeMs": 3000,
       "recastMs": 2250,
       "targetType": "Single",
       "spellType": "Detrimental",
@@ -5013,7 +5227,7 @@
       "msgCastOnOther": "Someone 's blood stills within their veins.",
       "msgWearsOff": "Your blood resumes movement.",
       "illusion": false,
-      "mana": 250,
+      "mana": 203,
       "effects": [
         "Increase Disease Counter by 5",
         "Decrease STR by 50",
@@ -5144,7 +5358,7 @@
       "eraTag": "Kunark",
       "durationText": "Instant",
       "durationMs": null,
-      "castTimeMs": 4500,
+      "castTimeMs": 6000,
       "recastMs": 2250,
       "targetType": "Single",
       "spellType": "Detrimental",
@@ -5152,7 +5366,7 @@
       "msgCastOnYou": "You feel your skin ignite and char.",
       "msgCastOnOther": "Someone 's skin ignites and chars.",
       "illusion": false,
-      "mana": 260,
+      "mana": 291,
       "effects": [
         "Decrease Hitpoints by 660 (L52) to 702 (L57)"
       ]
@@ -5390,6 +5604,25 @@
       "instrumentEnhanced": "Yes"
     },
     {
+      "name": "Chorus of Replenishment",
+      "eraTag": "Kunark",
+      "durationText": "12 Sec",
+      "durationMs": 12000,
+      "castTimeMs": 3000,
+      "recastMs": 0,
+      "targetType": "AE Bard",
+      "spellType": "Beneficial",
+      "classes": "* Bard - Level 58",
+      "msgCastOnYou": "You feel replenished.",
+      "msgWearsOff": "The chorus of replenishment fades.",
+      "illusion": false,
+      "mana": 0,
+      "effects": [
+        "Increase Hitpoints by 11 per tick",
+        "Increase Mana by 10 per tick"
+      ]
+    },
+    {
       "name": "Cinda's Charismatic Carillon",
       "durationText": "12 Sec",
       "durationMs": 12000,
@@ -5546,7 +5779,8 @@
       "illusion": false,
       "mana": 175,
       "effects": [
-        "Decrease Hitpoints by 193 (L31) to 216 (L39)"
+        "Decrease Hitpoints by 193 (L31) to 216 (L39)",
+        "Hits up to 4 targets"
       ]
     },
     {
@@ -5677,6 +5911,47 @@
       ]
     },
     {
+      "name": "Circle of Seasons",
+      "eraTag": "Kunark",
+      "durationText": "150 Min",
+      "durationMs": 9000000,
+      "castTimeMs": 7000,
+      "recastMs": 1500,
+      "targetType": "Group",
+      "spellType": "Beneficial",
+      "classes": "* Druid - Level 58",
+      "msgCastOnYou": "You are surrounded by a swirling seasonal haze.",
+      "msgCastOnOther": "is surrounded by a swirling seasonal haze.",
+      "msgWearsOff": "The seasonal haze clears.",
+      "illusion": false,
+      "mana": 400,
+      "effects": [
+        "Increase Fire Resist by 55",
+        "Increase Cold Resist by 55"
+      ]
+    },
+    {
+      "name": "Circle of Skyfire Mountains",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 9000,
+      "recastMs": 2250,
+      "targetType": "Group v1",
+      "spellType": "Beneficial",
+      "classes": "* Druid - Level 39",
+      "msgCastOnOther": "Someone discorporates in a portal of wind.",
+      "msgWearsOff": "You appear in a gust of wind.",
+      "illusion": false,
+      "mana": 300,
+      "effects": [
+        "Evacuate to -3186,2732,-161 in Skyfire Mountains"
+      ],
+      "otherNames": [
+        "Wind of the North"
+      ]
+    },
+    {
       "name": "Circle of South Ro",
       "eraTag": "Classic",
       "durationText": "Instant",
@@ -5776,13 +6051,34 @@
       "recastMs": 12000,
       "targetType": "Group v1",
       "spellType": "Beneficial",
-      "classes": "* Druid - Level 34",
+      "classes": "* Druid - Level 33",
       "msgCastOnOther": "Someone creates a mystic portal.",
       "msgWearsOff": "The portal shimmers and fades.",
       "illusion": false,
       "mana": 300,
       "effects": [
         "Teleport to 2484,7717,1051 in dreadlands"
+      ]
+    },
+    {
+      "name": "Circle of the Emerald Jungle",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 9000,
+      "recastMs": 2250,
+      "targetType": "Group v1",
+      "spellType": "Beneficial",
+      "classes": "* Druid - Level 37",
+      "msgCastOnOther": "Someone discorporates in a portal of wind.",
+      "msgWearsOff": "You appear in a gust of wind.",
+      "illusion": false,
+      "mana": 300,
+      "effects": [
+        "Evacuate to -3100,3500,-340 in Emerald Jungle"
+      ],
+      "otherNames": [
+        "Wind of the South"
       ]
     },
     {
@@ -5904,7 +6200,7 @@
       "recastMs": 2250,
       "targetType": "Single",
       "spellType": "Beneficial",
-      "classes": "* Enchanter - Level 54",
+      "classes": "* Enchanter - Level 52",
       "msgCastOnYou": "A soft breeze slips through your mind.",
       "msgCastOnOther": "Someone looks very tranquil.",
       "msgWearsOff": "The soft breeze fades.",
@@ -6094,7 +6390,7 @@
     },
     {
       "name": "Cobalt Scar Gate",
-      "eraTag": "Chardok Revamp",
+      "eraTag": "Kunark",
       "durationText": "Instant",
       "durationMs": null,
       "castTimeMs": 7000,
@@ -6340,7 +6636,8 @@
       "illusion": false,
       "mana": 20,
       "effects": [
-        "Stun for 4.0 seconds"
+        "Stun for 4.0 seconds",
+        "Hits up to 8 targets"
       ]
     },
     {
@@ -6397,7 +6694,8 @@
       "mana": 125,
       "effects": [
         "Stun for 8.0 seconds",
-        "Decrease Mana by 100"
+        "Decrease Mana by 100",
+        "Hits up to 8 targets"
       ]
     },
     {
@@ -6433,7 +6731,8 @@
       "illusion": false,
       "mana": 39,
       "effects": [
-        "Decrease Hitpoints by 27 (L8) to 31 (L12)"
+        "Decrease Hitpoints by 27 (L8) to 31 (L12)",
+        "Hits up to 4 targets"
       ]
     },
     {
@@ -6451,7 +6750,8 @@
       "illusion": false,
       "mana": 130,
       "effects": [
-        "Decrease Hitpoints by 128 (L24) to 136 (L28)"
+        "Decrease Hitpoints by 128 (L24) to 136 (L28)",
+        "Hits up to 4 targets"
       ]
     },
     {
@@ -6707,7 +7007,7 @@
     },
     {
       "name": "Conglaciation of Bone",
-      "eraTag": "Chardok Revamp",
+      "eraTag": "Kunark",
       "durationText": "Instant",
       "durationMs": null,
       "castTimeMs": 6000,
@@ -6943,6 +7243,21 @@
       ]
     },
     {
+      "name": "Corruption of Life",
+      "eraTag": "Kunark",
+      "durationText": "2:45:00",
+      "durationMs": 9900000,
+      "castTimeMs": 0,
+      "targetType": "Self",
+      "spellType": "Beneficial",
+      "classes": "No eligible class",
+      "illusion": false,
+      "effects": [
+        "Increase Damage of Lifetap Spells by 50%",
+        "Reduce Healing from other sources to 0"
+      ]
+    },
+    {
       "name": "Counteract Disease",
       "eraTag": "Classic",
       "durationText": "Instant",
@@ -6951,7 +7266,7 @@
       "recastMs": 1500,
       "targetType": "Single Friendly (or Self)",
       "spellType": "Cure",
-      "classes": "* Shaman - Level 22 * Cleric - Level 28 * Druid - Level 28 * Necromancer - Level 36 * Beastlord - Level 45",
+      "classes": "* Shaman - Level 22 * Cleric - Level 28 * Druid - Level 28 * Necromancer - Level 36 * Beastlord - Level 45 * Paladin - Level 56",
       "illusion": false,
       "mana": 50,
       "effects": [
@@ -7607,10 +7922,27 @@
       ]
     },
     {
+      "name": "Decession",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 8000,
+      "recastMs": 10000,
+      "targetType": "Group Member",
+      "spellType": "Beneficial (Group only)",
+      "classes": "* Wizard - Level 56",
+      "msgCastOnOther": "fades away.",
+      "illusion": false,
+      "mana": 650,
+      "effects": [
+        "Teleport target: same"
+      ]
+    },
+    {
       "name": "Deflux",
       "durationText": "Instant",
       "durationMs": null,
-      "castTimeMs": 3000,
+      "castTimeMs": 3200,
       "recastMs": 2250,
       "targetType": "Lifetap",
       "spellType": "Detrimental",
@@ -7618,7 +7950,7 @@
       "msgCastOnYou": "You feel your life force drain away.",
       "msgCastOnOther": "Someone staggers.",
       "illusion": false,
-      "mana": 198,
+      "mana": 299,
       "effects": [
         "Decrease Hitpoints by 310 (L54) to 330 (L58)"
       ]
@@ -7697,15 +8029,15 @@
       "name": "Dementia",
       "durationText": "Instant",
       "durationMs": null,
-      "castTimeMs": 6000,
-      "recastMs": 8000,
+      "castTimeMs": 4500,
+      "recastMs": 1500,
       "targetType": "Single",
       "spellType": "Detrimental",
       "classes": "* Enchanter - Level 54",
       "msgCastOnYou": "Twisted logic warps your mind.",
       "msgCastOnOther": "Someone 's mind warps.",
       "illusion": false,
-      "mana": 250,
+      "mana": 169,
       "effects": [
         "Decrease Hitpoints by 615 (L54) to 675 (L60)",
         "Stun for 0.0 seconds"
@@ -7716,15 +8048,15 @@
       "eraTag": "Velious",
       "durationText": "Instant",
       "durationMs": null,
-      "castTimeMs": 6000,
-      "recastMs": 8000,
+      "castTimeMs": 5500,
+      "recastMs": 1500,
       "targetType": "Single",
       "spellType": "Detrimental",
       "classes": "* Enchanter - Level 58",
       "msgCastOnYou": "Insidious imagery clouds your mind.",
       "msgCastOnOther": "Someone 's mind is clouded by insidious imagery.",
       "illusion": false,
-      "mana": 250,
+      "mana": 239,
       "effects": [
         "Decrease Hitpoints by 775"
       ]
@@ -7737,7 +8069,7 @@
       "recastMs": 2250,
       "targetType": "Self",
       "spellType": "Beneficial",
-      "classes": "* Necromancer - Level 60",
+      "classes": "* Necromancer - Level 56",
       "msgCastOnYou": "You feel the skin peel from your bones.",
       "msgCastOnOther": "Someone 's skin peels away.",
       "msgWearsOff": "Your flesh returns.",
@@ -7747,7 +8079,8 @@
         "Illusion: 60 (Skeleton)",
         "Increase Mana by 31 per tick",
         "Ultravision(1)",
-        "Decrease Hit Points by 48 per tick"
+        "Decrease Hit Points by 48 per tick",
+        "100% chance · Skeletal Form"
       ]
     },
     {
@@ -7768,7 +8101,8 @@
         "Increase Poison Counter by 4",
         "Decrease Hitpoints by 30 per tick",
         "Stun for 0.0 seconds",
-        "Decrease Magic Resist by 15"
+        "Decrease Magic Resist by 15",
+        "Hits up to 8 targets"
       ],
       "instrumentEnhanced": "Yes"
     },
@@ -7787,7 +8121,9 @@
       "mana": 800,
       "effects": [
         "Decrease Hitpoints by 315",
-        "Requires 800 Mana"
+        "Requires 800 Mana",
+        "100% chance · Denon's Desperate Echo",
+        "Hits up to 5 targets"
       ],
       "instrumentEnhanced": "No"
     },
@@ -7824,7 +8160,8 @@
       "illusion": false,
       "mana": 0,
       "effects": [
-        "Decrease Mana by 22 (L35) to 30 (L50)"
+        "Decrease Mana by 22 (L35) to 32 (L55)",
+        "Hits up to 8 targets"
       ],
       "instrumentEnhanced": "Yes"
     },
@@ -7889,7 +8226,7 @@
       "name": "Devouring Darkness",
       "durationText": "1.3 minutes",
       "durationMs": 78000,
-      "castTimeMs": 6000,
+      "castTimeMs": 3000,
       "recastMs": 2250,
       "targetType": "Single",
       "spellType": "Detrimental",
@@ -7913,7 +8250,7 @@
       "recastMs": 1500,
       "targetType": "Single Friendly (or Self)",
       "spellType": "Statistic Buff",
-      "classes": "* Shaman - Level 48",
+      "classes": "* Shaman - Level 48 * Beastlord - Level 57",
       "msgCastOnYou": "You feel dexterous.",
       "msgCastOnOther": "Someone looks dexterous.",
       "msgWearsOff": "Your dexterity fades.",
@@ -8400,7 +8737,7 @@
       "name": "Divine Light",
       "durationText": "Instant",
       "durationMs": null,
-      "castTimeMs": 4500,
+      "castTimeMs": 3750,
       "recastMs": 2250,
       "targetType": "Single",
       "spellType": "Beneficial",
@@ -8408,7 +8745,7 @@
       "msgCastOnYou": "You are bathed in a divine light.",
       "msgCastOnOther": "Someone is bathed in a divine light.",
       "illusion": false,
-      "mana": 350,
+      "mana": 355,
       "effects": [
         "Increase Hitpoints by 880 (L53) to 910 (L56)"
       ]
@@ -8786,6 +9123,17 @@
       ]
     },
     {
+      "name": "Drake Breath",
+      "eraTag": "Classic",
+      "durationMs": null,
+      "castTimeMs": 1000,
+      "recastMs": 18000,
+      "classes": "This spell is cast by NPCs only.",
+      "msgCastOnYou": "Your body is encased in fire.",
+      "msgCastOnOther": "Someone is encased in fire.",
+      "illusion": false
+    },
+    {
       "name": "Draught of Fire",
       "eraTag": "Kunark",
       "durationText": "Instant",
@@ -8798,7 +9146,7 @@
       "msgCastOnYou": "You are caught in a torrent of fire.",
       "msgCastOnOther": "Someone is caught in a torrent of fire.",
       "illusion": false,
-      "mana": 215,
+      "mana": 176,
       "effects": [
         "Decrease Hitpoints by 643 (L51) to 688 (L60)"
       ]
@@ -8816,7 +9164,7 @@
       "msgCastOnYou": "You are caught in a torrent of jagged ice.",
       "msgCastOnOther": "Someone is caught in a torrent of jagged ice.",
       "illusion": false,
-      "mana": 215,
+      "mana": 216,
       "effects": [
         "Decrease Hitpoints by 716 (L57) to 731 (L60)"
       ]
@@ -8834,7 +9182,7 @@
       "msgCastOnYou": "You are caught in a torrent of reckless magic.",
       "msgCastOnOther": "Someone is caught in a torrent of reckless magic.",
       "illusion": false,
-      "mana": 215,
+      "mana": 176,
       "effects": [
         "Decrease Hitpoints by 663 (L55) to 688 (L60)",
         "Stun for 0.0 seconds"
@@ -8858,6 +9206,25 @@
       ]
     },
     {
+      "name": "Dreams of Ayonae",
+      "eraTag": "Kunark",
+      "durationText": "18 Sec",
+      "durationMs": 18000,
+      "castTimeMs": 3000,
+      "recastMs": 0,
+      "targetType": "Single",
+      "spellType": "Detrimental",
+      "classes": "* Bard - Level 58",
+      "msgCastOnYou": "Your thoughts drift into the dreamscape.",
+      "msgCastOnOther": "'s head nods.",
+      "illusion": false,
+      "mana": 0,
+      "effects": [
+        "Mesmerize (up to L57)",
+        "Memory Blur · 30% chance"
+      ]
+    },
+    {
       "name": "Drifting Death",
       "eraTag": "Classic",
       "durationText": "1 minute",
@@ -8873,8 +9240,18 @@
       "illusion": false,
       "mana": 370,
       "effects": [
-        "Decrease Hitpoints by 185 (L40) to 195 (L50) per tick"
+        "Decrease Hitpoints by 185 (L40) to 198 (L53) per tick"
       ]
+    },
+    {
+      "name": "Drolvarg Disguise",
+      "eraTag": "Kunark",
+      "durationMs": null,
+      "castTimeMs": 3000,
+      "msgCastOnYou": "You feel different.",
+      "msgCastOnOther": "Someone's image shimmers.",
+      "msgWearsOff": "Your illusion fades.",
+      "illusion": false
     },
     {
       "name": "Drones of Doom",
@@ -8961,7 +9338,7 @@
       "recastMs": 1500,
       "targetType": "Single",
       "spellType": "Detrimental",
-      "classes": "* Druid - Level 43",
+      "classes": "* Druid - Level 43 * Ranger - Level 59",
       "msgCastOnYou": "Debris smashes against your body.",
       "msgCastOnOther": "'s body is crushed by flying debris.",
       "illusion": false,
@@ -9021,8 +9398,8 @@
       "eraTag": "Kunark",
       "durationText": "Instant",
       "durationMs": null,
-      "castTimeMs": 8000,
-      "recastMs": 24000,
+      "castTimeMs": 3000,
+      "recastMs": 60000,
       "targetType": "Self",
       "spellType": "Beneficial",
       "classes": "* Magician - Level 56",
@@ -9236,6 +9613,23 @@
       ]
     },
     {
+      "name": "Egress I",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 3000,
+      "recastMs": 10000,
+      "targetType": "Self",
+      "spellType": "Beneficial",
+      "classes": "* Druid - Level 52",
+      "msgCastOnOther": "sinks into the ground.",
+      "illusion": false,
+      "mana": 100,
+      "effects": [
+        "Teleport target: same"
+      ]
+    },
+    {
       "name": "Electric Blast",
       "eraTag": "Velious",
       "durationText": "Instant",
@@ -9275,6 +9669,66 @@
       ]
     },
     {
+      "name": "Elemental Chorus",
+      "eraTag": "Kunark",
+      "durationText": "12 Sec",
+      "durationMs": 12000,
+      "castTimeMs": 3000,
+      "recastMs": 0,
+      "targetType": "AE Bard",
+      "spellType": "Beneficial",
+      "classes": "* Bard - Level 54",
+      "msgCastOnYou": "You feel an aura of elemental protection surrounding you.",
+      "msgWearsOff": "The elemental chorus fades.",
+      "illusion": false,
+      "mana": 0,
+      "effects": [
+        "Increase Magic Resist by 42",
+        "Increase Cold Resist by 42",
+        "Increase Fire Resist by 42",
+        "Increase AC by 1"
+      ]
+    },
+    {
+      "name": "Elemental Cloak",
+      "eraTag": "Kunark",
+      "durationText": "Permanent",
+      "durationMs": null,
+      "castTimeMs": 6000,
+      "recastMs": 1500,
+      "targetType": "Self",
+      "spellType": "Beneficial",
+      "classes": "* Magician - Level 54 * Wizard - Level 54",
+      "msgCastOnYou": "You feel protected from fire and ice.",
+      "msgCastOnOther": "feels protected from fire and ice.",
+      "msgWearsOff": "Your elemental armor fades.",
+      "illusion": false,
+      "mana": 125,
+      "effects": [
+        "Increase Cold Resist by 45",
+        "Increase Fire Resist by 45"
+      ]
+    },
+    {
+      "name": "Elemental Empathy",
+      "eraTag": "Kunark",
+      "durationText": "60 Min",
+      "durationMs": 3600000,
+      "castTimeMs": 6500,
+      "recastMs": 1500,
+      "targetType": "Pet",
+      "spellType": "Beneficial",
+      "classes": "* Magician - Level 52",
+      "msgCastOnOther": "glows with energy.",
+      "illusion": false,
+      "mana": 300,
+      "effects": [
+        "Increase Strength by 60",
+        "Increase Attack Speed by 60%",
+        "Increase AC by 15"
+      ]
+    },
+    {
       "name": "Elemental Maelstrom",
       "eraTag": "Classic",
       "durationText": "6 ticks",
@@ -9292,6 +9746,43 @@
       "effects": [
         "Decrease Hitpoints by 250",
         "Decrease Hitpoints by 70 per tick"
+      ]
+    },
+    {
+      "name": "Elemental Mastery Blast",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 0,
+      "recastMs": 6000,
+      "targetType": "Single",
+      "spellType": "Direct Damage",
+      "classes": "This spell is cast by NPCs only.",
+      "msgCastOnYou": "You are slashed by shards of elemental power.",
+      "msgCastOnOther": "Someone is slashed by shards of elemental power.",
+      "illusion": false,
+      "mana": 0,
+      "effects": [
+        "Decrease Hitpoints by 155 (L55)"
+      ]
+    },
+    {
+      "name": "Elemental Mastery Strike",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 0,
+      "recastMs": 12000,
+      "targetType": "Single",
+      "spellType": "Stun",
+      "classes": "This spell is cast by NPCs only.",
+      "msgCastOnYou": "You are stunned by a gust of pure elemental magic.",
+      "msgCastOnOther": "Someone is stunned a gust of pure elemental magic.",
+      "illusion": false,
+      "mana": 0,
+      "effects": [
+        "Stun for 3.00s",
+        "Decrease Hitpoints by 90 (L55)"
       ]
     },
     {
@@ -10104,6 +10595,24 @@
       ]
     },
     {
+      "name": "Elnerick's Electrical Rending",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 7500,
+      "recastMs": 1500,
+      "targetType": "Single",
+      "spellType": "Detrimental",
+      "classes": "* Wizard - Level 60",
+      "msgCastOnYou": "Your body is rent by vicious arcs of electricity.",
+      "msgCastOnOther": "'s body is rent by vicious arcs of electricity.",
+      "illusion": false,
+      "mana": 421,
+      "effects": [
+        "Decrease Hitpoints by 1,796"
+      ]
+    },
+    {
       "name": "Elnerick's Entombment of Ice",
       "eraTag": "Classic",
       "durationText": "24 seconds (4 ticks)",
@@ -10118,7 +10627,7 @@
       "illusion": false,
       "mana": 225,
       "effects": [
-        "Decrease Hitpoints by 295 (L35) to 325 (L50)",
+        "Decrease Hitpoints by 295 (L35) to 335 (L55)",
         "Root"
       ]
     },
@@ -10139,6 +10648,27 @@
       "mana": 0,
       "effects": [
         "Decrease Movement Speed by 40%"
+      ]
+    },
+    {
+      "name": "Emerald Jungle Portal",
+      "eraTag": "Classic",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 9000,
+      "recastMs": 1500,
+      "targetType": "Group",
+      "spellType": "Beneficial",
+      "classes": "* Wizard - Level 37",
+      "msgCastOnOther": "Someone creates a shimmering portal.",
+      "msgWearsOff": "The portal shimmers and fades.",
+      "illusion": false,
+      "mana": 300,
+      "effects": [
+        "Evacuate group to -1259,3504,-341 in emeraldjungle"
+      ],
+      "otherNames": [
+        "Markar's Relocation"
       ]
     },
     {
@@ -10619,6 +11149,24 @@
       ]
     },
     {
+      "name": "Enhancement Haste III",
+      "durationText": "2:24:00 (3:36:00)",
+      "durationMs": 8640000,
+      "castTimeMs": 0,
+      "targetType": "Self",
+      "spellType": "Beneficial",
+      "classes": "No eligible class",
+      "illusion": false,
+      "effects": [
+        "Increase Spell Haste by 30%",
+        "Limit Max Level: 60 (lose 5% per level after)",
+        "Limit Min Duration: 72s",
+        "Limit Min Casting Time: 2s",
+        "Limit Type: Beneficial",
+        "Limit Type: Exclude Combat Skills"
+      ]
+    },
+    {
       "name": "Enlightenment",
       "durationText": "1 hour 0 minutes",
       "durationMs": 3600000,
@@ -10785,7 +11333,8 @@
       "illusion": false,
       "mana": 75,
       "effects": [
-        "Mesmerize (8/55)"
+        "Mesmerize (8/55)",
+        "Hits up to 8 targets"
       ]
     },
     {
@@ -10805,7 +11354,8 @@
       "mana": 200,
       "effects": [
         "Decrease HP when cast by 190",
-        "Root"
+        "Root",
+        "Hits up to 30 targets"
       ]
     },
     {
@@ -10911,6 +11461,43 @@
       ]
     },
     {
+      "name": "Epitaph of Life",
+      "eraTag": "Kunark",
+      "durationText": "30 Sec",
+      "durationMs": 30000,
+      "castTimeMs": 3000,
+      "recastMs": 1500,
+      "targetType": "Undead",
+      "spellType": "Detrimental",
+      "classes": "* Cleric - Level 52",
+      "msgCastOnYou": "You stagger as the light of divine words enter your mind.",
+      "msgCastOnOther": "staggers under the weight of divine words.",
+      "msgWearsOff": "The words soften.",
+      "illusion": false,
+      "mana": 202,
+      "effects": [
+        "Decrease Hitpoints by 232 (L52) to 238 (L55) per tick"
+      ]
+    },
+    {
+      "name": "Ervaj's Lost Composition",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 3000,
+      "recastMs": 13000,
+      "targetType": "Single",
+      "spellType": "Detrimental",
+      "classes": "* Bard - Level 60",
+      "msgCastOnYou": "Chords of chaos fill your mind.",
+      "msgCastOnOther": "covers their ears in pain.",
+      "illusion": false,
+      "mana": 0,
+      "effects": [
+        "Decrease Mana by 220"
+      ]
+    },
+    {
       "name": "essence drain",
       "eraTag": "Velious",
       "durationText": "Instant",
@@ -10984,6 +11571,61 @@
       ]
     },
     {
+      "name": "Ethereal Elixir",
+      "eraTag": "Kunark",
+      "durationText": "24 Sec",
+      "durationMs": 24000,
+      "castTimeMs": 5000,
+      "recastMs": 1500,
+      "targetType": "Group",
+      "spellType": "Beneficial",
+      "classes": "* Cleric - Level 60",
+      "msgCastOnYou": "Ethereal Elixir pumps through your body.",
+      "msgCastOnOther": "'s body is covered with a bright glow.",
+      "msgWearsOff": "The Ethereal Elixir fades.",
+      "illusion": false,
+      "mana": 975,
+      "effects": [
+        "Increase Hitpoints by 285 per tick"
+      ]
+    },
+    {
+      "name": "Ethereal Light",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 3750,
+      "recastMs": 1500,
+      "targetType": "Friendly",
+      "spellType": "Beneficial",
+      "classes": "* Cleric - Level 58",
+      "msgCastOnYou": "You channel an ethereal light.",
+      "msgCastOnOther": "is bathed in an ethereal light.",
+      "illusion": false,
+      "mana": 490,
+      "effects": [
+        "Increase Hitpoints by 1,950"
+      ]
+    },
+    {
+      "name": "Ethereal Remedy",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 2750,
+      "recastMs": 1500,
+      "targetType": "Friendly",
+      "spellType": "Beneficial",
+      "classes": "* Cleric - Level 59",
+      "msgCastOnYou": "Your wounds fade.",
+      "msgCastOnOther": "'s wounds fade away.",
+      "illusion": false,
+      "mana": 400,
+      "effects": [
+        "Increase Hitpoints by 975"
+      ]
+    },
+    {
       "name": "Evacuate",
       "eraTag": "Kunark",
       "durationText": "Instant",
@@ -10996,7 +11638,7 @@
       "msgCastOnOther": "Someone creates a mystic portal.",
       "msgWearsOff": "The portal shimmers and fades.",
       "illusion": false,
-      "mana": 300,
+      "mana": 100,
       "effects": [
         "Decrease Mana by 750",
         "Evacuate to -150,-1,-1 in same zone"
@@ -11225,14 +11867,14 @@
       "eraTag": "Kunark",
       "durationText": "Instant",
       "durationMs": null,
-      "castTimeMs": 5000,
+      "castTimeMs": 4500,
       "recastMs": 2250,
       "targetType": "Summoned",
       "spellType": "Detrimental",
       "classes": "* Druid - Level 55 * Magician - Level 56",
       "msgCastOnOther": "Someone staggers.",
       "illusion": false,
-      "mana": 250,
+      "mana": 185,
       "effects": [
         "Decrease Hitpoints by 675 (L55) to 725 (L60)"
       ]
@@ -11241,14 +11883,14 @@
       "name": "Exile Undead",
       "durationText": "Instant",
       "durationMs": null,
-      "castTimeMs": 5000,
+      "castTimeMs": 4500,
       "recastMs": 2250,
       "targetType": "Undead",
       "spellType": "Detrimental",
       "classes": "* Cleric - Level 55 * Necromancer - Level 57",
       "msgCastOnOther": "Someone staggers.",
       "illusion": false,
-      "mana": 250,
+      "mana": 210,
       "effects": [
         "Decrease Hitpoints by 675 (L55) to 725 (L60)"
       ]
@@ -11283,7 +11925,7 @@
       "illusion": false,
       "mana": 108,
       "effects": [
-        "Decrease Hitpoints by 243 (L28) to 309 (L50)"
+        "Decrease Hitpoints by 243 (L28) to 324 (L55)"
       ]
     },
     {
@@ -11575,6 +12217,30 @@
       ]
     },
     {
+      "name": "Familiar",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 14000,
+      "recastMs": 1500,
+      "targetType": "Self",
+      "spellType": "Beneficial",
+      "classes": "* Wizard - Level 54",
+      "msgCastOnYou": "You summon forth a familiar.",
+      "msgCastOnOther": "summons forth a familiar.",
+      "msgWearsOff": "Your Familiar departs.",
+      "illusion": false,
+      "mana": 525,
+      "effects": [
+        "100% chance · Summon Familiar",
+        "Increase All Resists by 20",
+        "Increase Fizzle Rate by 4",
+        "See Invisible",
+        "Increase Max Mana by 75",
+        "Increase Mana by 2 per tick"
+      ]
+    },
+    {
       "name": "Familiar: Gelatinous Cube",
       "eraTag": "Classic",
       "durationText": "6:00:00 (6:54:00) 1",
@@ -11617,10 +12283,11 @@
       "msgCastOnOther": "Someone has been fascinated.",
       "msgWearsOff": "You are no longer fascinated.",
       "illusion": false,
-      "mana": 200,
+      "mana": 175,
       "effects": [
         "Mesmerize (2/55)",
-        "Memblur(1%)"
+        "Memblur(1%)",
+        "Hits up to 30 targets"
       ]
     },
     {
@@ -11904,6 +12571,29 @@
       ]
     },
     {
+      "name": "Feral Pack",
+      "eraTag": "Kunark",
+      "durationText": "144 Min",
+      "durationMs": 8640000,
+      "castTimeMs": 8000,
+      "recastMs": 6000,
+      "targetType": "Group",
+      "spellType": "Beneficial",
+      "classes": "* Druid - Level 52",
+      "msgCastOnYou": "The spirit of the predator transforms you.",
+      "msgCastOnOther": "transforms into a predator.",
+      "msgWearsOff": "You return to your true form.",
+      "illusion": false,
+      "mana": 200,
+      "effects": [
+        "Ancient Wolf",
+        "Increase Movement Speed by 30%",
+        "Increase ATK by 53 (L52) to 56 (L55)",
+        "Ultravision",
+        "See Invisible"
+      ]
+    },
+    {
       "name": "Feral Spirit",
       "eraTag": "Classic",
       "durationText": "60 Min",
@@ -11963,7 +12653,7 @@
     },
     {
       "name": "Field of Bone Port",
-      "eraTag": "Velious",
+      "eraTag": "Kunark",
       "durationText": "Instant",
       "durationMs": null,
       "castTimeMs": 0,
@@ -12050,7 +12740,8 @@
       "mana": 260,
       "effects": [
         "Decrease Hitpoints by 392",
-        "Decrease Cold Resist by 50"
+        "Decrease Cold Resist by 50",
+        "Hits up to 4 targets"
       ]
     },
     {
@@ -12120,7 +12811,8 @@
       "illusion": false,
       "mana": 23,
       "effects": [
-        "Decrease Hitpoints by 8 (L1) to 12 (L8)"
+        "Decrease Hitpoints by 8 (L1) to 12 (L8)",
+        "Hits up to 8 targets"
       ]
     },
     {
@@ -12336,7 +13028,8 @@
       "illusion": false,
       "mana": 357,
       "effects": [
-        "Decrease Hitpoints by 812"
+        "Decrease Hitpoints by 812",
+        "Hits up to 4 targets"
       ]
     },
     {
@@ -12574,7 +13267,7 @@
     },
     {
       "name": "Flames of Ro",
-      "eraTag": "Velious",
+      "eraTag": "Kunark",
       "durationText": "Instant",
       "durationMs": null,
       "castTimeMs": 4500,
@@ -12632,13 +13325,13 @@
       "eraTag": "Kunark",
       "durationText": "Instant",
       "durationMs": null,
-      "castTimeMs": 2500,
+      "castTimeMs": 500,
       "recastMs": 2250,
       "targetType": "Single",
       "spellType": "Beneficial",
       "classes": "* Wizard - Level 59",
       "illusion": false,
-      "mana": 700,
+      "mana": 250,
       "effects": [
         "Summon Pet: SumSword"
       ]
@@ -12723,7 +13416,7 @@
     },
     {
       "name": "Flesh Rot II",
-      "eraTag": "Chardok Revamp",
+      "eraTag": "Kunark",
       "durationText": "1 ticks @L1 to 4.6 minutes @L46",
       "durationMs": 276000,
       "castTimeMs": 0,
@@ -12925,6 +13618,25 @@
       ]
     },
     {
+      "name": "Foliage Shield",
+      "eraTag": "Kunark",
+      "durationText": "20 Min",
+      "durationMs": 1200000,
+      "castTimeMs": 6500,
+      "recastMs": 1500,
+      "targetType": "Group",
+      "spellType": "Beneficial",
+      "classes": "* Druid - Level 52",
+      "msgCastOnYou": "You are surrounded by mystical foliage.",
+      "msgCastOnOther": "is surrounded by mystical foliage.",
+      "msgWearsOff": "The mystical foliage vanishes.",
+      "illusion": false,
+      "mana": 85,
+      "effects": [
+        "Invisibility"
+      ]
+    },
+    {
       "name": "Force",
       "eraTag": "Classic",
       "durationText": "Instant",
@@ -13020,7 +13732,8 @@
       "mana": 250,
       "effects": [
         "Decrease Hitpoints by 162 (L35) to 172 (L45)",
-        "Stun for 0.0 seconds"
+        "Stun for 0.0 seconds",
+        "Hits up to 4 targets"
       ]
     },
     {
@@ -13038,7 +13751,7 @@
       "illusion": false,
       "mana": 200,
       "effects": [
-        "Decrease Hitpoints by 530 (L41) to 575 (L50)",
+        "Decrease Hitpoints by 530 (L41) to 600 (L55)",
         "Stun for 0.0 seconds"
       ]
     },
@@ -13347,14 +14060,14 @@
       "durationText": "Instant",
       "durationMs": null,
       "castTimeMs": 6000,
-      "recastMs": 2500,
+      "recastMs": 1500,
       "targetType": "Single",
       "spellType": "Detrimental",
-      "classes": "* Druid - Level 57",
+      "classes": "* Druid - Level 55",
       "msgCastOnYou": "Your blood freezes as you are iced by an intense cone of frost.",
       "msgCastOnOther": "Someone is iced by an intense cone of frost.",
       "illusion": false,
-      "mana": 250,
+      "mana": 202,
       "effects": [
         "Decrease Hitpoints by 762"
       ]
@@ -13518,7 +14231,8 @@
       "illusion": false,
       "mana": 100,
       "effects": [
-        "Decrease Hitpoints by 42 (L12) to 44 (L16)"
+        "Decrease Hitpoints by 42 (L12) to 44 (L16)",
+        "Hits up to 4 targets"
       ]
     },
     {
@@ -13634,6 +14348,24 @@
       ]
     },
     {
+      "name": "Frozen Harpoon",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 4000,
+      "recastMs": 13000,
+      "targetType": "Single",
+      "spellType": "Detrimental",
+      "classes": "* Wizard - Level 52",
+      "msgCastOnYou": "A harpoon of ice pierces your body.",
+      "msgCastOnOther": "staggers as a harpoon of ice strikes them.",
+      "illusion": false,
+      "mana": 160,
+      "effects": [
+        "Decrease Hitpoints by 680"
+      ]
+    },
+    {
       "name": "Fufil's Curtailing Chant",
       "durationText": "3 ticks",
       "durationMs": 18000,
@@ -13649,9 +14381,30 @@
       "mana": 0,
       "effects": [
         "Decrease Hitpoints by 11 (L30) to 17 (L48) per tick",
-        "Decrease Magic Resist by 9 (L30) to 16 (L60)"
+        "Decrease Magic Resist by 9 (L30) to 16 (L60)",
+        "100% chance · Chant of Magic"
       ],
       "instrumentEnhanced": "Yes"
+    },
+    {
+      "name": "Fufil's Diminishing Dirge",
+      "eraTag": "Kunark",
+      "durationText": "12 Sec",
+      "durationMs": 12000,
+      "castTimeMs": 3000,
+      "recastMs": 0,
+      "targetType": "Single",
+      "spellType": "Detrimental",
+      "classes": "* Bard - Level 60",
+      "msgCastOnYou": "You feel a pulse of static energy engulf you.",
+      "msgCastOnOther": "'s hair stands on end.",
+      "msgWearsOff": "The pulse fades.",
+      "illusion": false,
+      "mana": 0,
+      "effects": [
+        "Decrease Hitpoints by 37 per tick",
+        "Decrease Magic Resist by 15"
+      ]
     },
     {
       "name": "Full Heal",
@@ -13733,7 +14486,7 @@
       "recastMs": 1500,
       "targetType": "Single Friendly (or Self)",
       "spellType": "Statistic Buff",
-      "classes": "* Shaman - Level 39",
+      "classes": "* Shaman - Level 39 * Beastlord - Level 54",
       "msgCastOnYou": "You feel stronger.",
       "msgCastOnOther": "Someone looks stronger.",
       "msgWearsOff": "Your strength fades.",
@@ -13932,10 +14685,10 @@
     },
     {
       "name": "Gangrenous Touch of Zum`uul",
-      "eraTag": "Chardok",
+      "eraTag": "Kunark",
       "durationText": "Instant",
       "durationMs": null,
-      "castTimeMs": 6000,
+      "castTimeMs": 3200,
       "recastMs": 2250,
       "targetType": "Lifetap",
       "spellType": "Detrimental",
@@ -13943,7 +14696,7 @@
       "msgCastOnYou": "Your life force drains away at the Gangrenous Touch of Zum`uul.",
       "msgCastOnOther": "Someone staggers.",
       "illusion": false,
-      "mana": 415,
+      "mana": 360,
       "effects": [
         "Decrease Hitpoints by 720"
       ],
@@ -13967,6 +14720,24 @@
       "mana": 105,
       "effects": [
         "Decrease Hitpoints by 272 (L18) to 333 (L34)"
+      ]
+    },
+    {
+      "name": "Garrison's Superior Sundering",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 7500,
+      "recastMs": 1500,
+      "targetType": "Single",
+      "spellType": "Detrimental",
+      "classes": "* Wizard - Level 60",
+      "msgCastOnYou": "Your body is torn asunder by a blast of intense heat.",
+      "msgCastOnOther": "'s body is torn asunder by a blast of intense heat.",
+      "illusion": false,
+      "mana": 480,
+      "effects": [
+        "Decrease Hitpoints by 2,000"
       ]
     },
     {
@@ -14186,7 +14957,7 @@
       "recastMs": 2250,
       "targetType": "Group v2",
       "spellType": "Beneficial",
-      "classes": "* Enchanter - Level 59",
+      "classes": "* Enchanter - Level 56",
       "msgCastOnYou": "A soft breeze slips through your mind.",
       "msgCastOnOther": "Someone looks very tranquil.",
       "msgWearsOff": "The soft breeze fades.",
@@ -14235,6 +15006,25 @@
       ]
     },
     {
+      "name": "Glamorous Visage",
+      "eraTag": "Kunark",
+      "durationText": "36 Sec",
+      "durationMs": 36000,
+      "castTimeMs": 2000,
+      "recastMs": 24000,
+      "targetType": "Friendly",
+      "spellType": "Beneficial",
+      "classes": "* Enchanter - Level 58",
+      "msgCastOnYou": "You take on a non-threatening visage.",
+      "msgCastOnOther": "takes on a non-threatening visage.",
+      "msgWearsOff": "The non-threatening visage fades.",
+      "illusion": false,
+      "mana": 200,
+      "effects": [
+        "Decrease Hate by 10"
+      ]
+    },
+    {
       "name": "Glamour",
       "eraTag": "Classic",
       "durationText": "54 minutes",
@@ -14267,7 +15057,7 @@
       "msgCastOnOther": "Someone has been mesmerized by the Glamour of Kintaz.",
       "msgWearsOff": "You are no longer mesmerized.",
       "illusion": false,
-      "mana": 275,
+      "mana": 110,
       "effects": [
         "Mesmerize (2/57)",
         "Memblur(30%)"
@@ -14416,7 +15206,7 @@
     },
     {
       "name": "Great Divide Gate",
-      "eraTag": "Chardok Revamp",
+      "eraTag": "Kunark",
       "durationText": "Instant",
       "durationMs": null,
       "castTimeMs": 7000,
@@ -14514,6 +15304,30 @@
       ]
     },
     {
+      "name": "Greater Familiar",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 14000,
+      "recastMs": 1500,
+      "targetType": "Self",
+      "spellType": "Beneficial",
+      "classes": "* Wizard - Level 60",
+      "msgCastOnYou": "You summon forth a greater familiar.",
+      "msgCastOnOther": "summons forth a greater familiar.",
+      "msgWearsOff": "Your familiar departs.",
+      "illusion": false,
+      "mana": 650,
+      "effects": [
+        "100% chance · Summon Greater Familiar",
+        "Increase All Resists by 25",
+        "Increase Fizzle Rate by 8",
+        "See Invisible",
+        "Increase Max Mana by 150",
+        "Increase Mana by 4 per tick"
+      ]
+    },
+    {
       "name": "Greater Faydark Gate",
       "eraTag": "Classic",
       "durationText": "Instant",
@@ -14582,6 +15396,22 @@
       "mana": 150,
       "effects": [
         "Root"
+      ]
+    },
+    {
+      "name": "Greater Mass Distill Mana",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 10000,
+      "recastMs": 1500,
+      "targetType": "Self",
+      "spellType": "Beneficial",
+      "classes": "* Enchanter - Level 59",
+      "illusion": false,
+      "mana": 4800,
+      "effects": [
+        "Vial of Distilled Mana (×20)"
       ]
     },
     {
@@ -14731,7 +15561,7 @@
       "illusion": false,
       "mana": 400,
       "effects": [
-        "Summon Pet: SumAirR14"
+        "Summon Pet: Level 49 Air Elemental"
       ]
     },
     {
@@ -14747,7 +15577,7 @@
       "illusion": false,
       "mana": 400,
       "effects": [
-        "Summon Pet: SumEarthR14"
+        "Summon Pet: Level 49 Earth Elemental"
       ]
     },
     {
@@ -14763,7 +15593,7 @@
       "illusion": false,
       "mana": 400,
       "effects": [
-        "Summon Pet: SumFireR14"
+        "Summon Pet: Level 49 Fire Elemental"
       ]
     },
     {
@@ -14779,7 +15609,7 @@
       "illusion": false,
       "mana": 400,
       "effects": [
-        "Summon Pet: SumWaterR14"
+        "Summon Pet: Level 49 Water Elemental"
       ]
     },
     {
@@ -15065,6 +15895,40 @@
       ]
     },
     {
+      "name": "Hammer of Divinity",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 4500,
+      "recastMs": 12000,
+      "targetType": "Self",
+      "spellType": "Beneficial",
+      "classes": "* Cleric - Level 58",
+      "msgCastOnYou": "A magical hammer appears in your hand.",
+      "illusion": false,
+      "mana": 250,
+      "effects": [
+        "Hammer of Divinity"
+      ]
+    },
+    {
+      "name": "Hammer of Judgment",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 4500,
+      "recastMs": 12000,
+      "targetType": "Self",
+      "spellType": "Beneficial",
+      "classes": "* Cleric - Level 56",
+      "msgCastOnYou": "A magical hammer appears in your hand.",
+      "illusion": false,
+      "mana": 250,
+      "effects": [
+        "Hammer of Judgment"
+      ]
+    },
+    {
       "name": "Hammer of Requital",
       "durationText": "Instant",
       "durationMs": null,
@@ -15224,7 +16088,7 @@
       "illusion": false,
       "mana": 1,
       "effects": [
-        "Increase Mana by 161 (L32) to 251 (L50)",
+        "Increase Mana by 161 (L32) to 276 (L55)",
         "Stun for 10.0 seconds"
       ]
     },
@@ -15525,7 +16389,7 @@
       "recastMs": 1500,
       "targetType": "Single Friendly (or Self)",
       "spellType": "Statistic Buff",
-      "classes": "* Shaman - Level 30",
+      "classes": "* Shaman - Level 30 * Beastlord - Level 52",
       "msgCastOnYou": "You feel healthy.",
       "msgCastOnOther": "Someone looks healthy.",
       "msgWearsOff": "Your health fades.",
@@ -15849,6 +16713,25 @@
       ]
     },
     {
+      "name": "Horrifying Visage",
+      "eraTag": "Kunark",
+      "durationText": "36 Sec",
+      "durationMs": 36000,
+      "castTimeMs": 2000,
+      "recastMs": 24000,
+      "targetType": "Friendly",
+      "spellType": "Beneficial",
+      "classes": "* Enchanter - Level 56",
+      "msgCastOnYou": "You take on a threatening visage.",
+      "msgCastOnOther": "takes on a threatening visage.",
+      "msgWearsOff": "The threatening visage fades.",
+      "illusion": false,
+      "mana": 200,
+      "effects": [
+        "Increase Hate by 10"
+      ]
+    },
+    {
       "name": "Hp to Mana",
       "eraTag": "Classic",
       "durationText": "Instant",
@@ -16018,6 +16901,24 @@
       ]
     },
     {
+      "name": "Ice Shard",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 500,
+      "recastMs": 30000,
+      "targetType": "Single",
+      "spellType": "Detrimental",
+      "classes": "* Beastlord - Level 54",
+      "msgCastOnYou": "You stagger as a shard of ice hits you.",
+      "msgCastOnOther": "staggers as an ice shard slams against them.",
+      "illusion": false,
+      "mana": 156,
+      "effects": [
+        "Decrease Hitpoints by 404"
+      ]
+    },
+    {
       "name": "Ice Shock",
       "eraTag": "Classic",
       "durationText": "Instant",
@@ -16067,7 +16968,7 @@
       "msgCastOnYou": "Solist's spear of ice strikes you down.",
       "msgCastOnOther": "Someone is struck down by Solist's spear of ice.",
       "illusion": false,
-      "mana": 300,
+      "mana": 221,
       "effects": [
         "Decrease Hitpoints by 1200"
       ]
@@ -16076,7 +16977,7 @@
       "name": "Ice Strike",
       "durationText": "Instant",
       "durationMs": null,
-      "castTimeMs": 7000,
+      "castTimeMs": 4500,
       "recastMs": 2250,
       "targetType": "Single",
       "spellType": "Detrimental",
@@ -16084,7 +16985,7 @@
       "msgCastOnYou": "You stagger as spirits of ice slam against you.",
       "msgCastOnOther": "Someone staggers as ice shards slam against them.",
       "illusion": false,
-      "mana": 250,
+      "mana": 198,
       "effects": [
         "Decrease Hitpoints by 645 (L54) to 675 (L60)"
       ]
@@ -16270,7 +17171,8 @@
       "mana": 50,
       "effects": [
         "Illusion: 75",
-        "Levitate(1)"
+        "Levitate(1)",
+        "100% chance · Illusion Benefit Levitation"
       ]
     },
     {
@@ -16432,6 +17334,25 @@
       ]
     },
     {
+      "name": "Illusion: Frost Bone",
+      "eraTag": "Kunark",
+      "durationText": "36 Min",
+      "durationMs": 2160000,
+      "castTimeMs": 3000,
+      "recastMs": 6000,
+      "targetType": "Self",
+      "spellType": "Beneficial",
+      "classes": "* Enchanter - Level 55",
+      "msgCastOnYou": "You feel different.",
+      "msgCastOnOther": "'s image shimmers.",
+      "msgWearsOff": "Your illusion fades.",
+      "illusion": true,
+      "mana": 50,
+      "effects": [
+        "Ancient Skeleton"
+      ]
+    },
+    {
       "name": "Illusion: Gnome",
       "eraTag": "Classic",
       "durationText": "36 minutes 6 seconds",
@@ -16589,7 +17510,27 @@
       "mana": 110,
       "effects": [
         "Illusion: Imp",
-        "Levitate(1)"
+        "Levitate(1)",
+        "100% chance · Illusion Benefit Levitation"
+      ]
+    },
+    {
+      "name": "Illusion: Kerran",
+      "eraTag": "Kunark",
+      "durationText": "36 Min",
+      "durationMs": 2160000,
+      "castTimeMs": 3000,
+      "recastMs": 6000,
+      "targetType": "Self",
+      "spellType": "Beneficial",
+      "classes": "* Enchanter - Level 54",
+      "msgCastOnYou": "You feel different.",
+      "msgCastOnOther": "'s image shimmers.",
+      "msgWearsOff": "Your illusion fades.",
+      "illusion": true,
+      "mana": 10,
+      "effects": [
+        "Kerran"
       ]
     },
     {
@@ -16609,6 +17550,25 @@
       "mana": 50,
       "effects": [
         "Illusion: 10"
+      ]
+    },
+    {
+      "name": "Illusion: Orc",
+      "eraTag": "Kunark",
+      "durationText": "36 Min",
+      "durationMs": 2160000,
+      "castTimeMs": 3000,
+      "recastMs": 6000,
+      "targetType": "Self",
+      "spellType": "Beneficial",
+      "classes": "* Enchanter - Level 54",
+      "msgCastOnYou": "You feel different.",
+      "msgCastOnOther": "'s image shimmers.",
+      "msgWearsOff": "Your illusion fades.",
+      "illusion": true,
+      "mana": 150,
+      "effects": [
+        "Orc"
       ]
     },
     {
@@ -17284,7 +18244,7 @@
       "recastMs": 1500,
       "targetType": "Self",
       "spellType": "Beneficial",
-      "classes": "* Cleric - Level 48 * Necromancer - Level 50 * Shadow Knight - Level 61 * Paladin - Level 63",
+      "classes": "* Cleric - Level 48 * Necromancer - Level 50",
       "msgCastOnYou": "You feel your skin tingle.",
       "msgCastOnOther": "fades a little.",
       "msgWearsOff": "Your skin stops tingling.",
@@ -17360,7 +18320,7 @@
       "recastMs": 1500,
       "targetType": "Single",
       "spellType": "Detrimental",
-      "classes": "* Enchanter - Level 40 * Shaman - Level 41",
+      "classes": "* Enchanter - Level 40 * Shaman - Level 41 * Beastlord - Level 56",
       "msgCastOnYou": "You feel frail.",
       "msgCastOnOther": "Someone looks frail.",
       "msgWearsOff": "You feel your strength return.",
@@ -18152,7 +19112,8 @@
       "illusion": false,
       "mana": 32,
       "effects": [
-        "Decrease Hitpoints by 20 (L4) to 25 (L9)"
+        "Decrease Hitpoints by 20 (L4) to 25 (L9)",
+        "Hits up to 4 targets"
       ]
     },
     {
@@ -18170,6 +19131,27 @@
       "mana": 340,
       "effects": [
         "Summon Pet: Level 29 Skeletal Pet"
+      ]
+    },
+    {
+      "name": "Jarsath's Frenzy",
+      "eraTag": "Classic",
+      "durationText": "20.5 min",
+      "durationMs": 1230000,
+      "castTimeMs": 0,
+      "recastMs": 0,
+      "targetType": "Self",
+      "spellType": "Statistic Buff",
+      "msgCastOnYou": "You go berserk.",
+      "msgCastOnOther": "Target goes berserk.",
+      "msgWearsOff": "Your frenzy fades.",
+      "illusion": false,
+      "mana": 0,
+      "effects": [
+        "Increase AC by 8",
+        "Increase AGI by 10 (L1) to 25 (L50)",
+        "Increase STR by 15 (L1) to 27 (L50)",
+        "Increase DEX by 11 (L1) to 25 (L50)"
       ]
     },
     {
@@ -18432,6 +19414,24 @@
       ]
     },
     {
+      "name": "Judgment",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 5500,
+      "recastMs": 1500,
+      "targetType": "Single",
+      "spellType": "Detrimental",
+      "classes": "* Cleric - Level 56",
+      "msgCastOnYou": "You have been struck down by the judgment of the gods.",
+      "msgCastOnOther": "has been struck by the judgment of the gods.",
+      "illusion": false,
+      "mana": 274,
+      "effects": [
+        "Decrease Hitpoints by 842"
+      ]
+    },
+    {
       "name": "Judgment of Ice",
       "eraTag": "Velious",
       "durationText": "Instant",
@@ -18503,7 +19503,8 @@
       "mana": 285,
       "effects": [
         "Decrease Hitpoints by 495",
-        "Stun for 0.0 seconds"
+        "Stun for 0.0 seconds",
+        "Hits up to 8 targets"
       ]
     },
     {
@@ -18521,7 +19522,8 @@
       "illusion": false,
       "mana": 313,
       "effects": [
-        "Decrease Hitpoints by 594"
+        "Decrease Hitpoints by 594",
+        "Hits up to 8 targets"
       ]
     },
     {
@@ -18845,7 +19847,8 @@
       "mana": 0,
       "effects": [
         "Decrease AC by 4 (L20) to 10 (L60)",
-        "Decrease Attack Speed by 15% (L20) to 35% (L60)"
+        "Decrease Attack Speed by 15% (L20) to 35% (L60)",
+        "Hits up to 8 targets"
       ],
       "instrumentEnhanced": "Yes (slow is not affected)"
     },
@@ -19115,7 +20118,8 @@
         "Increase All Resists by 15",
         "Increase Effective Casting Level by 2",
         "See Invisible (1)",
-        "Increase Mana by 1 per tick"
+        "Increase Mana by 1 per tick",
+        "100% chance · Summon Lesser Familiar"
       ]
     },
     {
@@ -19333,7 +20337,8 @@
         "Illusion: 60",
         "Increase Mana by 20 per tick",
         "Ultravision(1)",
-        "Decrease Hit Points by 22 per tick"
+        "Decrease Hit Points by 22 per tick",
+        "100% chance · Skeletal Form"
       ]
     },
     {
@@ -19461,7 +20466,8 @@
       "illusion": false,
       "mana": 234,
       "effects": [
-        "Decrease Hitpoints by 477"
+        "Decrease Hitpoints by 477",
+        "Hits up to 4 targets"
       ]
     },
     {
@@ -19858,7 +20864,7 @@
       "msgCastOnYou": "You succumb to the lure of ice.",
       "msgCastOnOther": "Someone succumbs to the lure of ice.",
       "illusion": false,
-      "mana": 320,
+      "mana": 310,
       "effects": [
         "Decrease Hitpoints by 825"
       ]
@@ -19876,7 +20882,7 @@
       "msgCastOnYou": "You succumb to the lure of lightning.",
       "msgCastOnOther": "Someone succumbs to the lure of lightning.",
       "illusion": false,
-      "mana": 320,
+      "mana": 310,
       "effects": [
         "Decrease Hitpoints by 680"
       ]
@@ -20011,6 +21017,26 @@
         "Decrease Hitpoints by 100 per tick",
         "Decrease Mana by 100 per tick",
         "Increase Stamina Loss by 100"
+      ]
+    },
+    {
+      "name": "Magi Ward",
+      "eraTag": "Kunark",
+      "durationText": "27 Min",
+      "durationMs": 1620000,
+      "castTimeMs": 2000,
+      "recastMs": 60000,
+      "targetType": "Self",
+      "spellType": "Beneficial",
+      "classes": "* Wizard - Level 54",
+      "msgCastOnYou": "A dark blue aura surrounds you.",
+      "msgCastOnOther": "is surrounded in a dark blue aura.",
+      "msgWearsOff": "The blue aura fades.",
+      "illusion": false,
+      "mana": 30,
+      "effects": [
+        "Increase SDR by 40",
+        "Decrease Mana by 2 per tick"
       ]
     },
     {
@@ -20680,21 +21706,22 @@
       ]
     },
     {
-      "name": "Markar's Relocation",
-      "eraTag": "Classic",
-      "durationText": "Instant",
-      "durationMs": null,
-      "castTimeMs": 9000,
-      "recastMs": 1500,
-      "targetType": "Group",
-      "spellType": "Beneficial",
-      "classes": "* Wizard - Level 37",
-      "msgCastOnOther": "Someone creates a shimmering portal.",
-      "msgWearsOff": "The portal shimmers and fades.",
+      "name": "Mark of Retribution",
+      "eraTag": "Kunark",
+      "durationText": "15 Min",
+      "durationMs": 900000,
+      "castTimeMs": 3000,
+      "recastMs": 5000,
+      "targetType": "Single",
+      "spellType": "Detrimental",
+      "classes": "* Cleric - Level 54",
+      "msgCastOnYou": "Your skin gleams with a dull red aura.",
+      "msgCastOnOther": "'s skin gleams with a dull red aura.",
+      "msgWearsOff": "The dull red aura fades.",
       "illusion": false,
-      "mana": 300,
+      "mana": 115,
       "effects": [
-        "Evacuate group to -1259,3504,-341 in emeraldjungle"
+        "Decrease Reflect by 15"
       ]
     },
     {
@@ -20735,6 +21762,26 @@
       "effects": [
         "Stun for 8.0* seconds",
         "Decrease Hitpoints by 750"
+      ]
+    },
+    {
+      "name": "Marzin's Mark",
+      "eraTag": "Kunark",
+      "durationText": "72 Min",
+      "durationMs": 4320000,
+      "castTimeMs": 5000,
+      "recastMs": 1500,
+      "targetType": "Group",
+      "spellType": "Beneficial",
+      "classes": "* Cleric - Level 60",
+      "msgCastOnYou": "The mark of Marzin flashes before your eyes.",
+      "msgCastOnOther": "is covered in mystic symbols.",
+      "msgWearsOff": "The mystic symbol fades.",
+      "illusion": false,
+      "mana": 575,
+      "effects": [
+        "Increase Max Hitpoints by 725",
+        "Increase Hitpoints by 725"
       ]
     },
     {
@@ -20992,7 +22039,7 @@
       "recastMs": 1500,
       "targetType": "Self",
       "spellType": "Beneficial",
-      "classes": "* Cleric - Level 29 * Shaman - Level 29",
+      "classes": "* Shaman - Level 29",
       "illusion": false,
       "mana": 675,
       "effects": [
@@ -21008,7 +22055,7 @@
       "recastMs": 1500,
       "targetType": "Self",
       "spellType": "Beneficial",
-      "classes": "* Cleric - Level 29 * Shaman - Level 29",
+      "classes": "* Shaman - Level 29",
       "illusion": false,
       "mana": 600,
       "effects": [
@@ -21125,6 +22172,23 @@
       "mana": 600,
       "effects": [
         "Summon Item: Imbued Topaz"
+      ]
+    },
+    {
+      "name": "Mass Mystical Transvergence",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 4500,
+      "recastMs": 1500,
+      "targetType": "AE Bard",
+      "spellType": "Beneficial",
+      "classes": "* Magician - Level 56",
+      "msgCastOnYou": "A mystical staff forms in your hands.",
+      "illusion": false,
+      "mana": 2750,
+      "effects": [
+        "Rod of Mystical Transvergence"
       ]
     },
     {
@@ -21354,7 +22418,8 @@
       "mana": 60,
       "effects": [
         "Mesmerize (2/55)",
-        "Memblur(1%)"
+        "Memblur(1%)",
+        "Hits up to 30 targets"
       ]
     },
     {
@@ -21569,7 +22634,8 @@
       "mana": 290,
       "effects": [
         "Increase All Resists by 10",
-        "Increase Effective Casting Level by 2"
+        "Increase Effective Casting Level by 2",
+        "100% chance · Summon Minor Familiar"
       ]
     },
     {
@@ -21873,7 +22939,7 @@
       "illusion": false,
       "mana": 200,
       "effects": [
-        "Summon Pet: Level 42 Monster"
+        "Summon Pet: Level 41 Monster"
       ]
     },
     {
@@ -21890,6 +22956,24 @@
       "mana": 400,
       "effects": [
         "Summon Pet: MonsterSum3"
+      ]
+    },
+    {
+      "name": "Moonfire",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 6350,
+      "recastMs": 1500,
+      "targetType": "Single",
+      "spellType": "Detrimental",
+      "classes": "* Druid - Level 60",
+      "msgCastOnYou": "Your body is consumed in the vengeance of moonfire.",
+      "msgCastOnOther": "'s skin peels away as moonfire consumes their body.",
+      "illusion": false,
+      "mana": 263,
+      "effects": [
+        "Decrease Hitpoints by 1,132"
       ]
     },
     {
@@ -22139,8 +23223,8 @@
       "name": "Naltron's Mark",
       "durationText": "54 minutes",
       "durationMs": 3240000,
-      "castTimeMs": 6000,
-      "recastMs": 12000,
+      "castTimeMs": 5000,
+      "recastMs": 1500,
       "targetType": "Group v2",
       "spellType": "Beneficial",
       "classes": "* Cleric - Level 58",
@@ -22235,6 +23319,25 @@
       ]
     },
     {
+      "name": "Nature's Recovery",
+      "eraTag": "Kunark",
+      "durationText": "3 Min",
+      "durationMs": 180000,
+      "castTimeMs": 6000,
+      "recastMs": 90000,
+      "targetType": "Friendly",
+      "spellType": "Beneficial",
+      "classes": "* Druid - Level 60",
+      "msgCastOnYou": "You begin to regenerate.",
+      "msgCastOnOther": "begins to regenerate.",
+      "msgWearsOff": "You have stopped regenerating.",
+      "illusion": false,
+      "mana": 250,
+      "effects": [
+        "Increase Hitpoints by 30 per tick"
+      ]
+    },
+    {
       "name": "Nature's Renewal",
       "eraTag": "Classic",
       "durationText": "Instant",
@@ -22296,7 +23399,7 @@
       "durationText": "1 hour 21 minutes",
       "durationMs": 4860000,
       "castTimeMs": 6000,
-      "recastMs": 10000,
+      "recastMs": 1500,
       "targetType": "Single",
       "spellType": "Beneficial",
       "classes": "* Druid - Level 57",
@@ -22691,7 +23794,7 @@
       "recastMs": 6000,
       "targetType": "Single",
       "spellType": "Beneficial",
-      "classes": "* Enchanter - Level 28 * Magician - Level 32 * Wizard - Level 34 * Necromancer - Level 37 * Cleric - Level 38 * Druid - Level 43 * Shaman - Level 44",
+      "classes": "* Enchanter - Level 28 * Magician - Level 32 * Wizard - Level 34 * Necromancer - Level 37 * Cleric - Level 38 * Druid - Level 43 * Shaman - Level 44 * Beastlord - Level 58 * Paladin - Level 58 * Ranger - Level 58 * Shadowknight - Level 58",
       "msgCastOnYou": "You feel dispelled.",
       "msgCastOnOther": "Someone feels dispelled.",
       "illusion": false,
@@ -22735,7 +23838,8 @@
       "illusion": false,
       "mana": 6,
       "effects": [
-        "Decrease Hitpoints by 14"
+        "Decrease Hitpoints by 14",
+        "Hits up to 8 targets"
       ]
     },
     {
@@ -22980,6 +24084,26 @@
       ]
     },
     {
+      "name": "Omakin's Alacrity",
+      "eraTag": "Kunark",
+      "durationText": "60 Min",
+      "durationMs": 3600000,
+      "castTimeMs": 6500,
+      "recastMs": 1500,
+      "targetType": "Pet",
+      "spellType": "Beneficial",
+      "classes": "* Beastlord - Level 55",
+      "msgCastOnOther": "begins to move with the speed of Omakin.",
+      "illusion": false,
+      "mana": 250,
+      "effects": [
+        "Increase Strength by 60",
+        "Increase Attack Speed by 65%",
+        "Increase ATK by 40",
+        "Increase AC by 25"
+      ]
+    },
+    {
       "name": "One Hundred Blows",
       "durationText": "1 ticks @L1 to 2 ticks @L4",
       "durationMs": 12000,
@@ -23011,6 +24135,25 @@
       "mana": 0,
       "effects": [
         "Summon Item: Black Gift Box"
+      ]
+    },
+    {
+      "name": "Ordinance",
+      "eraTag": "Kunark",
+      "durationText": "48 Sec",
+      "durationMs": 48000,
+      "castTimeMs": 5000,
+      "recastMs": 300000,
+      "targetType": "Single",
+      "spellType": "Detrimental",
+      "classes": "* Enchanter - Level 52",
+      "msgCastOnYou": "You have been charmed.",
+      "msgCastOnOther": "has been charmed.",
+      "msgWearsOff": "You are no longer charmed.",
+      "illusion": false,
+      "mana": 350,
+      "effects": [
+        "Charm (up to L52)"
       ]
     },
     {
@@ -23067,7 +24210,7 @@
       "illusion": false,
       "mana": 400,
       "effects": [
-        "Increase Hitpoints by 13 (L45) to 16 (L50) per tick",
+        "Increase Hitpoints by 13 (L45) to 18 (L55) per tick",
         "Increase Endurance by 10 (L45) per tick"
       ]
     },
@@ -23332,6 +24475,13 @@
       "effects": [
         "Increases the power of percussion instrument based bard songs by up to 160%"
       ]
+    },
+    {
+      "name": "Perfect Self",
+      "eraTag": "Kunark",
+      "durationMs": null,
+      "recastMs": 0,
+      "illusion": false
     },
     {
       "name": "Pet Illusion: Mummy",
@@ -24016,7 +25166,7 @@
       "eraTag": "Kunark",
       "durationText": "1.8 minutes",
       "durationMs": 108000,
-      "castTimeMs": 5000,
+      "castTimeMs": 3000,
       "recastMs": 2250,
       "targetType": "Single",
       "spellType": "Detrimental",
@@ -24025,7 +25175,7 @@
       "msgCastOnOther": "Someone 's skin erupts in purulent pock marks.",
       "msgWearsOff": "The pox has run its course.",
       "illusion": false,
-      "mana": 430,
+      "mana": 579,
       "effects": [
         "Increase Disease Counter by 9",
         "Decrease Hitpoints by 111 per tick",
@@ -24187,6 +25337,25 @@
       ]
     },
     {
+      "name": "Protection of Alendar",
+      "eraTag": "Kunark",
+      "durationText": "36 Min",
+      "durationMs": 2160000,
+      "castTimeMs": 2000,
+      "recastMs": 15000,
+      "targetType": "Friendly",
+      "spellType": "Beneficial",
+      "classes": "* Enchanter - Level 55",
+      "msgCastOnYou": "A blue aura surrounds you.",
+      "msgCastOnOther": "has been surrounded in a blue aura.",
+      "msgWearsOff": "The blue aura fades.",
+      "illusion": false,
+      "mana": 250,
+      "effects": [
+        "Increase SDR by 20"
+      ]
+    },
+    {
       "name": "Protection of Diamond",
       "eraTag": "Classic",
       "durationText": "54 minutes",
@@ -24295,6 +25464,25 @@
       "otherNames": [
         "PotG",
         "Potg"
+      ]
+    },
+    {
+      "name": "Protection of Vie",
+      "eraTag": "Kunark",
+      "durationText": "36 Min",
+      "durationMs": 2160000,
+      "castTimeMs": 4000,
+      "recastMs": 1500,
+      "targetType": "Friendly",
+      "spellType": "Beneficial",
+      "classes": "* Cleric - Level 54",
+      "msgCastOnYou": "A white aura surrounds you.",
+      "msgCastOnOther": "has been surrounded in a white aura.",
+      "msgWearsOff": "The white aura fades.",
+      "illusion": false,
+      "mana": 250,
+      "effects": [
+        "Increase Melee Damage Rune by 10"
       ]
     },
     {
@@ -24467,6 +25655,27 @@
       ]
     },
     {
+      "name": "Purifying Chorus",
+      "eraTag": "Kunark",
+      "durationText": "12 Sec",
+      "durationMs": 12000,
+      "castTimeMs": 3000,
+      "recastMs": 0,
+      "targetType": "AE Bard",
+      "spellType": "Beneficial",
+      "classes": "* Bard - Level 56",
+      "msgCastOnYou": "You feel an aura of vigorous protection surrounding you.",
+      "msgWearsOff": "The purifying chorus fades.",
+      "illusion": false,
+      "mana": 0,
+      "effects": [
+        "Increase Magic Resist by 42",
+        "Increase Poison Resist by 42",
+        "Increase Disease Resist by 42",
+        "Increase AC by 1"
+      ]
+    },
+    {
       "name": "Purifying Rhythms",
       "durationText": "3 ticks",
       "durationMs": 18000,
@@ -24530,7 +25739,7 @@
       "name": "Pyrocruor",
       "durationText": "1.9 minutes",
       "durationMs": 114000,
-      "castTimeMs": 5500,
+      "castTimeMs": 3000,
       "recastMs": 2250,
       "targetType": "Single",
       "spellType": "Detrimental",
@@ -24539,7 +25748,7 @@
       "msgCastOnOther": "Someone 's blood ignites.",
       "msgWearsOff": "Your blood cools.",
       "illusion": false,
-      "mana": 400,
+      "mana": 295,
       "effects": [
         "Decrease Hitpoints by 111 per tick"
       ]
@@ -24742,13 +25951,13 @@
       "eraTag": "Kunark",
       "durationText": "Instant",
       "durationMs": null,
-      "castTimeMs": 8000,
-      "recastMs": 120000,
+      "castTimeMs": 3000,
+      "recastMs": 18000,
       "targetType": "Self",
       "spellType": "Beneficial",
       "classes": "* Magician - Level 55",
       "illusion": false,
-      "mana": 200,
+      "mana": 725,
       "effects": [
         "Summon Pet: Burnout"
       ]
@@ -24947,7 +26156,7 @@
       "msgCastOnOther": "Someone swoons in raptured bliss.",
       "msgWearsOff": "The rapture fades.",
       "illusion": false,
-      "mana": 425,
+      "mana": 250,
       "effects": [
         "Mesmerize (2/61)",
         "Memblur(40%)"
@@ -25177,15 +26386,15 @@
       "name": "Reckoning",
       "durationText": "Instant",
       "durationMs": null,
-      "castTimeMs": 7000,
-      "recastMs": 7500,
+      "castTimeMs": 4500,
+      "recastMs": 1500,
       "targetType": "Single",
       "spellType": "Detrimental",
       "classes": "* Cleric - Level 54",
       "msgCastOnYou": "You have been struck down by the judgement of the gods.",
       "msgCastOnOther": "Someone has been struck by the judgement of the gods.",
       "illusion": false,
-      "mana": 250,
+      "mana": 206,
       "effects": [
         "Decrease Hitpoints by 630 (L54) to 675 (L60)"
       ]
@@ -25324,7 +26533,7 @@
       "name": "Remedy",
       "durationText": "Instant",
       "durationMs": null,
-      "castTimeMs": 3000,
+      "castTimeMs": 1750,
       "recastMs": 2250,
       "targetType": "Single",
       "spellType": "Beneficial",
@@ -25332,7 +26541,7 @@
       "msgCastOnYou": "Your wounds fade.",
       "msgCastOnOther": "Someone 's wounds fade away.",
       "illusion": false,
-      "mana": 175,
+      "mana": 167,
       "effects": [
         "Increase Hitpoints by 433 (L51) to 438 (L60)"
       ]
@@ -25494,7 +26703,7 @@
       "illusion": false,
       "mana": 150,
       "effects": [
-        "Increase Hitpoints by 187 (L24) to 265 (L50)",
+        "Increase Hitpoints by 187 (L24) to 280 (L55)",
         "Increase Hitpoints between 110 and 110 for two additional ticks."
       ]
     },
@@ -25634,7 +26843,7 @@
       "recastMs": 1500,
       "targetType": "Single Friendly (or Self)",
       "spellType": "Resist Buff",
-      "classes": "* Cleric - Level 30 * Shaman - Level 35 * Druid - Level 44",
+      "classes": "* Cleric - Level 30 * Shaman - Level 35 * Druid - Level 44 * Beastlord - Level 54",
       "msgCastOnYou": "You feel resistant from poison.",
       "msgCastOnOther": "Someone is resistant to poison.",
       "msgWearsOff": "Your poison resistance fades.",
@@ -25939,7 +27148,7 @@
     },
     {
       "name": "Ring of Cobalt Scar",
-      "eraTag": "Chardok Revamp",
+      "eraTag": "Kunark",
       "durationText": "Instant",
       "durationMs": null,
       "castTimeMs": 7000,
@@ -26005,7 +27214,7 @@
     },
     {
       "name": "Ring of Great Divide",
-      "eraTag": "Chardok Revamp",
+      "eraTag": "Kunark",
       "durationText": "Instant",
       "durationMs": null,
       "castTimeMs": 7000,
@@ -26193,7 +27402,7 @@
     },
     {
       "name": "Ring of the Combines",
-      "eraTag": "Velious",
+      "eraTag": "Kunark",
       "durationText": "Instant",
       "durationMs": null,
       "castTimeMs": 7000,
@@ -26227,7 +27436,7 @@
     },
     {
       "name": "Ring of Wakening Lands",
-      "eraTag": "Chardok Revamp",
+      "eraTag": "Kunark",
       "durationText": "Instant",
       "durationMs": null,
       "castTimeMs": 7000,
@@ -26319,6 +27528,33 @@
       "instrumentEnhanced": "Yes"
     },
     {
+      "name": "Rizlona's Fire",
+      "eraTag": "Kunark",
+      "durationText": "12 Sec",
+      "durationMs": 12000,
+      "castTimeMs": 3000,
+      "recastMs": 0,
+      "targetType": "Group",
+      "spellType": "Beneficial",
+      "classes": "* Bard - Level 53",
+      "msgCastOnYou": "Rizlona's fire pulses through your body.",
+      "msgWearsOff": "The fire fades away.",
+      "illusion": false,
+      "mana": 0,
+      "effects": [
+        "Focus — Spell Dmg: +1% to +15%",
+        "Only damage & healing spells",
+        "Instant spells only",
+        "Detrimental spells only",
+        "Not Targeted AE spells",
+        "Not PB AE spells",
+        "Not Uber Giants spells",
+        "Not Uber Dragons spells",
+        "Only spells up to L60 (fades 5%/level above)",
+        "Excludes weapon procs"
+      ]
+    },
+    {
       "name": "Ro Gate",
       "eraTag": "Classic",
       "durationText": "Instant",
@@ -26362,7 +27598,7 @@
       "recastMs": 6000,
       "targetType": "Single",
       "spellType": "Detrimental",
-      "classes": "* Druid - Level 39",
+      "classes": "* Druid - Level 37",
       "msgCastOnYou": "You are immolated in blazing flames.",
       "msgCastOnOther": "Someone is immolated in blazing flames.",
       "msgWearsOff": "The flames die down.",
@@ -26371,6 +27607,45 @@
       "effects": [
         "Decrease Fire Resist by 37 (L39) to 40 (L60)",
         "Decrease AC by 5 (L39) to 7 (L60)"
+      ]
+    },
+    {
+      "name": "Ro's Smoldering Disjunction",
+      "eraTag": "Kunark",
+      "durationText": "10 Min",
+      "durationMs": 600000,
+      "castTimeMs": 4500,
+      "recastMs": 6000,
+      "targetType": "Single",
+      "spellType": "Detrimental",
+      "classes": "* Druid - Level 56",
+      "msgCastOnYou": "You are surrounded by an outline of cold flame.",
+      "msgCastOnOther": "is surrounded by an outline of cold flame.",
+      "msgWearsOff": "The flames die away.",
+      "illusion": false,
+      "mana": 250,
+      "effects": [
+        "Decrease Hitpoints by 150",
+        "Decrease ATK by 57",
+        "Decrease AC by 21",
+        "Decrease Fire Resist by 64"
+      ]
+    },
+    {
+      "name": "Rod of Mystical Transvergence",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 4500,
+      "recastMs": 1500,
+      "targetType": "Friendly",
+      "spellType": "Beneficial",
+      "classes": "* Magician - Level 56",
+      "msgCastOnYou": "A mystical staff forms in your hands.",
+      "illusion": false,
+      "mana": 400,
+      "effects": [
+        "Rod of Mystical Transvergence"
       ]
     },
     {
@@ -26589,7 +27864,8 @@
       "mana": 120,
       "effects": [
         "Stun (6.00 sec/55)",
-        "Decrease Hitpoints between 40 and 90."
+        "Decrease Hitpoints between 40 and 90.",
+        "Hits up to 5 targets"
       ]
     },
     {
@@ -26606,6 +27882,22 @@
       "mana": 100,
       "effects": [
         "Sacrifice (Level 46 to 59)"
+      ]
+    },
+    {
+      "name": "Sacrifice",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 5000,
+      "recastMs": 1500,
+      "targetType": "Group Member",
+      "spellType": "Beneficial",
+      "classes": "* Necromancer - Level 51",
+      "illusion": false,
+      "mana": 100,
+      "effects": [
+        "Sacrifice"
       ]
     },
     {
@@ -26702,6 +27994,27 @@
       ]
     },
     {
+      "name": "Savagery",
+      "eraTag": "Kunark",
+      "durationText": "6 Min 30 Sec",
+      "durationMs": 390000,
+      "castTimeMs": 3000,
+      "recastMs": 180000,
+      "targetType": "Friendly",
+      "spellType": "Beneficial",
+      "classes": "* Beastlord - Level 60",
+      "msgCastOnYou": "Your lips curl into a feral snarl as you descend into savagery.",
+      "msgCastOnOther": "'s lips curl into a feral snarl as they descend into savagery.",
+      "msgWearsOff": "The savagery fades.",
+      "illusion": false,
+      "mana": 450,
+      "effects": [
+        "Increase STA by 25",
+        "Increase ATK by 100",
+        "Increase All Resists by 50"
+      ]
+    },
+    {
       "name": "Scale of Wolf",
       "eraTag": "Classic",
       "durationText": "45 minutes",
@@ -26782,7 +28095,7 @@
       "eraTag": "Kunark",
       "durationText": "Instant",
       "durationMs": null,
-      "castTimeMs": 2000,
+      "castTimeMs": 3000,
       "recastMs": 2250,
       "targetType": "Line of Sight",
       "spellType": "Detrimental",
@@ -26790,7 +28103,7 @@
       "msgCastOnYou": "The Scars of Sigil burn you.",
       "msgCastOnOther": "Someone is burned by the Scars of Sigil.",
       "illusion": false,
-      "mana": 175,
+      "mana": 186,
       "effects": [
         "Decrease Hitpoints by 450"
       ]
@@ -26895,7 +28208,8 @@
       "illusion": false,
       "mana": 361,
       "effects": [
-        "Decrease Hitpoints by 597 (L51) to 608 (L54)"
+        "Decrease Hitpoints by 597 (L51) to 608 (L54)",
+        "Hits up to 8 targets"
       ]
     },
     {
@@ -26941,15 +28255,15 @@
       "eraTag": "Kunark",
       "durationText": "Instant",
       "durationMs": null,
-      "castTimeMs": 4000,
-      "recastMs": 2500,
+      "castTimeMs": 6000,
+      "recastMs": 1500,
       "targetType": "Single",
       "spellType": "Detrimental",
       "classes": "* Druid - Level 54",
       "msgCastOnYou": "Your skin melts.",
       "msgCastOnOther": "Someone 's skin melts.",
       "illusion": false,
-      "mana": 250,
+      "mana": 264,
       "effects": [
         "Decrease Hitpoints by 688"
       ]
@@ -27088,6 +28402,25 @@
       ]
     },
     {
+      "name": "Scryer's Trespass",
+      "eraTag": "Kunark",
+      "durationText": "1 Min",
+      "durationMs": 60000,
+      "castTimeMs": 4500,
+      "recastMs": 200000,
+      "targetType": "Single",
+      "spellType": "Detrimental",
+      "classes": "* Enchanter - Level 52",
+      "msgCastOnYou": "You hear voices in your head.",
+      "msgCastOnOther": "looks around wildly.",
+      "msgWearsOff": "The voices in your head grow quiet.",
+      "illusion": false,
+      "mana": 5,
+      "effects": [
+        "Decrease Mana by 50 per tick"
+      ]
+    },
+    {
       "name": "Scythe of Darkness",
       "eraTag": "Classic",
       "durationText": "Instant",
@@ -27207,7 +28540,7 @@
       "eraTag": "Kunark",
       "durationText": "Instant",
       "durationMs": null,
-      "castTimeMs": 7000,
+      "castTimeMs": 6500,
       "recastMs": 2250,
       "targetType": "Line of Sight",
       "spellType": "Detrimental",
@@ -27215,7 +28548,7 @@
       "msgCastOnYou": "You are seared by the Seeking Flame of Seukor.",
       "msgCastOnOther": "Someone is burnt by the Seeking Flame of Seukor.",
       "illusion": false,
-      "mana": 320,
+      "mana": 413,
       "effects": [
         "Decrease Hitpoints by 1024"
       ]
@@ -27275,6 +28608,27 @@
         "Increase Movement Speed by 15%"
       ],
       "instrumentEnhanced": "Yes"
+    },
+    {
+      "name": "Selo's Assonant Strain",
+      "eraTag": "Kunark",
+      "durationText": "12 Sec",
+      "durationMs": 12000,
+      "castTimeMs": 3000,
+      "recastMs": 0,
+      "targetType": "PB AE",
+      "spellType": "Detrimental",
+      "classes": "* Bard - Level 54",
+      "msgCastOnYou": "Silver strands of music bind you.",
+      "msgCastOnOther": "is bound by silver strands of music.",
+      "msgWearsOff": "The strands fade.",
+      "illusion": false,
+      "mana": 0,
+      "effects": [
+        "Decrease Movement Speed by 43%",
+        "Decrease Attack Speed by 23%",
+        "Hits up to 8 targets"
+      ]
     },
     {
       "name": "Selo's Assonant Strane",
@@ -27478,6 +28832,46 @@
       ]
     },
     {
+      "name": "Sha's Advantage",
+      "eraTag": "Kunark",
+      "durationText": "3 Min 30 Sec",
+      "durationMs": 210000,
+      "castTimeMs": 5000,
+      "recastMs": 5000,
+      "targetType": "Single",
+      "spellType": "Detrimental",
+      "classes": "* Beastlord - Level 60",
+      "msgCastOnYou": "You lose your fighting edge.",
+      "msgCastOnOther": "loses their fighting edge.",
+      "msgWearsOff": "You regain your fighting edge.",
+      "illusion": false,
+      "mana": 125,
+      "effects": [
+        "Decrease Attack Speed by 50%",
+        "Increase Disease Counter by 16"
+      ]
+    },
+    {
+      "name": "Sha's Ferocity",
+      "eraTag": "Kunark",
+      "durationText": "60 Min",
+      "durationMs": 3600000,
+      "castTimeMs": 6500,
+      "recastMs": 1500,
+      "targetType": "Pet",
+      "spellType": "Beneficial",
+      "classes": "* Beastlord - Level 59",
+      "msgCastOnOther": "growls with the ferocity of Sha.",
+      "illusion": false,
+      "mana": 350,
+      "effects": [
+        "Increase Strength by 95",
+        "Increase Attack Speed by 80%",
+        "Increase ATK by 60",
+        "Increase AC by 50"
+      ]
+    },
+    {
       "name": "Sha's Lethargy",
       "eraTag": "Classic",
       "durationText": "2 Min 30 Sec",
@@ -27495,6 +28889,47 @@
       "effects": [
         "Decrease Melee Haste by 40%",
         "Increase Disease Counter by 12"
+      ]
+    },
+    {
+      "name": "Sha's Restoration",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 3750,
+      "recastMs": 1500,
+      "targetType": "Pet",
+      "spellType": "Beneficial",
+      "classes": "* Beastlord - Level 55",
+      "msgCastOnOther": "feels rejuvenated.",
+      "illusion": false,
+      "mana": 404,
+      "effects": [
+        "Increase Hitpoints by 1,426",
+        "Cure Disease: 20 counters",
+        "Cure Poison: 20 counters",
+        "Cure Curse: 20 counters"
+      ]
+    },
+    {
+      "name": "Sha's Vengeance",
+      "eraTag": "Kunark",
+      "durationText": "120 minutes",
+      "durationMs": 7200000,
+      "castTimeMs": 0,
+      "recastMs": 0,
+      "targetType": "Single",
+      "spellType": "Slow",
+      "classes": "This spell is cast by NPCs only.",
+      "msgCastOnYou": "You are wracked by the vengeance of Sha.",
+      "msgCastOnOther": "Someone is wracked by the vengeance of Sha.",
+      "msgWearsOff": "The pain subsides.",
+      "illusion": false,
+      "mana": 0,
+      "effects": [
+        "Slows Attack Speed by 55% (L55)",
+        "Increase Disease Counters by 9",
+        "Reduces Hit Points by -23 per tick"
       ]
     },
     {
@@ -27733,7 +29168,8 @@
         "Illusion (race #796)",
         "Increase Movement Speed by up to 60%",
         "Grants Ultravision",
-        "Increase ATK Power by up to 51"
+        "Increase ATK Power by up to 51",
+        "100% chance · Illusion Benefit Dena"
       ]
     },
     {
@@ -27756,6 +29192,19 @@
         "Increase Movement Speed by 49% (L39) to 60% (L60)",
         "Increase ATK by 30"
       ]
+    },
+    {
+      "name": "Shared Purity",
+      "eraTag": "Kunark",
+      "durationMs": null,
+      "castTimeMs": 4500,
+      "recastMs": 1500,
+      "classes": "* Cleric - Level 64",
+      "msgCastOnYou": "You feel resistant to corruption.",
+      "msgCastOnOther": "Someone is resistant to corruption.",
+      "msgWearsOff": "Your corruption resistance fades.",
+      "illusion": false,
+      "mana": 50
     },
     {
       "name": "Sharik's Replenishing",
@@ -28136,7 +29585,7 @@
       "recastMs": 6000,
       "targetType": "Single Friendly (or Self)",
       "spellType": "Beneficial",
-      "classes": "* Shaman - Level 31",
+      "classes": "* Shaman - Level 31 * Beastlord - Level 56",
       "msgCastOnYou": "A shifting spirit shield surrounds you.",
       "msgCastOnOther": "Someone is surrounded by a shifting spirit shield.",
       "msgWearsOff": "You are no longer shielded.",
@@ -28203,6 +29652,24 @@
       "mana": 18,
       "effects": [
         "Decrease Hitpoints by 37 (L7) to 42 (L12)"
+      ]
+    },
+    {
+      "name": "Shock of Fiery Blades",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 6350,
+      "recastMs": 1500,
+      "targetType": "Single",
+      "spellType": "Detrimental",
+      "classes": "* Magician - Level 60",
+      "msgCastOnYou": "You are seared by a thousand fiery blades.",
+      "msgCastOnOther": "is seared by a thousand fiery blades.",
+      "illusion": false,
+      "mana": 335,
+      "effects": [
+        "Decrease Hitpoints by 1,294"
       ]
     },
     {
@@ -28335,7 +29802,7 @@
       "eraTag": "Kunark",
       "durationText": "Instant",
       "durationMs": null,
-      "castTimeMs": 6000,
+      "castTimeMs": 6250,
       "recastMs": 2250,
       "targetType": "Single",
       "spellType": "Detrimental",
@@ -28343,7 +29810,7 @@
       "msgCastOnYou": "You have been lacerated by deadly steel.",
       "msgCastOnOther": "Someone is lacerated by deadly steel.",
       "illusion": false,
-      "mana": 275,
+      "mana": 293,
       "effects": [
         "Decrease Hitpoints by 795 (L57) to 825 (L60)"
       ]
@@ -28417,7 +29884,8 @@
       "illusion": false,
       "mana": 200,
       "effects": [
-        "Decrease Hitpoints by 111 (L28) to 118 (L35)"
+        "Decrease Hitpoints by 111 (L28) to 118 (L35)",
+        "Hits up to 4 targets"
       ]
     },
     {
@@ -28537,7 +30005,7 @@
       "durationText": "1 hour 12 minutes",
       "durationMs": 4320000,
       "castTimeMs": 6000,
-      "recastMs": 12000,
+      "recastMs": 1500,
       "targetType": "Single",
       "spellType": "Beneficial",
       "classes": "* Shaman - Level 54",
@@ -28552,7 +30020,7 @@
     },
     {
       "name": "Shroud of Undeath",
-      "eraTag": "Chardok Revamp",
+      "eraTag": "Kunark",
       "durationText": "20 minutes",
       "durationMs": 1200000,
       "castTimeMs": 3000,
@@ -28566,7 +30034,8 @@
       "mana": 100,
       "effects": [
         "Add Proc: Shroud of Death Strike",
-        "Add effect: Icebone Skeletal Form"
+        "Add effect: Icebone Skeletal Form",
+        "100% chance · Icebone Skeletal Form"
       ]
     },
     {
@@ -29037,6 +30506,27 @@
       ]
     },
     {
+      "name": "Skyfire Mountains Portal",
+      "eraTag": "Classic",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 9000,
+      "recastMs": 1500,
+      "targetType": "Group v1",
+      "spellType": "Beneficial",
+      "classes": "* Wizard - Level 36",
+      "msgCastOnOther": "Someone creates a shimmering portal.",
+      "msgWearsOff": "The portal shimmers and fades.",
+      "illusion": false,
+      "mana": 300,
+      "effects": [
+        "Evacuate to -3097,787,-158 in skyfire"
+      ],
+      "otherNames": [
+        "Tishan's Relocation"
+      ]
+    },
+    {
       "name": "Slime Mist",
       "durationText": "1 ticks @L1 to 6.5 minutes @L65",
       "durationMs": 390000,
@@ -29054,7 +30544,7 @@
       ]
     },
     {
-      "name": "Sloths Healing",
+      "name": "Sloth's Healing",
       "eraTag": "Kunark",
       "durationText": "24s",
       "durationMs": 24000,
@@ -29062,7 +30552,7 @@
       "recastMs": 1500,
       "targetType": "Single",
       "spellType": "Heal Over Time",
-      "classes": "* Shaman - Level 50+",
+      "classes": "* Shaman - Level 58+",
       "msgCastOnYou": "You .",
       "msgCastOnOther": "Someone .",
       "illusion": false,
@@ -29070,10 +30560,13 @@
       "effects": [
         "Increase Current Hit Points by 300 per Tick",
         "Decrease Movement Speed by 100%"
+      ],
+      "otherNames": [
+        "Sloths Healing"
       ]
     },
     {
-      "name": "Slugs Healing",
+      "name": "Slug's Healing",
       "eraTag": "Classic",
       "durationText": "24s",
       "durationMs": 24000,
@@ -29089,6 +30582,9 @@
       "effects": [
         "Increase Current Hit Points by 200 per Tick",
         "Decrease Movement Speed by 100%"
+      ],
+      "otherNames": [
+        "Slugs Healing"
       ]
     },
     {
@@ -29126,7 +30622,7 @@
       ]
     },
     {
-      "name": "Snails Healing",
+      "name": "Snail's Healing",
       "eraTag": "Classic",
       "durationText": "24s",
       "durationMs": 24000,
@@ -29142,6 +30638,9 @@
       "effects": [
         "Increase Current Hit Points by 60 per Tick",
         "Decrease Movement Speed by 100%"
+      ],
+      "otherNames": [
+        "Snails Healing"
       ]
     },
     {
@@ -29321,7 +30820,8 @@
         "Fear(1)",
         "Decrease Hitpoints by 8 per tick",
         "Increase Movement Speed by 45%",
-        "Night time only"
+        "Night time only",
+        "Hits up to 8 targets"
       ],
       "instrumentEnhanced": "Yes"
     },
@@ -29698,6 +31198,25 @@
       ]
     },
     {
+      "name": "Spellshield",
+      "eraTag": "Kunark",
+      "durationText": "110 Min",
+      "durationMs": 6600000,
+      "castTimeMs": 5000,
+      "recastMs": 1500,
+      "targetType": "Friendly",
+      "spellType": "Beneficial",
+      "classes": "* Wizard - Level 58",
+      "msgCastOnYou": "A barrier of magical energies surrounds you.",
+      "msgCastOnOther": "is surrounded by a barrier of magical energies.",
+      "msgWearsOff": "The magical barrier fades.",
+      "illusion": false,
+      "mana": 350,
+      "effects": [
+        "Increase SS by 650"
+      ]
+    },
+    {
       "name": "Sphere of Light",
       "eraTag": "Classic",
       "durationText": "Instant",
@@ -29885,6 +31404,24 @@
       ]
     },
     {
+      "name": "Spirit of Flame",
+      "eraTag": "Kunark",
+      "durationText": "48 Min",
+      "durationMs": 2880000,
+      "castTimeMs": 3000,
+      "recastMs": 6000,
+      "targetType": "Pet",
+      "spellType": "Beneficial",
+      "classes": "* Beastlord - Level 56",
+      "msgCastOnOther": "is imbued with the spirit of flames.",
+      "illusion": false,
+      "mana": 130,
+      "effects": [
+        "Procs Spirit of Flame Strike (2.5× rate)",
+        "Increase DEX by 75"
+      ]
+    },
+    {
       "name": "Spirit of Herikol",
       "eraTag": "Classic",
       "durationText": "Instant",
@@ -29993,6 +31530,38 @@
       ]
     },
     {
+      "name": "Spirit of Khati Sha",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 11000,
+      "recastMs": 10000,
+      "targetType": "Self",
+      "spellType": "Beneficial",
+      "classes": "* Beastlord - Level 60",
+      "illusion": false,
+      "mana": 450,
+      "effects": [
+        "Summons a Warder Pet"
+      ]
+    },
+    {
+      "name": "Spirit of Khurenz",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 10000,
+      "recastMs": 10000,
+      "targetType": "Self",
+      "spellType": "Beneficial",
+      "classes": "* Beastlord - Level 58",
+      "illusion": false,
+      "mana": 400,
+      "effects": [
+        "Summons a Warder Pet"
+      ]
+    },
+    {
       "name": "Spirit of Lightning",
       "eraTag": "Classic",
       "durationText": "40 minutes",
@@ -30067,6 +31636,22 @@
         "Root",
         "Increase Hitpoints by 10 per tick (L59) to 13 per tick (L60)",
         "Increase Mana by 4 per tick"
+      ]
+    },
+    {
+      "name": "Spirit of Omakin",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 8000,
+      "recastMs": 10000,
+      "targetType": "Self",
+      "spellType": "Beneficial",
+      "classes": "* Beastlord - Level 54",
+      "illusion": false,
+      "mana": 300,
+      "effects": [
+        "Summons a Warder Pet"
       ]
     },
     {
@@ -30164,6 +31749,24 @@
       ]
     },
     {
+      "name": "Spirit of Snow",
+      "eraTag": "Kunark",
+      "durationText": "48 Min",
+      "durationMs": 2880000,
+      "castTimeMs": 3000,
+      "recastMs": 6000,
+      "targetType": "Pet",
+      "spellType": "Beneficial",
+      "classes": "* Beastlord - Level 54",
+      "msgCastOnOther": "is imbued with the spirit of snow.",
+      "illusion": false,
+      "mana": 120,
+      "effects": [
+        "Procs Spirit of Snow Strike (2.5× rate)",
+        "Increase DEX by 75"
+      ]
+    },
+    {
       "name": "Spirit of the Blizzard",
       "eraTag": "Classic",
       "durationText": "42 minutes",
@@ -30193,7 +31796,7 @@
       "msgCastOnYou": "You summon a howling spirit.",
       "msgCastOnOther": "Someone summons a howling spirit.",
       "illusion": false,
-      "mana": 850,
+      "mana": 650,
       "effects": [
         "Summon Pet: SpiritWolf237"
       ]
@@ -30256,6 +31859,24 @@
       ]
     },
     {
+      "name": "Spirit of the Storm",
+      "eraTag": "Kunark",
+      "durationText": "48 Min",
+      "durationMs": 2880000,
+      "castTimeMs": 3000,
+      "recastMs": 6000,
+      "targetType": "Pet",
+      "spellType": "Beneficial",
+      "classes": "* Beastlord - Level 53",
+      "msgCastOnOther": "is imbued with the spirit of an ancient storm.",
+      "illusion": false,
+      "mana": 110,
+      "effects": [
+        "Procs Spirit of Storm Strike (2.5× rate)",
+        "Increase DEX by 75"
+      ]
+    },
+    {
       "name": "Spirit of Vermin",
       "eraTag": "Classic",
       "durationText": "48 minutes",
@@ -30289,6 +31910,24 @@
       "effects": [
         "Decrease Hit Points by 102",
         "Increase Hate by 50"
+      ]
+    },
+    {
+      "name": "Spirit of Wind",
+      "eraTag": "Kunark",
+      "durationText": "48 Min",
+      "durationMs": 2880000,
+      "castTimeMs": 3000,
+      "recastMs": 6000,
+      "targetType": "Pet",
+      "spellType": "Beneficial",
+      "classes": "* Beastlord - Level 51",
+      "msgCastOnOther": "is imbued with the spirits of the four winds.",
+      "illusion": false,
+      "mana": 100,
+      "effects": [
+        "Procs Spirit of Wind Strike (2.5× rate)",
+        "Increase DEX by 75"
       ]
     },
     {
@@ -30331,6 +31970,22 @@
       "mana": 200,
       "effects": [
         "Summon Pet: Level 31 Warder"
+      ]
+    },
+    {
+      "name": "Spirit of Zehkes",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 9000,
+      "recastMs": 10000,
+      "targetType": "Self",
+      "spellType": "Beneficial",
+      "classes": "* Beastlord - Level 56",
+      "illusion": false,
+      "mana": 350,
+      "effects": [
+        "Summons a Warder Pet"
       ]
     },
     {
@@ -30501,10 +32156,70 @@
       ]
     },
     {
+      "name": "Spiritual Purity",
+      "eraTag": "Kunark",
+      "durationText": "72 Min",
+      "durationMs": 4320000,
+      "castTimeMs": 5000,
+      "recastMs": 1500,
+      "targetType": "Group",
+      "spellType": "Beneficial",
+      "classes": "* Beastlord - Level 59",
+      "msgCastOnYou": "An aura of spiritual purity envelops you.",
+      "msgCastOnOther": "is enveloped by an aura of spiritual purity.",
+      "msgWearsOff": "The aura of purity fades.",
+      "illusion": false,
+      "mana": 700,
+      "effects": [
+        "Increase Mana by 7 per tick",
+        "Increase Hitpoints by 7 per tick"
+      ]
+    },
+    {
+      "name": "Spiritual Radiance",
+      "eraTag": "Kunark",
+      "durationText": "72 Min",
+      "durationMs": 4320000,
+      "castTimeMs": 5000,
+      "recastMs": 1500,
+      "targetType": "Group",
+      "spellType": "Beneficial",
+      "classes": "* Beastlord - Level 52",
+      "msgCastOnYou": "An aura of spiritual radiance envelops you.",
+      "msgCastOnOther": "is enveloped by an aura of spiritual radiance.",
+      "msgWearsOff": "The aura of radiance fades.",
+      "illusion": false,
+      "mana": 550,
+      "effects": [
+        "Increase Mana by 5 per tick",
+        "Increase Hitpoints by 5 per tick"
+      ]
+    },
+    {
+      "name": "Spiritual Strength",
+      "eraTag": "Kunark",
+      "durationText": "72 Min",
+      "durationMs": 4320000,
+      "castTimeMs": 10000,
+      "recastMs": 1500,
+      "targetType": "Friendly",
+      "spellType": "Beneficial",
+      "classes": "* Beastlord - Level 60",
+      "msgCastOnYou": "You feel imbued with spiritual strength.",
+      "msgCastOnOther": "has been filled with spiritual strength.",
+      "msgWearsOff": "Your spiritual strength fades.",
+      "illusion": false,
+      "mana": 150,
+      "effects": [
+        "Increase ATK by 25",
+        "Increase Max Hitpoints by 150"
+      ]
+    },
+    {
       "name": "Splurt",
       "durationText": "1.7 minutes",
       "durationMs": 102000,
-      "castTimeMs": 4000,
+      "castTimeMs": 3000,
       "recastMs": 2250,
       "targetType": "Single",
       "spellType": "Detrimental",
@@ -30683,7 +32398,7 @@
       "recastMs": 1500,
       "targetType": "Single Friendly (or Self)",
       "spellType": "Statistic Buff",
-      "classes": "* Shaman - Level 43",
+      "classes": "* Shaman - Level 43 * Beastlord - Level 57",
       "msgCastOnYou": "You feel robust.",
       "msgCastOnOther": "Someone looks robust.",
       "msgWearsOff": "Your stamina fades.",
@@ -31381,7 +33096,7 @@
       "msgCastOnOther": "Someone creates a mystic portal.",
       "msgWearsOff": "The portal shimmers and fades.",
       "illusion": false,
-      "mana": 350,
+      "mana": 100,
       "effects": [
         "Decrease Mana by 750",
         "Evacuate to -150,-1,-1 in same"
@@ -31637,6 +33352,22 @@
       ]
     },
     {
+      "name": "Summon Brilliant Bauble",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 6000,
+      "recastMs": 6000,
+      "targetType": "Self",
+      "spellType": "Beneficial",
+      "classes": "* Magician - Level 52",
+      "illusion": false,
+      "mana": 160,
+      "effects": [
+        "Summoned: Jolum's Brilliant Bauble"
+      ]
+    },
+    {
       "name": "Summon Coldstone",
       "eraTag": "Classic",
       "durationText": "Instant",
@@ -31661,7 +33392,7 @@
       "recastMs": 1500,
       "targetType": "Self",
       "spellType": "Utility Beneficial",
-      "classes": "* Beastlord - Level 31 * Enchanter - Level 43 * Magician - Level 36 * Necromancer - Level 40 * Druid - Level 41 * Shaman - Level 40",
+      "classes": "* Beastlord - Level 31 * Magician - Level 36 * Necromancer - Level 40 * Shaman - Level 40 * Druid - Level 41 * Enchanter - Level 43 * Shadowknight - Level 52",
       "msgCastOnYou": "You summon your companion to your side.",
       "msgCastOnOther": "Someone summons a companion to their side.",
       "illusion": false,
@@ -31943,6 +33674,22 @@
       ]
     },
     {
+      "name": "Summon Iron Bracelet",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 6000,
+      "recastMs": 6000,
+      "targetType": "Self",
+      "spellType": "Beneficial",
+      "classes": "* Magician - Level 54",
+      "illusion": false,
+      "mana": 160,
+      "effects": [
+        "Summoned: Rallican's Iron Bracelet"
+      ]
+    },
+    {
       "name": "Summon Jade Bracelet",
       "eraTag": "Classic",
       "durationText": "Instant",
@@ -32105,7 +33852,7 @@
       "effects": [
         "Summon Item: Summoned: Phantom Satchel",
         "Summon Into Bag: Summoned: Phantom Plate Helm",
-        "Summon Into Bag: Summoned: Phantom Breastplate",
+        "Summon Into Bag: Summoned: Phantom Plate Breastplate",
         "Summon Into Bag: Summoned: Phantom Plate Vambraces",
         "Summon Into Bag: Summoned: Phantom Plate Bracers",
         "Summon Into Bag: Summoned: Phantom Plate Bracers",
@@ -32128,6 +33875,22 @@
       "mana": 100,
       "effects": [
         "Summon Item: Summoned: Ring of Flight"
+      ]
+    },
+    {
+      "name": "Summon Ruby Bracelet",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 6000,
+      "recastMs": 6000,
+      "targetType": "Self",
+      "spellType": "Beneficial",
+      "classes": "* Magician - Level 54",
+      "illusion": false,
+      "mana": 160,
+      "effects": [
+        "Summoned: Gallenite's Ruby Bracelet"
       ]
     },
     {
@@ -32609,7 +34372,8 @@
       "illusion": false,
       "mana": 875,
       "effects": [
-        "Decrease Hitpoints by 854"
+        "Decrease Hitpoints by 854",
+        "Hits up to 8 targets"
       ]
     },
     {
@@ -32627,7 +34391,8 @@
       "illusion": false,
       "mana": 100,
       "effects": [
-        "Decrease STR by 22 (L34) to 30 (L50)"
+        "Decrease STR by 22 (L34) to 30 (L50)",
+        "Hits up to 8 targets"
       ]
     },
     {
@@ -33030,6 +34795,16 @@
       "instrumentEnhanced": "No"
     },
     {
+      "name": "Table Flip",
+      "eraTag": "Classic",
+      "durationMs": null,
+      "castTimeMs": 10000,
+      "classes": "This spell is cast by NPCs only.",
+      "msgCastOnYou": "The Game Master has flipped the table on you.",
+      "msgCastOnOther": "Someone is crushed under the chess table.",
+      "illusion": false
+    },
+    {
       "name": "Tagar's Insects",
       "eraTag": "Classic",
       "durationText": "2 Min 30 Sec",
@@ -33079,7 +34854,7 @@
       "recastMs": 7500,
       "targetType": "Single Friendly (or Self)",
       "spellType": "Statistic Buff",
-      "classes": "* Shaman - Level 40",
+      "classes": "* Shaman - Level 40 * Beastlord - Level 58",
       "msgCastOnYou": "You feel tough.",
       "msgCastOnOther": "Someone looks tougher.",
       "msgWearsOff": "Your hit points fade.",
@@ -33114,7 +34889,7 @@
       "durationText": "1 hour 12 minutes",
       "durationMs": 4320000,
       "castTimeMs": 8000,
-      "recastMs": 12000,
+      "recastMs": 1500,
       "targetType": "Single",
       "spellType": "Beneficial",
       "classes": "* Shaman - Level 55",
@@ -33269,7 +35044,7 @@
       "recastMs": 5000,
       "targetType": "Single Friendly (or Self)",
       "spellType": "Statistic Buff",
-      "classes": "* Shaman - Level 32",
+      "classes": "* Shaman - Level 32 * Beastlord - Level 53",
       "msgCastOnYou": "You feel tough.",
       "msgCastOnOther": "Someone looks tougher.",
       "msgWearsOff": "Your hit points fade.",
@@ -33564,7 +35339,7 @@
       "msgCastOnYou": "Your skin blisters as the tears of Druzzil rain down on you.",
       "msgCastOnOther": "Someone 's skin blisters as the tears of Druzzil rain upon them.",
       "illusion": false,
-      "mana": 380,
+      "mana": 338,
       "effects": [
         "Decrease Hitpoints by 600"
       ]
@@ -33600,7 +35375,7 @@
       "msgCastOnYou": "Your skin blisters as the tears of Solusek rain down on you.",
       "msgCastOnOther": "Someone 's skin blisters as the tears of Solusek rain upon them.",
       "illusion": false,
-      "mana": 408,
+      "mana": 421,
       "effects": [
         "Decrease Hitpoints by 645"
       ]
@@ -33663,6 +35438,24 @@
       "effects": [
         "Decrease Attack Speed by 32% (L24) to 50% (L60)",
         "Increase Disease Counter by 9"
+      ]
+    },
+    {
+      "name": "Terror Lifetap",
+      "eraTag": "Classic",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 0,
+      "recastMs": 18000,
+      "targetType": "Lifetap",
+      "spellType": "Detrimental",
+      "classes": "* Item Effect * Pet Proc",
+      "msgCastOnYou": "You feel your life force drain away.",
+      "msgCastOnOther": "Someone staggers.",
+      "illusion": false,
+      "mana": 0,
+      "effects": [
+        "Decrease Hit Points by 20"
       ]
     },
     {
@@ -33753,7 +35546,8 @@
       "effects": [
         "Blindness(-1)",
         "Stun for 0.0 seconds",
-        "Decrease HP when cast by 605"
+        "Decrease HP when cast by 605",
+        "Hits up to 8 targets"
       ]
     },
     {
@@ -33886,6 +35680,17 @@
       ]
     },
     {
+      "name": "Throw Pool Ball",
+      "eraTag": "Classic",
+      "durationMs": null,
+      "castTimeMs": 1000,
+      "recastMs": 1000,
+      "classes": "This spell is cast by NPCs only.",
+      "msgCastOnYou": "Your concentration wavers as you are stricken by a pool ball.",
+      "msgCastOnOther": "Someone staggers and winces in pain.",
+      "illusion": false
+    },
+    {
       "name": "Thunder Blast",
       "eraTag": "Velious",
       "durationText": "1 ticks @L1 to 6.5 minutes @L65",
@@ -33960,6 +35765,26 @@
       ]
     },
     {
+      "name": "Thunderbolt",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 3000,
+      "recastMs": 18000,
+      "targetType": "Targeted AE",
+      "spellType": "Detrimental",
+      "classes": "* Wizard - Level 54",
+      "msgCastOnYou": "You have been stunned by thunder.",
+      "msgCastOnOther": "has been thunder-stunned.",
+      "illusion": false,
+      "mana": 300,
+      "effects": [
+        "Stun: 3s (up to L55)",
+        "Decrease Hitpoints by 600",
+        "Hits up to 5 targets"
+      ]
+    },
+    {
       "name": "Thunderclap",
       "eraTag": "Classic",
       "durationText": "Instant",
@@ -33975,7 +35800,8 @@
       "mana": 175,
       "effects": [
         "Decrease Hitpoints by 210 (L30) to 232 (L38)",
-        "Stun for 0.0 seconds"
+        "Stun for 0.0 seconds",
+        "Hits up to 8 targets"
       ]
     },
     {
@@ -34052,24 +35878,6 @@
       "effects": [
         "Stun (5.00 sec/55)",
         "Decrease Hitpoints by 30 (L20) to 50 (L40)"
-      ]
-    },
-    {
-      "name": "Tishan's Relocation",
-      "eraTag": "Classic",
-      "durationText": "Instant",
-      "durationMs": null,
-      "castTimeMs": 9000,
-      "recastMs": 1500,
-      "targetType": "Group v1",
-      "spellType": "Beneficial",
-      "classes": "* Wizard - Level 36",
-      "msgCastOnOther": "Someone creates a shimmering portal.",
-      "msgWearsOff": "The portal shimmers and fades.",
-      "illusion": false,
-      "mana": 300,
-      "effects": [
-        "Evacuate to -3097,787,-158 in skyfire"
       ]
     },
     {
@@ -34231,7 +36039,6 @@
       "mana": 200,
       "effects": [
         "Increase Hitpoints v2 by 300 per tick",
-        "Decrease Movement Speed by 70-90%",
         "Decrease Attack Speed by 30%"
       ]
     },
@@ -34253,7 +36060,7 @@
       ]
     },
     {
-      "name": "Tortoises Healing",
+      "name": "Tortoise's Healing",
       "eraTag": "Classic",
       "durationText": "24 Sec",
       "durationMs": 24000,
@@ -34270,13 +36077,16 @@
       "effects": [
         "Increase Hitpoints by 120 per tick",
         "Decrease Movement Speed by 100%"
+      ],
+      "otherNames": [
+        "Tortoises Healing"
       ]
     },
     {
       "name": "Touch of Night",
       "durationText": "Instant",
       "durationMs": null,
-      "castTimeMs": 6000,
+      "castTimeMs": 3200,
       "recastMs": 2250,
       "targetType": "Lifetap",
       "spellType": "Detrimental",
@@ -34284,7 +36094,7 @@
       "msgCastOnYou": "Your life force drains away at the Touch of Night.",
       "msgCastOnOther": "Someone staggers.",
       "illusion": false,
-      "mana": 405,
+      "mana": 382,
       "effects": [
         "Decrease Hitpoints by 720"
       ]
@@ -34465,7 +36275,7 @@
     },
     {
       "name": "Translocate: Cobalt Scar",
-      "eraTag": "Chardok Revamp",
+      "eraTag": "Kunark",
       "durationText": "Instant",
       "durationMs": null,
       "castTimeMs": 10000,
@@ -34482,14 +36292,14 @@
     },
     {
       "name": "Translocate: Combine",
-      "eraTag": "Velious",
+      "eraTag": "Kunark",
       "durationText": "Instant",
       "durationMs": null,
       "castTimeMs": 10000,
       "recastMs": 6000,
       "targetType": "Single",
       "spellType": "Beneficial",
-      "classes": "* Wizard - Level 39",
+      "classes": "* Wizard - Level 38",
       "msgCastOnOther": "Someone fades away.",
       "illusion": false,
       "mana": 225,
@@ -34533,7 +36343,7 @@
     },
     {
       "name": "Translocate: Great Divide",
-      "eraTag": "Chardok Revamp",
+      "eraTag": "Kunark",
       "durationText": "Instant",
       "durationMs": null,
       "castTimeMs": 10000,
@@ -34584,7 +36394,7 @@
     },
     {
       "name": "Translocate: Iceclad",
-      "eraTag": "Chardok Revamp",
+      "eraTag": "Kunark",
       "durationText": "Instant",
       "durationMs": null,
       "castTimeMs": 10000,
@@ -34754,7 +36564,7 @@
     },
     {
       "name": "Translocate: Wakening Lands",
-      "eraTag": "Chardok Revamp",
+      "eraTag": "Kunark",
       "durationText": "Instant",
       "durationMs": null,
       "castTimeMs": 10000,
@@ -34899,10 +36709,29 @@
       ]
     },
     {
+      "name": "Trickster's Augmentation",
+      "eraTag": "Kunark",
+      "durationText": "6 Min 30 Sec",
+      "durationMs": 390000,
+      "castTimeMs": 4000,
+      "recastMs": 200000,
+      "targetType": "Group Member",
+      "spellType": "Beneficial",
+      "classes": "* Enchanter - Level 52",
+      "illusion": false,
+      "mana": 150,
+      "effects": [
+        "Procs Trickster's Torment",
+        "Imp",
+        "Levitate",
+        "Increase Fire Resist by 30"
+      ]
+    },
+    {
       "name": "Trucidation",
       "durationText": "Instant",
       "durationMs": null,
-      "castTimeMs": 5900,
+      "castTimeMs": 3200,
       "recastMs": 900000,
       "targetType": "Lifetap",
       "spellType": "Detrimental",
@@ -34987,6 +36816,24 @@
       "mana": 150,
       "effects": [
         "Increase STR by 34"
+      ]
+    },
+    {
+      "name": "Tunare's Renewal",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 10000,
+      "recastMs": 1500,
+      "targetType": "Friendly",
+      "spellType": "Beneficial",
+      "classes": "* Druid - Level 58",
+      "msgCastOnYou": "The healing force of nature flows through you.",
+      "msgCastOnOther": "is infused with the healing force of nature.",
+      "illusion": false,
+      "mana": 400,
+      "effects": [
+        "Increase Hitpoints by up to 2925"
       ]
     },
     {
@@ -35098,7 +36945,8 @@
       "mana": 0,
       "effects": [
         "Decrease Hitpoints by 22 (L42) to 26 (L50) per tick",
-        "Decrease Disease Resist by 1"
+        "Decrease Disease Resist by 1",
+        "100% chance · Chant of Plague"
       ],
       "instrumentEnhanced": "Yes"
     },
@@ -35118,7 +36966,8 @@
       "mana": 0,
       "effects": [
         "Decrease Hitpoints by 20 (L38) to 26 (L50) per tick",
-        "Decrease Fire Resist by 11 (L38) to 17 (L60)"
+        "Decrease Fire Resist by 11 (L38) to 17 (L60)",
+        "100% chance · Chant of Flame"
       ],
       "instrumentEnhanced": "Yes"
     },
@@ -35138,7 +36987,8 @@
       "mana": 0,
       "effects": [
         "Decrease Hitpoints by 24 (L46) to 26 (L50) per tick",
-        "Decrease Cold Resist by 13 (L46) to 17 (L60)"
+        "Decrease Cold Resist by 13 (L46) to 17 (L60)",
+        "100% chance · Chant of Frost"
       ],
       "instrumentEnhanced": "Yes"
     },
@@ -35158,7 +37008,8 @@
       "mana": 0,
       "effects": [
         "Decrease Hitpoints by 26 per tick",
-        "Decrease Poison Resist by 1"
+        "Decrease Poison Resist by 1",
+        "100% chance · Chant of Venom"
       ],
       "instrumentEnhanced": "Yes"
     },
@@ -35187,7 +37038,7 @@
       "recastMs": 1500,
       "targetType": "Single Friendly (or Self)",
       "spellType": "Beneficial",
-      "classes": "* Shaman - Level 26 * Enchanter - Level 27",
+      "classes": "* Shaman - Level 26 * Enchanter - Level 27 * Beastlord - Level 51",
       "msgCastOnYou": "Your eyes tingle.",
       "msgCastOnOther": "Someone 's eyes glow violet.",
       "msgWearsOff": "Your ultravision fades.",
@@ -35238,13 +37089,13 @@
       "name": "Unswerving Hammer",
       "durationText": "Instant",
       "durationMs": null,
-      "castTimeMs": 2500,
+      "castTimeMs": 500,
       "recastMs": 2250,
       "targetType": "Self",
       "spellType": "Beneficial",
       "classes": "* Cleric - Level 54",
       "illusion": false,
-      "mana": 600,
+      "mana": 175,
       "effects": [
         "Summon Pet: SumHammer"
       ],
@@ -35267,7 +37118,8 @@
       "illusion": false,
       "mana": 625,
       "effects": [
-        "Decrease Hitpoints by 618 (L48) to 638 (L50)"
+        "Decrease Hitpoints by 618 (L48) to 688 (L55)",
+        "Hits up to 8 targets"
       ]
     },
     {
@@ -35382,6 +37234,25 @@
       ]
     },
     {
+      "name": "Veil of Elements",
+      "eraTag": "Kunark",
+      "durationText": "10 Min",
+      "durationMs": 600000,
+      "castTimeMs": 4000,
+      "recastMs": 1500,
+      "targetType": "Self",
+      "spellType": "Beneficial",
+      "classes": "* Magician - Level 54",
+      "msgCastOnYou": "A veil of elements hides you from sight.",
+      "msgCastOnOther": "is hidden by a veil of elements.",
+      "msgWearsOff": "The veil fades.",
+      "illusion": false,
+      "mana": 100,
+      "effects": [
+        "Improved Invisibility"
+      ]
+    },
+    {
       "name": "Velium Shards",
       "eraTag": "Velious",
       "durationText": "Instant",
@@ -35436,6 +37307,26 @@
       ]
     },
     {
+      "name": "Vengeance of Nature",
+      "eraTag": "Kunark",
+      "durationText": "30 Sec",
+      "durationMs": 30000,
+      "castTimeMs": 3000,
+      "recastMs": 6000,
+      "targetType": "Single",
+      "spellType": "Detrimental",
+      "classes": "* Druid - Level 55",
+      "msgCastOnYou": "You are consumed by the flames of nature.",
+      "msgCastOnOther": "has been consumed in the flames of nature.",
+      "msgWearsOff": "The flames of nature fade away.",
+      "illusion": false,
+      "mana": 487,
+      "effects": [
+        "Increase Curse Counter by 8",
+        "Decrease Hitpoints by 280 per tick"
+      ]
+    },
+    {
       "name": "Vengeance of the Glades",
       "durationText": "1 minute",
       "durationMs": 60000,
@@ -35479,7 +37370,7 @@
       "recastMs": 1500,
       "targetType": "Single",
       "spellType": "Detrimental",
-      "classes": "* Shaman - Level 37 * Necromancer - Level 34",
+      "classes": "* Necromancer - Level 34 * Shaman - Level 37 * Beastlord - Level 52",
       "msgCastOnYou": "You have been poisoned.",
       "msgCastOnOther": "Someone has been poisoned.",
       "msgWearsOff": "The poison has run its course.",
@@ -35727,7 +37618,7 @@
       "illusion": false,
       "mana": 300,
       "effects": [
-        "Summon Pet: SumAirR13"
+        "Summon Pet: Level 45 Air Elemental"
       ]
     },
     {
@@ -35743,7 +37634,7 @@
       "illusion": false,
       "mana": 300,
       "effects": [
-        "Summon Pet: SumEarthR13"
+        "Summon Pet: Level 45 Earth Elemental"
       ]
     },
     {
@@ -35759,7 +37650,7 @@
       "illusion": false,
       "mana": 300,
       "effects": [
-        "Summon Pet: SumFireR13"
+        "Summon Pet: Level 45 Fire Elemental"
       ]
     },
     {
@@ -35775,7 +37666,7 @@
       "illusion": false,
       "mana": 300,
       "effects": [
-        "Summon Pet: SumWaterR13"
+        "Summon Pet: Level 45 Water Elemental"
       ],
       "otherNames": [
         "Vocarate water"
@@ -35841,7 +37732,7 @@
       "durationText": "18.7 minutes @L59 to 20.5 minutes @L65",
       "durationMs": 1230000,
       "castTimeMs": 1000,
-      "recastMs": 2250,
+      "recastMs": 30000,
       "targetType": "Self",
       "spellType": "Beneficial",
       "classes": "* Shaman - Level 59",
@@ -35870,7 +37761,7 @@
       "msgCastOnYou": "You are caught in a torrent of lightning.",
       "msgCastOnOther": "Someone is caught in a torrent of lightning.",
       "illusion": false,
-      "mana": 215,
+      "mana": 176,
       "effects": [
         "Decrease Hitpoints by 658 (L54) to 688 (L60)"
       ]
@@ -35916,7 +37807,7 @@
     },
     {
       "name": "Wakening Lands Gate",
-      "eraTag": "Chardok Revamp",
+      "eraTag": "Kunark",
       "durationText": "Instant",
       "durationMs": null,
       "castTimeMs": 7000,
@@ -36117,6 +38008,23 @@
       ]
     },
     {
+      "name": "Warsong of the Vah Shir",
+      "eraTag": "Kunark",
+      "durationText": "18 Sec",
+      "durationMs": 18000,
+      "castTimeMs": 3000,
+      "recastMs": 0,
+      "targetType": "Group",
+      "spellType": "Beneficial",
+      "classes": "* Bard - Level 60",
+      "msgCastOnYou": "Your attacks accelerate.",
+      "illusion": false,
+      "mana": 0,
+      "effects": [
+        "Increase AttackSpeedMax by 25"
+      ]
+    },
+    {
       "name": "Water Elemental Attack",
       "durationText": "Instant",
       "durationMs": null,
@@ -36167,7 +38075,8 @@
       "illusion": false,
       "mana": 40,
       "effects": [
-        "Decrease STR by 11 (L12) to 15 (L20)"
+        "Decrease STR by 11 (L12) to 15 (L20)",
+        "Hits up to 8 targets"
       ]
     },
     {
@@ -36185,7 +38094,8 @@
       "illusion": false,
       "mana": 90,
       "effects": [
-        "Fear(1)"
+        "Fear(1)",
+        "Hits up to 8 targets"
       ]
     },
     {
@@ -36695,15 +38605,15 @@
       "eraTag": "Kunark",
       "durationText": "Instant",
       "durationMs": null,
-      "castTimeMs": 5800,
-      "recastMs": 2700,
+      "castTimeMs": 6250,
+      "recastMs": 1500,
       "targetType": "Single",
       "spellType": "Detrimental",
       "classes": "* Druid - Level 59",
       "msgCastOnYou": "Your skin ignites as wildfire courses over your body.",
       "msgCastOnOther": "Someone 's skin ignites as wildfire courses over them.",
       "illusion": false,
-      "mana": 320,
+      "mana": 335,
       "effects": [
         "Decrease Hitpoints by 1024"
       ]
@@ -36724,46 +38634,27 @@
       "mana": 45,
       "effects": [
         "Increase Poison Counter by 1",
-        "Decrease Magic Resist by 23"
+        "Decrease Magic Resist by 23",
+        "Hits up to 30 targets"
       ]
     },
     {
-      "name": "Wind of the North",
+      "name": "Wind of the Desert",
       "eraTag": "Kunark",
       "durationText": "Instant",
       "durationMs": null,
-      "castTimeMs": 9000,
-      "recastMs": 2250,
-      "targetType": "Group v1",
-      "spellType": "Beneficial",
-      "classes": "* Druid - Level 39",
-      "msgCastOnOther": "Someone discorporates in a portal of wind.",
-      "msgWearsOff": "You appear in a gust of wind.",
+      "castTimeMs": 6000,
+      "recastMs": 12000,
+      "targetType": "PB AE",
+      "spellType": "Detrimental",
+      "classes": "* Magician - Level 60",
+      "msgCastOnYou": "Raging sand tears over your body.",
+      "msgCastOnOther": "is torn by raging sand.",
       "illusion": false,
-      "mana": 300,
+      "mana": 780,
       "effects": [
-        "Evacuate to -3186,2732,-161 in Skyfire Mountains"
-      ]
-    },
-    {
-      "name": "Wind of the South",
-      "eraTag": "Kunark",
-      "durationText": "Instant",
-      "durationMs": null,
-      "castTimeMs": 9000,
-      "recastMs": 2250,
-      "targetType": "Group v1",
-      "spellType": "Beneficial",
-      "classes": "* Druid - Level 39",
-      "msgCastOnOther": "Someone discorporates in a portal of wind.",
-      "msgWearsOff": "You appear in a gust of wind.",
-      "illusion": false,
-      "mana": 300,
-      "effects": [
-        "Evacuate to -3100,3500,-340 in Emerald Jungle"
-      ],
-      "otherNames": [
-        "Ejac"
+        "Decrease Hitpoints by 1,050",
+        "Hits up to 8 targets"
       ]
     },
     {
@@ -36869,7 +38760,8 @@
       "illusion": false,
       "mana": 875,
       "effects": [
-        "Decrease Hitpoints by 1260"
+        "Decrease Hitpoints by 1260",
+        "Hits up to 8 targets"
       ]
     },
     {
@@ -36877,7 +38769,7 @@
       "eraTag": "Kunark",
       "durationText": "10 ticks",
       "durationMs": 60000,
-      "castTimeMs": 5000,
+      "castTimeMs": 3000,
       "recastMs": 2250,
       "targetType": "Single",
       "spellType": "Detrimental",
@@ -36886,7 +38778,7 @@
       "msgCastOnOther": "Someone is engulfed in a swarm of deadly insects.",
       "msgWearsOff": "The swarm departs.",
       "illusion": false,
-      "mana": 350,
+      "mana": 468,
       "effects": [
         "Decrease Hitpoints by 143 per tick"
       ]
@@ -36952,6 +38844,25 @@
       ]
     },
     {
+      "name": "Wondrous Rapidity",
+      "eraTag": "Kunark",
+      "durationText": "20 Min 30 Sec",
+      "durationMs": 1230000,
+      "castTimeMs": 7000,
+      "recastMs": 1500,
+      "targetType": "Friendly",
+      "spellType": "Beneficial",
+      "classes": "* Enchanter - Level 58",
+      "msgCastOnYou": "You begin to move with wondrous rapidity.",
+      "msgCastOnOther": "begins to move with wondrous rapidity.",
+      "msgWearsOff": "Your speed returns to normal.",
+      "illusion": false,
+      "mana": 325,
+      "effects": [
+        "Increase Attack Speed by 70%"
+      ]
+    },
+    {
       "name": "Word Divine",
       "durationText": "Instant",
       "durationMs": null,
@@ -36965,7 +38876,8 @@
       "illusion": false,
       "mana": 304,
       "effects": [
-        "Decrease Hitpoints by 339"
+        "Decrease Hitpoints by 339",
+        "Hits up to 8 targets"
       ]
     },
     {
@@ -37033,7 +38945,7 @@
       "illusion": false,
       "mana": 1100,
       "effects": [
-        "Increase Hitpoints by 10000"
+        "Increase Hitpoints by 2500"
       ]
     },
     {
@@ -37048,7 +38960,7 @@
       "msgCastOnYou": "You feel restored.",
       "msgCastOnOther": "Someone feels restored.",
       "illusion": false,
-      "mana": 900,
+      "mana": 898,
       "effects": [
         "Increase Hitpoints by 720 (L57) to 750 (L60)",
         "Decrease Poison Counter by 9",
@@ -37111,7 +39023,7 @@
       "name": "Word of Vigor",
       "durationText": "Instant",
       "durationMs": null,
-      "castTimeMs": 4250,
+      "castTimeMs": 4500,
       "recastMs": 2250,
       "targetType": "Group v2",
       "spellType": "Beneficial",
@@ -37119,7 +39031,7 @@
       "msgCastOnYou": "You feel vigorous.",
       "msgCastOnOther": "Someone looks vigorous.",
       "illusion": false,
-      "mana": 750,
+      "mana": 651,
       "effects": [
         "Increase Hitpoints by 537 (L53) to 620 (L60)",
         "Decrease Stamina Loss by 100"
@@ -37159,7 +39071,8 @@
       "mana": 500,
       "effects": [
         "Decrease Hitpoints by 448",
-        "Stun for 0.0 seconds"
+        "Stun for 0.0 seconds",
+        "Hits up to 4 targets"
       ],
       "otherNames": [
         "Wrath of Ap'Sagor"
@@ -37306,6 +39219,28 @@
       ]
     },
     {
+      "name": "Yaulp V",
+      "eraTag": "Kunark",
+      "durationText": "Permanent",
+      "durationMs": null,
+      "castTimeMs": 500,
+      "recastMs": 18000,
+      "targetType": "Self",
+      "spellType": "Beneficial",
+      "classes": "* Cleric - Level 56",
+      "msgCastOnYou": "You feel a surge of strength as you let forth a mighty yaulp.",
+      "msgCastOnOther": "lets loose a mighty yaulp.",
+      "msgWearsOff": "Your surge of strength fades.",
+      "illusion": false,
+      "mana": 10,
+      "effects": [
+        "Increase ATK by 50",
+        "Increase Mana by 10 per tick",
+        "Increase DEX by 75",
+        "Increase Attack Speed by 25%"
+      ]
+    },
+    {
       "name": "Yegoreff's Animation",
       "eraTag": "Classic",
       "durationText": "Instant",
@@ -37338,7 +39273,7 @@
         "Increase STR by 25 (L1) to 45 (L50)",
         "Increase Attack Speed by 37% (L1) to 60% (L50)",
         "Increase ATK by 20",
-        "Increase AC by 5 (L1) to 10 (L50"
+        "Increase AC by 5 (L1) to 10 (L50)"
       ]
     },
     {
@@ -37411,6 +39346,23 @@
       "mana": 225,
       "effects": [
         "Translocate to -2135,1984,3 in Butcherblock Mountains"
+      ]
+    },
+    {
+      "name": "Zephyr: Combines",
+      "eraTag": "Kunark",
+      "durationText": "Instant",
+      "durationMs": null,
+      "castTimeMs": 10000,
+      "recastMs": 6000,
+      "targetType": "Single",
+      "spellType": "Beneficial",
+      "classes": "* Druid - Level 40",
+      "msgCastOnOther": "fades away.",
+      "illusion": false,
+      "mana": 225,
+      "effects": [
+        "Teleport target: dreadlands"
       ]
     },
     {

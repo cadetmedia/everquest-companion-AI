@@ -45,10 +45,26 @@
 [[Old Sebilis]]
 * [[Tolapumj]]
 * [[Trakanon]]
+* [[Emperor Chottal]]
+* [[Sebilite Juggernaut]]
+* [[Sebilite protector]]
 
 [[Western Wastes]]
 * [[Harla Dar]]
 * [[Klandicar]]
+
+[[Chardok]]
+* [[A Chokidai Fleshripper]]
+
+[[Plane of Sky]]
+* [[Bazzt Zzzt]]
+
+[[Veeshan's Peak]]
+* [[A dangerous lava drake]]
+* [[A lava drake]]
+* [[Hoshkar]]
+* [[Nexona]]
+* [[Phara Dar]]
 
 | TableLocations = Level 60+ Mobs
 | TableEra = {{{TableEra|Kunark}}}

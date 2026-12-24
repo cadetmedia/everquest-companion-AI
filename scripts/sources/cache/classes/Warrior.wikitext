@@ -383,6 +383,19 @@ Level 58: 11
 All AAs are available at [[Alternate Advancement]], the class AAs listed here are updated automatically from there.
 {{#lsth:Alternate Advancement|Warrior Class AAs}}
 
+= Reincarnation =
+Warrior reincarnation has 3 ranks, gained through the [[Reincarnation System]]. Rank 3 grants both the passive and the activated ability. The activated ability has a 2 minute cooldown, shared with other reincarnation abilities.
+
+{| class="wikitable"
+! Rank !! Passive !! Activated ability
+|-
+| 1 || -2% incoming melee damage || None
+|-
+| 2 || -4% incoming melee damage || None
+|-
+| 3 || -6% incoming melee damage || '''Thrash''': 4 primary hand combat rounds on everything within 40 feet.
+|}
+
 = Warrior-Specific Quests =
 
 {{#lsth:Class Race Quest List|Warrior}}

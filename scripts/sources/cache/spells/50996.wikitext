@@ -37,9 +37,18 @@
 [[Old Sebilis]]
 * [[Tolapumj]]
 * [[Trakanon]]
+* [[Emperor Chottal]]
+* [[Sebilite Juggernaut]]
+* [[Sebilite protector]]
 
 [[Western Wastes]]
 * [[Harla Dar]]
+
+[[Veeshan's Peak]]
+* [[Hoshkar]]
+* [[Nexona]]
+* [[Phara Dar]]
+* [[Venril`s Left Hand]]
 
 | TableLocations = Level 50+ Mobs
 | TableEra = {{{TableEra|Kunark}}}

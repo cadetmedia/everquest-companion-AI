@@ -1,4 +1,4 @@
-{{Epics Era}}
+{{Kunark Era}}
 
 [[File:Epic.jpg|200px|thumb|Roran]]
 __NOTOC__
@@ -50,7 +50,7 @@ __NOTOC__
 * Kill [[Verina Tomb]] in [[Neriak]] and loot [[Innoruuk's Word]].
 * Obtain the [[Chalice of Kings]].
 :* Kill [[Prince Selrach Di'zok]] in [[Chardok]] and loot the [[Head of a Prince]].
-:* Give the [[Head of a Prince]] to [[Joren Nobleheart]] in [[Felwithe]] to get the [[Chalice of Kings]].
+:* Give the [[Head of a Prince]] to [[Joren Nobleheart]] in [[Southern Felwithe]] to get the [[Chalice of Kings]].
 * Obtain [[Snow Blossoms]] in [[Oggok]].
 :* Pick up [[Large Muddy Sandals]].
 :* Give [[Large Muddy Sandals]] to [[Bozlum Blossom]] to get [[Scribbled Parchment]].
@@ -78,7 +78,7 @@ __NOTOC__
 * Give the combined sack to [[Nadia Starfeast]] in [[Firiona Vie]] to get the [[3rd Piece of Staff]].
 
 === [[4th Piece of Staff]] -- Test of the Phantasm ===
-* Kill the [[Wraith of a Shissir]] in the [[Plane of Fear]] and loot [[Head of the Serpent]].
+* Kill the [[Wraith of a Shissir]] in the [[Plane of Fear]] (public zone only?) and loot [[Head of the Serpent]].
 * Kill [[the Ghost of Kindle]] in [[The Hole]] and loot the [[Essence of a Ghost]].
 * Kill [[a forsaken revenant]] in the [[Plane of Hate]] and loot the [[Essence of a Vampire]].
 * Kill [[The Tangrin]] in the [[Field of Bone]] and loot the [[Sands of the Mystics]].
@@ -127,11 +127,11 @@ You guessed it, he wants a Shining Metallic Robe (SMR). These are obtained off t
 To obtain the Ink of the Dark, head on over to Qeynos. Reania Jukle is in the Temple under Qeynos (Loc: 2030, -580). 
 Make sure to be in DE illusion or you'll probably get murdered by the mobs in this area. 
 
-Ask Reania 'What ink of the dark?'
+Ask Reania 'What is the ink of the dark?'
 
-Reania Jukle says, 'Ink of the Dark, you say? That isn't an everyday item, you know. In fact i can't remember the last time someone requested it. I have given up keeping any here with me. You are going to need to find your own supply now. Sorry.'
+Reania Jukle says, 'Ink of the Dark, you say? That isn't an everyday item, you know. In fact i can't remember the last time someone requested it. I have given up keeping any here with me. You are going to need to [find your own supply] now. Sorry.'
 
-Ask Reania 'Where can I find the Ink of the Dark?'
+Ask Reania 'find your own supply'
 
 : 'The ink is the blood of a dark scribe. Tempt him and give him this vial. He should cooperate'. 
 
@@ -163,15 +163,17 @@ Now it is time to head over to the [[Burning Woods]] and speak with Jeb Lumsed (
 
 Give him the Copy of Notes and he will then talk to you:
 
-: 'I see that you have what I was waiting for. Stofo does do excellent work. It seems that you are to start on a long journey. Take this seal and it will guide you on your next step. Seek out the masters of enchantment. In time we will craft the Serpent for you. When you have collected the four parts of the staff, you must combine them in a bundle for me. If you need a sack, just let me know'. 
+<s>Old Conversation: 'I see that you have what I was waiting for. Stofo does do excellent work. It seems that you are to start on a long journey. Take this seal and it will guide you on your next step. Seek out the masters of enchantment. In time we will craft the Serpent for you. When you have collected the four parts of the staff, you must combine them in a bundle for me. If you need a sack, just let me know'.</s>
+
+New Conversation: Take this deal. You will need to show my seal to the other masters so that they may grant you the tools to complete your next tasks. THen you have collected the four parts of the staff, you must combine them in a bundle for me. The other masters can provide the means to bundle them. Good Luck and safe travels. 
 
 He will also give you the coin Jeb's Seal.
 
-Tell him 'I need a sack'
+<s>Tell him 'I need a sack'
 
 : 'Take this sack and combine the items I requested in it. Then return it to me'. 
 
-He will then give you an Enchanter's Bag.
+He will then give you an Enchanter's Bag.</s>
 
 Ask him 'Who are the four other masters'
 
@@ -397,7 +399,7 @@ You receive Jeb's Seal back.
 
 You should get the Essence of a Ghost first since it is found in The Hole as well. You must look for the Ghost of Kindle, a spawn in between the city and Master Yael's lair (take a couple of groups). Kill her get the Essence of a Ghost.
 
-The Head of a Serpent is found in the [[Plane of Fear]]. The Spirit of Shissar can be found in the Amygdalan Temple. It's on a 5-7 day timer. The Shissar itself is actually extremely easy, the hard part is breaking fear and getting to it. Kill it and loot the Head of the Serpent.
+The Head of a Serpent is found in the [[Plane of Fear]]. The Spirit of Shissar can be found in the Amygdalan Temple. (EQLegends: Check public zones, did not spawn in a private instance. Looks like a Shissar.) It's on a 5-7 day timer. The Shissar itself is actually extremely easy, the hard part is breaking fear and getting to it. Kill it and loot the Head of the Serpent.
 
 The Essence of a Vampire is found in the [[Plane of Hate]]. They are a rare drop by Forsaken Revenants (mainly in the north east corner of the zone). 
 

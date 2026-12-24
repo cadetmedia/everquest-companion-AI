@@ -38,6 +38,17 @@
 
 * Kunark Level 50+ Mob Drop
 
+[[Chardok]]
+* [[Sorcerer of Di`zok]]
+
+[[Old Sebilis]]
+* [[A Necrosis Scarab]]
+* [[Hierophant Prime Grekal]]
+* [[Sebilite Juggernaut]]
+
+[[Plane of Sky]]
+* [[A Soul Harvester]]
+
 | TableLocations = Level 50+ Mobs
 | TableEra = {{{TableEra|Kunark}}}
 }}

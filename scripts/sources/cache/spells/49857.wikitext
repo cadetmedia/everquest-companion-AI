@@ -34,16 +34,30 @@ Usage tips: this spell is often considered garbage but is a good time saver when
 | where_to_obtain = 
 
 * Kunark Level 50+ Mob Drop
+* Plane of Sky Level 50+ Mob Drop
 [[Old Sebilis]]
 * [[Trakanon]]
+* [[Emperor Chottal]]
+* [[Sebilite Juggernaut]]
 
 [[The Overthere]]
 * [[A Cliff Golem]]
 
 [[Veeshan's Peak]]
 * [[Silverwing]]
+* [[A lava drake]]
+* [[Hoshkar]]
+* [[Phara Dar]]
+* [[Venril`s Left Hand]]
 
 [[Western Wastes]]
 * [[Harla Dar]]
+
+[[Lake of Ill Omen]]
+* [[Faydedar]]
+
+[[Plane of Sky]]
+* [[A windrider drake]]
+* [[Sister of the Spire]]
 
 }}

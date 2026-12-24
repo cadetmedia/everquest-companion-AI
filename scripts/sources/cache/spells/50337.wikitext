@@ -35,6 +35,8 @@
 * Kunark Level 50+ Mob Drop
 [[Old Sebilis]]
 * [[Trakanon]]
+* [[Crypt Caretaker]]
+* [[Myconid Warrior]]
 [[Skyfire Mountains]]
 * [[an ancient wyvern]]
 }}
